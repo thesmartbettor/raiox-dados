@@ -1,80 +1,48 @@
-# Futebol: jogos de 30/11/2026 e resultados de 29/11/2026
+# Futebol: jogos de 01/12/2026 e resultados de 30/11/2026
 
-Gerado em 30/11/2026 06:26 (Brasília). Horários de Brasília.
+Gerado em 01/12/2026 06:26 (Brasília). Horários de Brasília.
 
-## Jogos de hoje (9)
+## Jogos de hoje (24)
 
 | Hora | Competição | Mandante | Visitante | Forma mandante | Forma visitante | Últimos confrontos |
 |---|---|---|---|---|---|---|
-| 13:00 | Trendyol Süper Lig | Göztepe | Trabzonspor | VDVVV | VVVVV | 2026 Trabzonspor 1 x 1 Göztepe; 2025 Göztepe 1 x 2 Trabzonspor; 2025 Trabzonspor 1 x 1 Göztepe |
-| 14:30 | Serie A | Lecce | Atalanta | DEDDD | EVDEE | 2026 Lecce 0 x 3 Atalanta; 2025 Atalanta 4 x 1 Lecce; 2025 Atalanta 1 x 1 Lecce |
-| 15:00 | Trendyol Süper Lig | Beşiktaş | Galatasaray | VVEVD | VVVVV | 2026 Beşiktaş 0 x 1 Galatasaray; 2025 Galatasaray 1 x 1 Beşiktaş; 2025 Beşiktaş 2 x 1 Galatasaray |
-| 16:30 | LaLiga 2 | Real Oviedo | Celta Vigo B | DDVDE | EDDED | - |
-| 16:30 | Serie B | Catanzaro | Avellino | VVDEE | VVEVE | 2026 Catanzaro 3 x 0 Avellino; 2026 Avellino 1 x 1 Catanzaro; 2025 Catanzaro 1 x 0 Avellino |
-| 16:45 | Serie A | Cagliari | Milan | DVDDD | VVVDV | 2026 Milan 1 x 2 Cagliari; 2026 Cagliari 0 x 1 Milan; 2025 Milan 1 x 1 Cagliari |
-| 17:00 | LaLiga | Espanyol | Getafe | VEVDD | DDVDE | 2026 Espanyol 1 x 2 Getafe; 2025 Getafe 0 x 1 Espanyol; 2025 Espanyol 1 x 0 Getafe |
-| 17:15 | Liga Portugal Betclic | Casa Pia | Sporting Braga | EDVDV | VVDDD | 2026 Casa Pia 0 x 1 Sporting Braga; 2025 Sporting Braga 4 x 0 Casa Pia; 2025 Casa Pia 2 x 1 Sporting Braga |
-| 17:15 | Liga Portugal Betclic | Benfica | Famalicão | VVVVD | VDVDV | 2026 Famalicão 2 x 2 Benfica; 2025 Benfica 1 x 0 Famalicão; 2025 Benfica 4 x 0 Famalicão |
+| 16:00 | League One | Leyton Orient | Peterborough United | VVVDD | DVDED | 2026 Leyton Orient 2 x 1 Peterborough United; 2025 Peterborough United 1 x 0 Leyton Orient; 2025 Peterborough United 0 x 0 Leyton Orient |
+| 16:45 | League One | Barnsley | Wycombe Wanderers | DDDDE | EEDVE | 2026 Barnsley 0 x 1 Wycombe Wanderers; 2025 Wycombe Wanderers 2 x 2 Barnsley; 2025 Wycombe Wanderers 2 x 1 Barnsley |
+| 16:45 | League One | Blackpool | Luton Town | EEDDE | EVEVV | 2026 Luton Town 1 x 0 Blackpool; 2025 Blackpool 2 x 2 Luton Town; 2023 Luton Town 3 x 1 Blackpool |
+| 16:45 | League One | Burton Albion | Wigan Athletic | VDDDV | EVVEV | 2025 Burton Albion 0 x 2 Wigan Athletic; 2025 Wigan Athletic 1 x 0 Burton Albion; 2025 Burton Albion 1 x 1 Wigan Athletic |
+| 16:45 | League One | Bradford City | Milton Keynes Dons | EVEDE | EEVVV | 2025 Bradford City 2 x 0 Milton Keynes Dons; 2024 Milton Keynes Dons 1 x 2 Bradford City; 2024 Bradford City 4 x 0 Milton Keynes Dons |
+| 16:45 | League One | Huddersfield Town | Stevenage | VDEVV | EEVED | 2026 Stevenage 1 x 0 Huddersfield Town; 2025 Huddersfield Town 1 x 0 Stevenage; 2025 Stevenage 1 x 2 Huddersfield Town |
+| 16:45 | League One | Oxford United | Sheffield Wednesday | EVVEV | DEVVE | 2026 Oxford United 4 x 1 Sheffield Wednesday; 2025 Sheffield Wednesday 1 x 2 Oxford United; 2025 Sheffield Wednesday 0 x 1 Oxford United |
+| 16:45 | League One | Plymouth Argyle | Bromley | EDDEV | DEVDD | - |
+| 16:45 | League One | Cambridge United | Leicester City | VDDED | VEVEV | - |
+| 16:45 | League One | Mansfield Town | Stockport County | DEEDV | DVVVD | 2026 Stockport County 0 x 1 Mansfield Town; 2025 Mansfield Town 1 x 2 Stockport County; 2025 Stockport County 1 x 2 Mansfield Town |
+| 16:45 | League One | Notts County | AFC Wimbledon | EDVEV | VDVDE | 2025 AFC Wimbledon 1 x 0 Notts County; 2025 Notts County 0 x 1 AFC Wimbledon; 2025 AFC Wimbledon 2 x 0 Notts County |
+| 16:45 | League Two | Barnet | Rotherham United | DEVEV | VEDEE | 2013 Rotherham United 0 x 2 Barnet; 2012 Barnet 0 x 0 Rotherham United; 2012 Barnet 1 x 1 Rotherham United |
+| 16:45 | League Two | Accrington Stanley | Crewe Alexandra | EEDEV | DEEED | 2026 Accrington Stanley 2 x 0 Crewe Alexandra; 2025 Crewe Alexandra 2 x 0 Accrington Stanley; 2025 Crewe Alexandra 0 x 1 Accrington Stanley |
+| 16:45 | League Two | Northampton Town | Fleetwood Town | DEVED | EDVVD | 2024 Fleetwood Town 2 x 0 Northampton Town; 2023 Northampton Town 3 x 0 Fleetwood Town; 2021 Fleetwood Town 0 x 0 Northampton Town |
+| 16:45 | League Two | Cheltenham Town | Rochdale | VDDDV | VDDDD | 2014 Rochdale 2 x 0 Cheltenham Town; 2013 Cheltenham Town 1 x 2 Rochdale; 2013 Cheltenham Town 0 x 0 Rochdale |
+| 16:45 | League Two | Gillingham | Swindon Town | VEDVD | DDDVE | 2026 Gillingham 0 x 2 Swindon Town; 2026 Swindon Town 2 x 0 Gillingham; 2025 Gillingham 1 x 1 Swindon Town |
+| 16:45 | League Two | Chesterfield | Exeter City | VVVDV | EEVDV | 2018 Exeter City 2 x 1 Chesterfield; 2017 Chesterfield 1 x 0 Exeter City; 2014 Chesterfield 1 x 1 Exeter City |
+| 16:45 | League Two | Newport County | Walsall | DVEVD | VEVDV | 2026 Walsall 2 x 1 Newport County; 2025 Newport County 2 x 4 Walsall; 2025 Newport County 0 x 0 Walsall |
+| 16:45 | League Two | Crawley Town | Port Vale | EEVVE | VEDVV | 2022 Port Vale 4 x 1 Crawley Town; 2021 Crawley Town 1 x 4 Port Vale; 2021 Crawley Town 1 x 3 Port Vale |
+| 16:45 | League Two | Grimsby Town | Colchester United | VEVVV | VDVDD | 2026 Colchester United 0 x 1 Grimsby Town; 2025 Grimsby Town 1 x 2 Colchester United; 2025 Colchester United 1 x 2 Grimsby Town |
+| 16:45 | League Two | York City | Shrewsbury Town | DEVDD | DDVDE | 2015 Shrewsbury Town 1 x 0 York City; 2014 York City 0 x 1 Shrewsbury Town; 2003 Shrewsbury Town 2 x 2 York City |
+| 16:45 | League Two | Oldham Athletic | Bristol Rovers | DEDVD | DVDDE | 2026 Oldham Athletic 2 x 0 Bristol Rovers; 2025 Bristol Rovers 0 x 0 Oldham Athletic; 2022 Oldham Athletic 2 x 1 Bristol Rovers |
+| 17:00 | League One | Reading | Doncaster Rovers | VDDDE | DEDDV | 2026 Doncaster Rovers 1 x 0 Reading; 2025 Reading 1 x 1 Doncaster Rovers; 2014 Doncaster Rovers 1 x 3 Reading |
+| 17:00 | Premier League | Coventry City | Ipswich Town | DVDVD | EDDEE | 2025 Coventry City 0 x 2 Ipswich Town; 2025 Ipswich Town 3 x 0 Coventry City; 2024 Coventry City 1 x 2 Ipswich Town |
 
 Forma: últimos 5 jogos, do mais recente ao mais antigo (V vitória, E empate, D derrota).
 
-## Resultados de ontem (56)
+## Resultados de ontem (9)
 
 | Competição | Mandante | Placar | Visitante |
 |---|---|---|---|
-| MLS | Portland Timbers | 2 x 2 | FC Dallas |
-| Trendyol Süper Lig | Çorum FK | 0 x 1 | Kocaelispor |
-| Eredivisie | ADO Den Haag | 3 x 4 | FC Utrecht |
-| Serie A | Udinese | 1 x 0 | Fiorentina |
-| Championship | Swansea City | 3 x 0 | Cardiff City |
-| Premier League | Everton | 1 x 1 | Liverpool |
-| 2. Bundesliga | 1. FC Magdeburg | 2 x 1 | Energie Cottbus |
-| 2. Bundesliga | Eintracht Braunschweig | 1 x 1 | VfL Wolfsburg |
-| 2. Bundesliga | SpVgg Greuther Fürth | 0 x 0 | Arminia Bielefeld |
-| Pro League | Sint-Truidense VV | 3 x 3 | KRC Genk |
-| LaLiga | Valencia | 1 x 1 | Osasuna |
-| LaLiga 2 | Granada | 3 x 1 | AD Ceuta |
-| Trendyol Süper Lig | Eyüpspor | 1 x 5 | Başakşehir FK |
-| Eredivisie | Feyenoord | 1 x 1 | AFC Ajax |
-| Eredivisie | Fortuna Sittard | 1 x 2 | SC Heerenveen |
-| Ligue 1 | Auxerre | 0 x 2 | Olympique de Marseille |
-| Serie A | Sassuolo | 0 x 0 | Napoli |
-| Serie B | Modena | 3 x 0 | Padova |
-| Serie B | Südtirol | 0 x 2 | Mantova |
-| Premier League | Brighton & Hove Albion | 0 x 1 | Newcastle United |
-| Premier League | Crystal Palace | 2 x 3 | Hull City |
-| Premier League | Fulham | 1 x 2 | Bournemouth |
-| Premier League | Sunderland | 0 x 2 | Tottenham Hotspur |
-| Bundesliga | SC Freiburg | 2 x 2 | RB Leipzig |
-| Pro League | Royal Antwerp FC | 0 x 1 | RSC Anderlecht |
-| Scottish Premiership | Heart of Midlothian | 3 x 1 | Celtic |
-| LaLiga | Deportivo La Coruña | 1 x 5 | Barcelona |
-| LaLiga 2 | Mallorca | 0 x 0 | CD Castellón |
-| Eredivisie | PEC Zwolle | 1 x 1 | AZ Alkmaar |
-| Trendyol Süper Lig | Fenerbahçe | 3 x 0 | Erzurumspor FK |
-| Ligue 1 | Toulouse | 3 x 2 | Stade Rennais |
-| Serie B | Sampdoria | 1 x 2 | Cremonese |
-| Bundesliga | TSG Hoffenheim | 0 x 4 | FC Augsburg |
-| Premier League | Arsenal | 2 x 2 | Manchester City |
-| Serie A | Roma | 4 x 0 | Monza |
-| LaLiga | Celta Vigo | 1 x 2 | Villarreal |
-| LaLiga 2 | Cádiz | 1 x 3 | Córdoba |
-| Pro League | Standard Liège | 3 x 1 | Club Brugge KV |
-| Liga Portugal Betclic | Gil Vicente | 4 x 1 | Estoril Praia |
-| Pro League | Royale Union Saint-Gilloise | 3 x 1 | KAA Gent |
-| Bundesliga | Borussia Dortmund | 1 x 2 | Bayer 04 Leverkusen |
-| Serie B | Arezzo | 1 x 0 | Pisa |
-| Brasileirão Série A | Vitória | 2 x 3 | Santos |
-| Brasileirão Série A | Coritiba | 2 x 2 | Flamengo |
-| Eredivisie | NEC Nijmegen | 0 x 1 | FC Twente |
-| Ligue 1 | Olympique Lyonnais | 1 x 3 | AS Monaco |
-| Serie A | Como | 3 x 0 | Juventus |
-| LaLiga | Real Sociedad | 2 x 4 | Sevilla |
-| LaLiga 2 | Almería | 1 x 0 | Sporting Gijón |
-| Liga Profesional de Fútbol | Rosario Central | 2 x 2 | Barracas Central |
-| Liga Portugal Betclic | FC Porto | 2 x 0 | Sporting |
-| Brasileirão Série A | Corinthians | 3 x 1 | Grêmio |
-| Brasileirão Série A | Mirassol | 3 x 0 | Athletico |
-| Brasileirão Série A | Internacional | 1 x 0 | Red Bull Bragantino |
-| Brasileirão Série A | Atlético Mineiro | 0 x 2 | Vasco da Gama |
-| Liga Profesional de Fútbol | Boca Juniors | 0 x 0 | Gimnasia y Esgrima |
+| Trendyol Süper Lig | Göztepe | 0 x 1 | Trabzonspor |
+| Serie A | Lecce | 1 x 2 | Atalanta |
+| Trendyol Süper Lig | Beşiktaş | 1 x 1 | Galatasaray |
+| LaLiga 2 | Real Oviedo | 2 x 2 | Celta Vigo B |
+| Serie B | Catanzaro | 2 x 1 | Avellino |
+| Serie A | Cagliari | 0 x 1 | Milan |
+| LaLiga | Espanyol | 0 x 0 | Getafe |
+| Liga Portugal Betclic | Casa Pia | 1 x 1 | Sporting Braga |
+| Liga Portugal Betclic | Benfica | 4 x 0 | Famalicão |
