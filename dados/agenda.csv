@@ -15554,14 +15554,14 @@ mt_733621059,comp_3039,Premier League,sn_8406098,12,finished,2026-11-29T14:05:00
 mt_466259115,comp_3039,Premier League,sn_8406098,12,finished,2026-11-29T14:05:00Z,Sunderland,Tottenham Hotspur,tm_2674,tm_5130,0,2,1
 mt_022587940,comp_3039,Premier League,sn_8406098,12,finished,2026-11-29T16:30:00Z,Arsenal,Manchester City,tm_9145,tm_3039,2,2,1
 mt_988360449,comp_3039,Premier League,sn_8406098,13,finished,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,tm_2954,tm_9825,2,0,1
-mt_155834777,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,tm_8531,tm_3498,,,0
-mt_466259120,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,tm_6115,tm_0836,,,0
-mt_377405248,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T19:30:00Z,Liverpool,Sunderland,tm_0406,tm_2674,,,0
-mt_733621060,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T19:30:00Z,Manchester City,Leeds United,tm_3039,tm_0256,,,0
-mt_644018552,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T20:15:00Z,Aston Villa,Everton,tm_1002,tm_8091,,,0
-mt_899742665,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T20:15:00Z,Bournemouth,Brighton & Hove Albion,tm_1772,tm_1552,,,0
-mt_733621005,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T20:15:00Z,Brentford,Arsenal,tm_1662,tm_9145,,,0
-mt_200193812,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-02T20:15:00Z,Newcastle United,Manchester United,tm_7938,tm_4643,,,0
+mt_155834777,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,tm_8531,tm_3498,2,1,1
+mt_466259120,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T19:30:00Z,Hull City,Nottingham Forest,tm_6115,tm_0836,1,1,1
+mt_377405248,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T19:30:00Z,Liverpool,Sunderland,tm_0406,tm_2674,2,1,1
+mt_733621060,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T19:30:00Z,Manchester City,Leeds United,tm_3039,tm_0256,2,0,1
+mt_644018552,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Aston Villa,Everton,tm_1002,tm_8091,2,1,1
+mt_899742665,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Bournemouth,Brighton & Hove Albion,tm_1772,tm_1552,0,0,1
+mt_733621005,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Brentford,Arsenal,tm_1662,tm_9145,1,1,1
+mt_200193812,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Newcastle United,Manchester United,tm_7938,tm_4643,2,1,1
 mt_511976357,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,tm_5130,tm_5290,,,0
 mt_200193133,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-05T12:30:00Z,Chelsea,Liverpool,tm_8531,tm_0406,,,0
 mt_466259146,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,tm_1002,tm_3498,,,0
@@ -20639,17 +20639,17 @@ mt_899762470,comp_4023,League Two,sn_8407455,17,finished,2026-11-28T15:00:00Z,Sa
 mt_733601260,comp_4023,League Two,sn_8407455,17,finished,2026-11-28T15:00:00Z,Shrewsbury Town,Cheltenham Town,tm_9606,tm_7608,1,3,1
 mt_155874388,comp_4023,League Two,sn_8407455,17,finished,2026-11-28T15:00:00Z,Swindon Town,Chesterfield,tm_5450,tm_8701,0,2,1
 mt_200183912,comp_4023,League Two,sn_8407455,17,finished,2026-11-28T15:00:00Z,Walsall,Northampton Town,tm_6267,tm_3279,3,0,1
-mt_988340690,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Barnet,Rotherham United,tm_3319,tm_5720,3,0,0
+mt_988340690,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Barnet,Rotherham United,tm_3319,tm_5720,3,0,1
 mt_511936757,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Accrington Stanley,Crewe Alexandra,tm_3664,tm_7428,0,2,1
-mt_022597801,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Northampton Town,Fleetwood Town,tm_3279,tm_735662,0,1,0
+mt_022597801,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Northampton Town,Fleetwood Town,tm_3279,tm_735662,0,1,1
 mt_466219546,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Cheltenham Town,Rochdale,tm_7608,tm_5782,1,2,1
 mt_644058163,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Gillingham,Swindon Town,tm_1992,tm_5450,1,0,1
 mt_377425031,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Chesterfield,Exeter City,tm_8701,tm_6189,1,0,1
-mt_899762486,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Newport County,Walsall,tm_7768,tm_6267,2,2,0
+mt_899762486,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Newport County,Walsall,tm_7768,tm_6267,2,2,1
 mt_733601276,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Crawley Town,Port Vale,tm_41151,tm_4153,0,3,1
-mt_155874311,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Grimsby Town,Colchester United,tm_8321,tm_6047,2,1,0
-mt_200183533,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,York City,Shrewsbury Town,tm_5570,tm_9606,4,1,0
-mt_511936868,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Oldham Athletic,Bristol Rovers,tm_4203,tm_6637,0,0,0
+mt_155874311,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Grimsby Town,Colchester United,tm_8321,tm_6047,2,1,1
+mt_200183533,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,York City,Shrewsbury Town,tm_5570,tm_9606,4,1,1
+mt_511936868,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Oldham Athletic,Bristol Rovers,tm_4203,tm_6637,0,0,1
 mt_514977323,comp_4023,League Two,sn_8407455,9,scheduled,2026-12-05T15:00:00Z,Walsall,Crawley Town,tm_6267,tm_41151,,,0
 mt_372554831,comp_4023,League Two,sn_8407455,18,scheduled,2026-12-05T15:00:00Z,Tranmere Rovers,Salford City,tm_2784,tm_807442,,,0
 mt_644058289,comp_4023,League Two,sn_8407455,19,scheduled,2026-12-12T12:30:00Z,Chesterfield,Grimsby Town,tm_8701,tm_8321,,,0
@@ -22870,8 +22870,8 @@ mt_513717923,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-1
 mt_730294323,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-11-29T01:00:00Z,Instituto De Córdoba,River Plate,tm_32231,tm_26071,0,1,1
 mt_984686312,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-11-29T20:00:00Z,Rosario Central,Barracas Central,tm_38728,tm_8442265,2,2,1
 mt_730209262,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-11-29T23:30:00Z,Boca Juniors,Gimnasia y Esgrima,tm_91813,tm_47685,0,0,1
-mt_208590628,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,scheduled,2026-12-06T21:00:00Z,Rosario Central,Boca Juniors,tm_38728,tm_91813,,,0
-mt_513871255,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,scheduled,2026-12-06T21:00:00Z,River Plate,CA Independiente,tm_26071,tm_79355,,,0
+mt_513871255,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,scheduled,2026-12-06T22:00:00Z,River Plate,CA Independiente,tm_26071,tm_79355,,,0
+mt_208590628,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,scheduled,2026-12-07T01:00:00Z,Rosario Central,Boca Juniors,tm_38728,tm_91813,,,0
 mt_363867823,comp_4540,Liga Profesional de Fútbol,sn_6120504,1,finished,2025-07-11T18:30:00Z,Aldosivi,Central Córdoba,tm_699356,tm_6118804,0,0,1
 mt_191095089,comp_4540,Liga Profesional de Fútbol,sn_6120504,1,finished,2025-07-11T23:00:00Z,Talleres,San Lorenzo,tm_10567,tm_26068,1,2,1
 mt_979178131,comp_4540,Liga Profesional de Fútbol,sn_6120504,1,finished,2025-07-12T19:00:00Z,Rosario Central,Godoy Cruz,tm_38728,tm_00100,1,1,1
@@ -28022,16 +28022,16 @@ mt_986406841,comp_4795,Brasileirão Série A,sn_8459352,37,finished,2026-11-29T2
 mt_641581456,comp_4795,Brasileirão Série A,sn_8459352,37,finished,2026-11-29T21:30:00Z,Mirassol,Athletico,tm_988681,tm_36261,3,0,1
 mt_732012364,comp_4795,Brasileirão Série A,sn_8459352,37,finished,2026-11-29T21:30:00Z,Internacional,Red Bull Bragantino,tm_62523,tm_74002,1,0,1
 mt_732012302,comp_4795,Brasileirão Série A,sn_8459352,37,finished,2026-11-29T22:30:00Z,Atlético Mineiro,Vasco da Gama,tm_36272,tm_01922,0,2,1
-mt_209839016,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Vasco da Gama,Vitória,tm_01922,tm_97470,,,0
-mt_986406832,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Flamengo,Chapecoense,tm_22917,tm_460410,,,0
-mt_517367193,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Santos,Botafogo,tm_83636,tm_83640,,,0
-mt_028978255,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Palmeiras,Coritiba,tm_58387,tm_97417,,,0
-mt_465195624,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Red Bull Bragantino,Fluminense,tm_74002,tm_25892,,,0
-mt_641581468,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Cruzeiro,Internacional,tm_01988,tm_62523,,,0
-mt_370250730,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Grêmio,Mirassol,tm_66113,tm_988681,,,0
-mt_894624983,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Athletico,São Paulo,tm_36261,tm_25869,,,0
-mt_732012373,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Bahia,Atlético Mineiro,tm_40150,tm_36272,,,0
-mt_153743510,comp_4795,Brasileirão Série A,sn_8459352,38,scheduled,2026-12-03T00:30:00Z,Remo,Corinthians,tm_97432,tm_36208,,,0
+mt_209839016,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Vasco da Gama,Vitória,tm_01922,tm_97470,3,0,1
+mt_986406832,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Flamengo,Chapecoense,tm_22917,tm_460410,0,0,1
+mt_517367193,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Santos,Botafogo,tm_83636,tm_83640,4,0,1
+mt_028978255,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Palmeiras,Coritiba,tm_58387,tm_97417,1,1,1
+mt_465195624,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Red Bull Bragantino,Fluminense,tm_74002,tm_25892,2,1,1
+mt_641581468,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Cruzeiro,Internacional,tm_01988,tm_62523,3,2,1
+mt_370250730,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Grêmio,Mirassol,tm_66113,tm_988681,1,0,1
+mt_894624983,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Athletico,São Paulo,tm_36261,tm_25869,1,1,1
+mt_732012373,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Bahia,Atlético Mineiro,tm_40150,tm_36272,2,1,1
+mt_153743510,comp_4795,Brasileirão Série A,sn_8459352,38,finished,2026-12-03T00:30:00Z,Remo,Corinthians,tm_97432,tm_36208,0,3,1
 mt_622040462,comp_4795,Brasileirão Série A,sn_931641,1,finished,2023-04-15T19:00:00Z,Palmeiras,Cuiabá,tm_58387,tm_931189,2,1,1
 mt_366474858,comp_4795,Brasileirão Série A,sn_931641,1,finished,2023-04-15T19:00:00Z,América Mineiro,Fluminense,tm_58318,tm_25892,0,3,1
 mt_400262645,comp_4795,Brasileirão Série A,sn_931641,1,finished,2023-04-15T21:30:00Z,Botafogo,São Paulo,tm_83640,tm_25869,2,1,1
@@ -33977,12 +33977,12 @@ mt_644080363,comp_6387,Scottish Premiership,sn_8406037,15,finished,2026-11-28T15
 mt_377454831,comp_6387,Scottish Premiership,sn_8406037,15,finished,2026-11-28T15:00:00Z,Rangers,Falkirk FC,tm_20535,tm_51874,2,1,1
 mt_511969257,comp_6387,Scottish Premiership,sn_8406037,15,finished,2026-11-28T17:45:00Z,Motherwell,Hibernian,tm_64165,tm_02173,3,0,1
 mt_988303190,comp_6387,Scottish Premiership,sn_8406037,15,finished,2026-11-29T15:00:00Z,Heart of Midlothian,Celtic,tm_51862,tm_98708,3,1,1
-mt_022575401,comp_6387,Scottish Premiership,sn_8406037,16,scheduled,2026-12-02T19:45:00Z,Falkirk FC,Motherwell,tm_51874,tm_64165,,,0
-mt_466292746,comp_6387,Scottish Premiership,sn_8406037,16,scheduled,2026-12-02T19:45:00Z,Dundee FC,Celtic,tm_37653,tm_98708,,,0
-mt_899727586,comp_6387,Scottish Premiership,sn_8406037,16,scheduled,2026-12-02T19:45:00Z,Heart of Midlothian,Aberdeen,tm_51862,tm_46091,,,0
-mt_733616976,comp_6387,Scottish Premiership,sn_8406037,16,scheduled,2026-12-02T19:45:00Z,Kilmarnock,Hibernian,tm_37034,tm_02173,,,0
-mt_155848011,comp_6387,Scottish Premiership,sn_8406037,16,scheduled,2026-12-02T19:45:00Z,Rangers,Dundee United,tm_20535,tm_73411,,,0
-mt_200131733,comp_6387,Scottish Premiership,sn_8406037,16,scheduled,2026-12-02T19:45:00Z,St. Johnstone,St. Mirren,tm_89488,tm_73422,,,0
+mt_022575401,comp_6387,Scottish Premiership,sn_8406037,16,finished,2026-12-02T19:45:00Z,Falkirk FC,Motherwell,tm_51874,tm_64165,1,1,1
+mt_466292746,comp_6387,Scottish Premiership,sn_8406037,16,finished,2026-12-02T19:45:00Z,Dundee FC,Celtic,tm_37653,tm_98708,1,3,1
+mt_899727586,comp_6387,Scottish Premiership,sn_8406037,16,finished,2026-12-02T19:45:00Z,Heart of Midlothian,Aberdeen,tm_51862,tm_46091,4,1,1
+mt_733616976,comp_6387,Scottish Premiership,sn_8406037,16,finished,2026-12-02T19:45:00Z,Kilmarnock,Hibernian,tm_37034,tm_02173,1,2,1
+mt_155848011,comp_6387,Scottish Premiership,sn_8406037,16,finished,2026-12-02T19:45:00Z,Rangers,Dundee United,tm_20535,tm_73411,3,0,1
+mt_200131733,comp_6387,Scottish Premiership,sn_8406037,16,finished,2026-12-02T19:45:00Z,St. Johnstone,St. Mirren,tm_89488,tm_73422,1,4,1
 mt_988303206,comp_6387,Scottish Premiership,sn_8406037,17,scheduled,2026-12-05T15:00:00Z,Aberdeen,Dundee United,tm_46091,tm_73411,,,0
 mt_511969468,comp_6387,Scottish Premiership,sn_8406037,17,scheduled,2026-12-05T15:00:00Z,Celtic,St. Johnstone,tm_98708,tm_89488,,,0
 mt_022575372,comp_6387,Scottish Premiership,sn_8406037,17,scheduled,2026-12-05T15:00:00Z,Dundee FC,Falkirk FC,tm_37653,tm_51874,,,0
@@ -47904,8 +47904,8 @@ mt_511569258,comp_8814,LaLiga,sn_8407970,14,finished,2026-11-29T15:15:00Z,Deport
 mt_200231623,comp_8814,LaLiga,sn_8407970,14,finished,2026-11-29T17:30:00Z,Celta Vigo,Villarreal,tm_20116,tm_73664,1,2,1
 mt_733762493,comp_8814,LaLiga,sn_8407970,14,finished,2026-11-29T20:00:00Z,Real Sociedad,Sevilla,tm_02555,tm_51959,2,4,1
 mt_988903196,comp_8814,LaLiga,sn_8407970,14,finished,2026-11-30T20:00:00Z,Espanyol,Getafe,tm_02599,tm_73740,0,0,1
-mt_022058245,comp_8814,LaLiga,sn_8407970,23,scheduled,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,tm_02555,tm_73673,,,0
-mt_899874954,comp_8814,LaLiga,sn_8407970,23,scheduled,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,tm_37445,tm_64681,,,0
+mt_022058245,comp_8814,LaLiga,sn_8407970,23,finished,2026-12-02T18:00:00Z,Real Sociedad,Real Madrid,tm_02555,tm_73673,0,4,1
+mt_899874954,comp_8814,LaLiga,sn_8407970,23,finished,2026-12-02T20:30:00Z,Barcelona,Atlético Madrid,tm_37445,tm_64681,2,1,1
 mt_466425089,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-04T20:00:00Z,Deportivo Alavés,Espanyol,tm_46488,tm_02599,,,0
 mt_022058158,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-05T13:00:00Z,Racing de Santander,Deportivo La Coruña,tm_46499,tm_98394,,,0
 mt_899874370,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-05T15:15:00Z,Rayo Vallecano,Levante UD,tm_89774,tm_73725,,,0
@@ -55922,7 +55922,9 @@ mt_468414279,comp_9799,MLS,sn_8454787,,finished,2026-11-28T21:30:00Z,Philadelphi
 mt_645853589,comp_9799,MLS,sn_8454787,,finished,2026-11-28T23:30:00Z,FC Cincinnati,Nashville SC,tm_3714078,tm_9241601,1,0,1
 mt_649656031,comp_9799,MLS,sn_8454787,,finished,2026-11-29T01:30:00Z,Los Angeles FC,St.Louis City,tm_1068777,tm_5357142,4,1,1
 mt_156171850,comp_9799,MLS,sn_8454787,,finished,2026-11-29T03:45:00Z,Portland Timbers,FC Dallas,tm_377026,tm_98106,2,2,1
-mt_372650527,comp_9799,MLS,sn_8454787,,scheduled,2026-12-03T00:00:00Z,New England Revolution,Philadelphia Union,tm_20633,tm_536435,,,0
-mt_029178797,comp_9799,MLS,sn_8454787,,scheduled,2026-12-03T01:30:00Z,St.Louis City,Los Angeles FC,tm_5357142,tm_1068777,,,0
-mt_372655547,comp_9799,MLS,sn_8454787,,scheduled,2026-12-03T03:00:00Z,San Jose Earthquakes,Houston Dynamo,tm_460479,tm_89986,,,0
+mt_372650527,comp_9799,MLS,sn_8454787,,finished,2026-12-03T00:00:00Z,New England Revolution,Philadelphia Union,tm_20633,tm_536435,2,1,1
+mt_029178797,comp_9799,MLS,sn_8454787,,finished,2026-12-03T01:30:00Z,St.Louis City,Los Angeles FC,tm_5357142,tm_1068777,1,0,1
+mt_372655547,comp_9799,MLS,sn_8454787,,finished,2026-12-03T03:00:00Z,San Jose Earthquakes,Houston Dynamo,tm_460479,tm_89986,3,1,1
+mt_157493007,comp_9799,MLS,sn_8454787,195,scheduled,2026-12-06T00:30:00Z,New England Revolution,Columbus Crew,tm_20633,tm_02201,,,0
 mt_645821332,comp_9799,MLS,sn_8454787,195,scheduled,2026-12-06T17:00:00Z,Charlotte FC,FC Cincinnati,tm_8670388,tm_3714078,,,0
+mt_208359661,comp_9799,MLS,sn_8454787,227,scheduled,2026-12-06T20:30:00Z,FC Dallas,St.Louis City,tm_98106,tm_5357142,,,0
