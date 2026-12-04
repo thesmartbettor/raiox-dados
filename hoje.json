@@ -1,553 +1,2195 @@
 {
- "gerado_em": "2026-12-03T06:26:04-03:00",
- "data_brasilia": "2026-12-03",
+ "gerado_em": "2026-12-04T06:25:58-03:00",
+ "data_brasilia": "2026-12-04",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
  "observacoes": [],
  "jogos_hoje": [
   {
-   "hora_brasilia": "00:00",
-   "competicao": "MLS",
-   "mandante": "San Jose Earthquakes",
-   "visitante": "Houston Dynamo",
-   "status": "finished",
-   "rodada": null,
-   "match_id": "mt_372655547",
-   "data_hora_utc": "2026-12-03T03:00:00Z",
+   "hora_brasilia": "14:00",
+   "competicao": "Trendyol Süper Lig",
+   "mandante": "Galatasaray",
+   "visitante": "Çaykur Rizespor",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_150435798",
+   "data_hora_utc": "2026-12-04T17:00:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-28",
-     "competicao": "MLS",
+     "data": "2026-11-30",
+     "competicao": "Trendyol Süper Lig",
      "local": "fora",
-     "adversario": "Houston Dynamo",
-     "placar": "3 x 2",
-     "resultado": "D"
+     "adversario": "Beşiktaş",
+     "placar": "1 x 1",
+     "resultado": "E"
     },
     {
-     "data": "2026-11-25",
-     "competicao": "MLS",
+     "data": "2026-11-21",
+     "competicao": "Trendyol Süper Lig",
      "local": "casa",
-     "adversario": "Houston Dynamo",
+     "adversario": "Samsunspor",
      "placar": "2 x 1",
      "resultado": "V"
     },
     {
      "data": "2026-11-07",
-     "competicao": "MLS",
-     "local": "fora",
-     "adversario": "Minnesota United",
-     "placar": "3 x 1",
-     "resultado": "D"
+     "competicao": "Trendyol Süper Lig",
+     "local": "casa",
+     "adversario": "Amed Sportif Faaliyetler",
+     "placar": "4 x 3",
+     "resultado": "V"
     },
     {
-     "data": "2026-10-31",
-     "competicao": "MLS",
+     "data": "2026-10-30",
+     "competicao": "Trendyol Süper Lig",
+     "local": "fora",
+     "adversario": "Konyaspor",
+     "placar": "0 x 4",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-26",
+     "competicao": "Trendyol Süper Lig",
      "local": "casa",
-     "adversario": "Real Salt Lake",
+     "adversario": "Fenerbahçe",
+     "placar": "2 x 1",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-27",
+     "competicao": "Trendyol Süper Lig",
+     "local": "casa",
+     "adversario": "Kasımpaşa",
+     "placar": "3 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Trendyol Süper Lig",
+     "local": "fora",
+     "adversario": "Amed Sportif Faaliyetler",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Trendyol Süper Lig",
+     "local": "casa",
+     "adversario": "Erzurumspor FK",
      "placar": "2 x 1",
      "resultado": "V"
     },
     {
-     "data": "2026-10-28",
-     "competicao": "MLS",
+     "data": "2026-10-31",
+     "competicao": "Trendyol Süper Lig",
+     "local": "fora",
+     "adversario": "Kocaelispor",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-26",
+     "competicao": "Trendyol Süper Lig",
      "local": "casa",
-     "adversario": "Colorado Rapids",
+     "adversario": "Trabzonspor",
+     "placar": "3 x 4",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-08",
+     "liga": "Süper Lig",
+     "mandante": "Çaykur Rizespor",
+     "visitante": "Galatasaray",
+     "placar": "0 x 3"
+    },
+    {
+     "data": "2025-08-30",
+     "liga": "Süper Lig",
+     "mandante": "Galatasaray",
+     "visitante": "Çaykur Rizespor",
+     "placar": "3 x 1"
+    },
+    {
+     "data": "2025-02-17",
+     "liga": "Süper Lig",
+     "mandante": "Çaykur Rizespor",
+     "visitante": "Galatasaray",
+     "placar": "1 x 2"
+    },
+    {
+     "data": "2024-09-14",
+     "liga": "Süper Lig",
+     "mandante": "Galatasaray",
+     "visitante": "Çaykur Rizespor",
+     "placar": "5 x 0"
+    },
+    {
+     "data": "2024-03-08",
+     "liga": "Süper Lig",
+     "mandante": "Galatasaray",
+     "visitante": "Çaykur Rizespor",
+     "placar": "6 x 2"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "14:30",
+   "competicao": "2. Bundesliga",
+   "mandante": "Arminia Bielefeld",
+   "visitante": "SG Dynamo Dresden",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_200253782",
+   "data_hora_utc": "2026-12-04T17:30:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-29",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "SpVgg Greuther Fürth",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-20",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "1. FC Magdeburg",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "Holstein Kiel",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "Eintracht Braunschweig",
+     "placar": "3 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-24",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "Hertha BSC",
+     "placar": "1 x 0",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "FC St. Pauli",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-22",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "1. FC Kaiserslautern",
      "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "SpVgg Greuther Fürth",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-01",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "Hannover 96",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-25",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "Holstein Kiel",
+     "placar": "3 x 0",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-01",
+     "liga": "2. Bundesliga",
+     "mandante": "SG Dynamo Dresden",
+     "visitante": "Arminia Bielefeld",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2025-08-24",
+     "liga": "2. Bundesliga",
+     "mandante": "Arminia Bielefeld",
+     "visitante": "SG Dynamo Dresden",
+     "placar": "1 x 2"
+    },
+    {
+     "data": "2020-06-15",
+     "liga": "2. Bundesliga",
+     "mandante": "Arminia Bielefeld",
+     "visitante": "SG Dynamo Dresden",
+     "placar": "4 x 0"
+    },
+    {
+     "data": "2019-10-26",
+     "liga": "2. Bundesliga",
+     "mandante": "SG Dynamo Dresden",
+     "visitante": "Arminia Bielefeld",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2019-01-30",
+     "liga": "2. Bundesliga",
+     "mandante": "SG Dynamo Dresden",
+     "visitante": "Arminia Bielefeld",
+     "placar": "3 x 4"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "14:30",
+   "competicao": "2. Bundesliga",
+   "mandante": "Energie Cottbus",
+   "visitante": "VfL Osnabrück",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_022017351",
+   "data_hora_utc": "2026-12-04T17:30:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-29",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "1. FC Magdeburg",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-22",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "Hertha BSC",
+     "placar": "0 x 4",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "Eintracht Braunschweig",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "VfL Bochum 1848",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-24",
+     "competicao": "2. Bundesliga",
+     "local": "fora",
+     "adversario": "1. FC Heidenheim",
+     "placar": "1 x 1",
      "resultado": "E"
     }
    ],
    "ultimos_jogos_visitante": [
     {
      "data": "2026-11-28",
-     "competicao": "MLS",
+     "competicao": "2. Bundesliga",
      "local": "casa",
-     "adversario": "San Jose Earthquakes",
-     "placar": "3 x 2",
-     "resultado": "V"
+     "adversario": "Hannover 96",
+     "placar": "0 x 1",
+     "resultado": "D"
     },
     {
-     "data": "2026-11-25",
-     "competicao": "MLS",
+     "data": "2026-11-22",
+     "competicao": "2. Bundesliga",
      "local": "fora",
-     "adversario": "San Jose Earthquakes",
-     "placar": "2 x 1",
-     "resultado": "D"
+     "adversario": "Karlsruher SC",
+     "placar": "0 x 0",
+     "resultado": "E"
     },
     {
      "data": "2026-11-07",
-     "competicao": "MLS",
+     "competicao": "2. Bundesliga",
      "local": "casa",
-     "adversario": "St.Louis City",
+     "adversario": "1. FC Kaiserslautern",
      "placar": "0 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-11-01",
-     "competicao": "MLS",
+     "data": "2026-10-31",
+     "competicao": "2. Bundesliga",
      "local": "fora",
-     "adversario": "Portland Timbers",
-     "placar": "3 x 1",
+     "adversario": "VfL Wolfsburg",
+     "placar": "2 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-10-28",
-     "competicao": "MLS",
-     "local": "fora",
-     "adversario": "Seattle Sounders FC",
-     "placar": "0 x 1",
+     "data": "2026-10-25",
+     "competicao": "2. Bundesliga",
+     "local": "casa",
+     "adversario": "SpVgg Greuther Fürth",
+     "placar": "3 x 0",
      "resultado": "V"
     }
    ],
    "confronto_direto": [
     {
+     "data": "2011-03-13",
+     "liga": "2. Bundesliga",
+     "mandante": "Energie Cottbus",
+     "visitante": "VfL Osnabrück",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2010-10-22",
+     "liga": "2. Bundesliga",
+     "mandante": "VfL Osnabrück",
+     "visitante": "Energie Cottbus",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2004-02-29",
+     "liga": "2. Bundesliga",
+     "mandante": "VfL Osnabrück",
+     "visitante": "Energie Cottbus",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2003-09-14",
+     "liga": "2. Bundesliga",
+     "mandante": "Energie Cottbus",
+     "visitante": "VfL Osnabrück",
+     "placar": "3 x 0"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:00",
+   "competicao": "Eredivisie",
+   "mandante": "SC Telstar",
+   "visitante": "FC Groningen",
+   "status": "scheduled",
+   "rodada": 15,
+   "match_id": "mt_733044146",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
      "data": "2026-11-28",
-     "liga": "MLS",
-     "mandante": "Houston Dynamo",
-     "visitante": "San Jose Earthquakes",
-     "placar": "3 x 2"
+     "competicao": "Eredivisie",
+     "local": "fora",
+     "adversario": "Excelsior",
+     "placar": "1 x 0",
+     "resultado": "D"
     },
     {
-     "data": "2026-11-25",
-     "liga": "MLS",
-     "mandante": "San Jose Earthquakes",
-     "visitante": "Houston Dynamo",
-     "placar": "2 x 1"
+     "data": "2026-11-21",
+     "competicao": "Eredivisie",
+     "local": "casa",
+     "adversario": "PEC Zwolle",
+     "placar": "1 x 3",
+     "resultado": "D"
     },
     {
-     "data": "2026-09-13",
-     "liga": "MLS",
-     "mandante": "San Jose Earthquakes",
-     "visitante": "Houston Dynamo",
+     "data": "2026-11-07",
+     "competicao": "Eredivisie",
+     "local": "fora",
+     "adversario": "Fortuna Sittard",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-01",
+     "competicao": "Eredivisie",
+     "local": "casa",
+     "adversario": "FC Utrecht",
+     "placar": "4 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Eredivisie",
+     "local": "fora",
+     "adversario": "Go Ahead Eagles",
+     "placar": "3 x 2",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-27",
+     "competicao": "Eredivisie",
+     "local": "casa",
+     "adversario": "Willem II Tilburg",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Eredivisie",
+     "local": "casa",
+     "adversario": "SC Heerenveen",
+     "placar": "1 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Eredivisie",
+     "local": "fora",
+     "adversario": "AZ Alkmaar",
+     "placar": "4 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-01",
+     "competicao": "Eredivisie",
+     "local": "casa",
+     "adversario": "Sparta Rotterdam",
+     "placar": "2 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-25",
+     "competicao": "Eredivisie",
+     "local": "fora",
+     "adversario": "NEC Nijmegen",
+     "placar": "2 x 2",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-04-04",
+     "liga": "Eredivisie",
+     "mandante": "SC Telstar",
+     "visitante": "FC Groningen",
+     "placar": "0 x 2"
+    },
+    {
+     "data": "2025-09-20",
+     "liga": "Eredivisie",
+     "mandante": "FC Groningen",
+     "visitante": "SC Telstar",
+     "placar": "2 x 0"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:00",
+   "competicao": "Ligue 2",
+   "mandante": "Annecy FC",
+   "visitante": "Stade Lavallois",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_155800574",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Clermont Foot",
+     "placar": "4 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "US Boulogne Côte-d'Opale",
+     "placar": "3 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Montpellier",
+     "placar": "0 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Sochaux",
+     "placar": "1 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Nancy",
+     "placar": "1 x 2",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-21",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Montpellier",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Saint-Étienne",
+     "placar": "2 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "US Boulogne Côte-d'Opale",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Nancy",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Clermont Foot",
+     "placar": "3 x 3",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-13",
+     "liga": "Ligue 2",
+     "mandante": "Stade Lavallois",
+     "visitante": "Annecy FC",
+     "placar": "2 x 2"
+    },
+    {
+     "data": "2025-10-03",
+     "liga": "Ligue 2",
+     "mandante": "Annecy FC",
+     "visitante": "Stade Lavallois",
+     "placar": "0 x 0"
+    },
+    {
+     "data": "2025-02-07",
+     "liga": "Ligue 2",
+     "mandante": "Stade Lavallois",
+     "visitante": "Annecy FC",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2024-10-25",
+     "liga": "Ligue 2",
+     "mandante": "Annecy FC",
+     "visitante": "Stade Lavallois",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2024-04-13",
+     "liga": "Ligue 2",
+     "mandante": "Stade Lavallois",
+     "visitante": "Annecy FC",
+     "placar": "0 x 3"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:00",
+   "competicao": "Ligue 2",
+   "mandante": "Clermont Foot",
+   "visitante": "Metz",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_200166089",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Annecy FC",
+     "placar": "4 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Rodez AF",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Nantes",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Guingamp",
+     "placar": "0 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Stade Lavallois",
+     "placar": "3 x 3",
+     "resultado": "E"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "US Boulogne Côte-d'Opale",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Montpellier",
+     "placar": "2 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Pau FC",
+     "placar": "1 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "USL Dunkerque",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-17",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Sochaux",
+     "placar": "3 x 2",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2025-02-08",
+     "liga": "Ligue 2",
+     "mandante": "Metz",
+     "visitante": "Clermont Foot",
+     "placar": "3 x 1"
+    },
+    {
+     "data": "2024-11-22",
+     "liga": "Ligue 2",
+     "mandante": "Clermont Foot",
+     "visitante": "Metz",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2024-03-10",
+     "liga": "Ligue 1",
+     "mandante": "Metz",
+     "visitante": "Clermont Foot",
      "placar": "1 x 0"
     },
     {
-     "data": "2026-09-12",
-     "liga": "MLS",
-     "mandante": "San Jose Earthquakes",
-     "visitante": "Houston Dynamo",
-     "placar": "1 x 0"
+     "data": "2023-08-27",
+     "liga": "Ligue 1",
+     "mandante": "Clermont Foot",
+     "visitante": "Metz",
+     "placar": "0 x 1"
     },
     {
-     "data": "2026-08-30",
-     "liga": "MLS",
-     "mandante": "Houston Dynamo",
-     "visitante": "San Jose Earthquakes",
+     "data": "2022-04-17",
+     "liga": "Ligue 1",
+     "mandante": "Metz",
+     "visitante": "Clermont Foot",
+     "placar": "1 x 1"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:00",
+   "competicao": "Ligue 2",
+   "mandante": "Dijon",
+   "visitante": "Sochaux",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_988311847",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Nancy",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Red Star FC",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Grenoble Foot 38",
+     "placar": "1 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-24",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Rodez AF",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Stade de Reims",
+     "placar": "4 x 2",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-23",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "USL Dunkerque",
+     "placar": "2 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Nancy",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-02",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Stade de Reims",
+     "placar": "2 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Annecy FC",
+     "placar": "1 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-17",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Metz",
+     "placar": "3 x 2",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2023-05-01",
+     "liga": "Ligue 2",
+     "mandante": "Sochaux",
+     "visitante": "Dijon",
+     "placar": "0 x 2"
+    },
+    {
+     "data": "2022-09-10",
+     "liga": "Ligue 2",
+     "mandante": "Dijon",
+     "visitante": "Sochaux",
+     "placar": "0 x 2"
+    },
+    {
+     "data": "2022-05-14",
+     "liga": "Ligue 2",
+     "mandante": "Sochaux",
+     "visitante": "Dijon",
+     "placar": "2 x 2"
+    },
+    {
+     "data": "2021-07-26",
+     "liga": "Ligue 2",
+     "mandante": "Dijon",
+     "visitante": "Sochaux",
+     "placar": "1 x 3"
+    },
+    {
+     "data": "2016-02-12",
+     "liga": "Ligue 2",
+     "mandante": "Dijon",
+     "visitante": "Sochaux",
+     "placar": "2 x 2"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:00",
+   "competicao": "Ligue 2",
+   "mandante": "US Boulogne Côte-d'Opale",
+   "visitante": "Pau FC",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_511922131",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Metz",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Annecy FC",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Stade Lavallois",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-26",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Stade de Reims",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Grenoble Foot 38",
+     "placar": "0 x 2",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Red Star FC",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Nantes",
+     "placar": "0 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Metz",
+     "placar": "1 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Grenoble Foot 38",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Guingamp",
+     "placar": "1 x 2",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-13",
+     "liga": "Ligue 2",
+     "mandante": "Pau FC",
+     "visitante": "US Boulogne Côte-d'Opale",
+     "placar": "1 x 2"
+    },
+    {
+     "data": "2025-09-19",
+     "liga": "Ligue 2",
+     "mandante": "US Boulogne Côte-d'Opale",
+     "visitante": "Pau FC",
+     "placar": "0 x 3"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:00",
+   "competicao": "Ligue 2",
+   "mandante": "Grenoble Foot 38",
+   "visitante": "Guingamp",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_466277618",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-23",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Nantes",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Stade de Reims",
+     "placar": "3 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Dijon",
+     "placar": "1 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Pau FC",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "US Boulogne Côte-d'Opale",
+     "placar": "0 x 2",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-20",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Rodez AF",
+     "placar": "1 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "USL Dunkerque",
+     "placar": "3 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Saint-Étienne",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Clermont Foot",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-16",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Pau FC",
+     "placar": "1 x 2",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-04-10",
+     "liga": "Ligue 2",
+     "mandante": "Guingamp",
+     "visitante": "Grenoble Foot 38",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2025-10-28",
+     "liga": "Ligue 2",
+     "mandante": "Grenoble Foot 38",
+     "visitante": "Guingamp",
+     "placar": "0 x 0"
+    },
+    {
+     "data": "2025-02-21",
+     "liga": "Ligue 2",
+     "mandante": "Grenoble Foot 38",
+     "visitante": "Guingamp",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2024-11-02",
+     "liga": "Ligue 2",
+     "mandante": "Guingamp",
+     "visitante": "Grenoble Foot 38",
+     "placar": "3 x 0"
+    },
+    {
+     "data": "2024-03-30",
+     "liga": "Ligue 2",
+     "mandante": "Grenoble Foot 38",
+     "visitante": "Guingamp",
      "placar": "0 x 0"
     }
    ]
   },
   {
-   "hora_brasilia": "17:00",
-   "competicao": "Premier League",
-   "mandante": "Tottenham Hotspur",
-   "visitante": "Fulham",
+   "hora_brasilia": "16:00",
+   "competicao": "Ligue 2",
+   "mandante": "Montpellier",
+   "visitante": "Nantes",
    "status": "scheduled",
-   "rodada": 13,
-   "match_id": "mt_511976357",
-   "data_hora_utc": "2026-12-03T20:00:00Z",
+   "rodada": 14,
+   "match_id": "mt_644033455",
+   "data_hora_utc": "2026-12-04T19:00:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-29",
-     "competicao": "Premier League",
-     "local": "fora",
-     "adversario": "Sunderland",
-     "placar": "0 x 2",
-     "resultado": "V"
-    },
-    {
      "data": "2026-11-21",
-     "competicao": "Premier League",
-     "local": "casa",
-     "adversario": "Ipswich Town",
-     "placar": "2 x 0",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-07",
-     "competicao": "Premier League",
+     "competicao": "Ligue 2",
      "local": "fora",
-     "adversario": "Leeds United",
+     "adversario": "Stade Lavallois",
      "placar": "1 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-10-31",
-     "competicao": "Premier League",
+     "data": "2026-11-06",
+     "competicao": "Ligue 2",
      "local": "casa",
-     "adversario": "Crystal Palace",
+     "adversario": "Metz",
+     "placar": "2 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Annecy FC",
+     "placar": "0 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-26",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Red Star FC",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-19",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Rodez AF",
+     "placar": "0 x 3",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-23",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Grenoble Foot 38",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Pau FC",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "Clermont Foot",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-24",
+     "competicao": "Ligue 2",
+     "local": "fora",
+     "adversario": "Saint-Étienne",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-17",
+     "competicao": "Ligue 2",
+     "local": "casa",
+     "adversario": "USL Dunkerque",
+     "placar": "2 x 3",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2025-05-17",
+     "liga": "Ligue 1",
+     "mandante": "Nantes",
+     "visitante": "Montpellier",
+     "placar": "3 x 0"
+    },
+    {
+     "data": "2024-08-31",
+     "liga": "Ligue 1",
+     "mandante": "Montpellier",
+     "visitante": "Nantes",
+     "placar": "1 x 3"
+    },
+    {
+     "data": "2024-04-26",
+     "liga": "Ligue 1",
+     "mandante": "Montpellier",
+     "visitante": "Nantes",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2023-10-22",
+     "liga": "Ligue 1",
+     "mandante": "Nantes",
+     "visitante": "Montpellier",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2023-05-20",
+     "liga": "Ligue 1",
+     "mandante": "Nantes",
+     "visitante": "Montpellier",
+     "placar": "0 x 3"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:30",
+   "competicao": "Bundesliga",
+   "mandante": "FC Bayern München",
+   "visitante": "SC Paderborn 07",
+   "status": "scheduled",
+   "rodada": 12,
+   "match_id": "mt_644620426",
+   "data_hora_utc": "2026-12-04T19:30:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "Bundesliga",
+     "local": "fora",
+     "adversario": "Hamburger SV",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-20",
+     "competicao": "Bundesliga",
+     "local": "casa",
+     "adversario": "1. FC Köln",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Bundesliga",
+     "local": "fora",
+     "adversario": "1. FSV Mainz 05",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Bundesliga",
+     "local": "casa",
+     "adversario": "Borussia Dortmund",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-25",
+     "competicao": "Bundesliga",
+     "local": "fora",
+     "adversario": "SC Freiburg",
+     "placar": "1 x 3",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "Bundesliga",
+     "local": "casa",
+     "adversario": "FC Schalke 04",
+     "placar": "8 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Bundesliga",
+     "local": "fora",
+     "adversario": "Bayer 04 Leverkusen",
+     "placar": "4 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Bundesliga",
+     "local": "casa",
+     "adversario": "Eintracht Frankfurt",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Bundesliga",
+     "local": "fora",
+     "adversario": "Borussia M'gladbach",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-24",
+     "competicao": "Bundesliga",
+     "local": "casa",
+     "adversario": "Hamburger SV",
+     "placar": "1 x 0",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2020-02-21",
+     "liga": "Bundesliga",
+     "mandante": "FC Bayern München",
+     "visitante": "SC Paderborn 07",
+     "placar": "3 x 2"
+    },
+    {
+     "data": "2019-09-28",
+     "liga": "Bundesliga",
+     "mandante": "SC Paderborn 07",
+     "visitante": "FC Bayern München",
+     "placar": "2 x 3"
+    },
+    {
+     "data": "2015-02-21",
+     "liga": "Bundesliga",
+     "mandante": "SC Paderborn 07",
+     "visitante": "FC Bayern München",
+     "placar": "0 x 6"
+    },
+    {
+     "data": "2014-09-23",
+     "liga": "Bundesliga",
+     "mandante": "FC Bayern München",
+     "visitante": "SC Paderborn 07",
+     "placar": "4 x 0"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:30",
+   "competicao": "Serie B",
+   "mandante": "Pisa",
+   "visitante": "Sampdoria",
+   "status": "scheduled",
+   "rodada": 15,
+   "match_id": "mt_467000707",
+   "data_hora_utc": "2026-12-04T19:30:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Arezzo",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Modena",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Empoli",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Südtirol",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-01",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Avellino",
+     "placar": "2 x 0",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Cremonese",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Padova",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Benevento",
+     "placar": "3 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Carrarese",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Virtus Entella",
+     "placar": "2 x 0",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2024-12-29",
+     "liga": "Serie B",
+     "mandante": "Sampdoria",
+     "visitante": "Pisa",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2024-11-09",
+     "liga": "Serie B",
+     "mandante": "Pisa",
+     "visitante": "Sampdoria",
+     "placar": "3 x 0"
+    },
+    {
+     "data": "2024-02-10",
+     "liga": "Serie B",
+     "mandante": "Pisa",
+     "visitante": "Sampdoria",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2023-08-25",
+     "liga": "Serie B",
+     "mandante": "Sampdoria",
+     "visitante": "Pisa",
+     "placar": "0 x 2"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:45",
+   "competicao": "Ligue 1",
+   "mandante": "Toulouse",
+   "visitante": "Paris Saint-Germain",
+   "status": "scheduled",
+   "rodada": 13,
+   "match_id": "mt_644528304",
+   "data_hora_utc": "2026-12-04T19:45:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-29",
+     "competicao": "Ligue 1",
+     "local": "casa",
+     "adversario": "Stade Rennais",
+     "placar": "3 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Ligue 1",
+     "local": "fora",
+     "adversario": "RC Lens",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Ligue 1",
+     "local": "casa",
+     "adversario": "RC Strasbourg",
+     "placar": "3 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-01",
+     "competicao": "Ligue 1",
+     "local": "fora",
+     "adversario": "Olympique de Marseille",
+     "placar": "2 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-25",
+     "competicao": "Ligue 1",
+     "local": "casa",
+     "adversario": "Troyes",
+     "placar": "0 x 0",
+     "resultado": "E"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "Ligue 1",
+     "local": "casa",
+     "adversario": "Lorient",
      "placar": "2 x 0",
      "resultado": "V"
     },
     {
-     "data": "2026-10-24",
-     "competicao": "Premier League",
+     "data": "2026-11-21",
+     "competicao": "Ligue 1",
      "local": "fora",
-     "adversario": "Chelsea",
-     "placar": "0 x 2",
+     "adversario": "Nice",
+     "placar": "2 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Ligue 1",
+     "local": "casa",
+     "adversario": "Troyes",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Ligue 1",
+     "local": "fora",
+     "adversario": "Le Havre",
+     "placar": "1 x 5",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-26",
+     "competicao": "Ligue 1",
+     "local": "casa",
+     "adversario": "Olympique Lyonnais",
+     "placar": "2 x 0",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-04-03",
+     "liga": "Ligue 1",
+     "mandante": "Paris Saint-Germain",
+     "visitante": "Toulouse",
+     "placar": "3 x 1"
+    },
+    {
+     "data": "2025-08-30",
+     "liga": "Ligue 1",
+     "mandante": "Toulouse",
+     "visitante": "Paris Saint-Germain",
+     "placar": "3 x 6"
+    },
+    {
+     "data": "2025-02-15",
+     "liga": "Ligue 1",
+     "mandante": "Toulouse",
+     "visitante": "Paris Saint-Germain",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2024-11-22",
+     "liga": "Ligue 1",
+     "mandante": "Paris Saint-Germain",
+     "visitante": "Toulouse",
+     "placar": "3 x 0"
+    },
+    {
+     "data": "2024-05-12",
+     "liga": "Ligue 1",
+     "mandante": "Paris Saint-Germain",
+     "visitante": "Toulouse",
+     "placar": "1 x 3"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:45",
+   "competicao": "Serie A",
+   "mandante": "Bologna",
+   "visitante": "Roma",
+   "status": "scheduled",
+   "rodada": 14,
+   "match_id": "mt_733561705",
+   "data_hora_utc": "2026-12-04T19:45:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-27",
+     "competicao": "Serie A",
+     "local": "fora",
+     "adversario": "Venezia",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-22",
+     "competicao": "Serie A",
+     "local": "casa",
+     "adversario": "Udinese",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Serie A",
+     "local": "fora",
+     "adversario": "Parma",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "Serie A",
+     "local": "casa",
+     "adversario": "Monza",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-28",
+     "competicao": "Serie A",
+     "local": "fora",
+     "adversario": "Milan",
+     "placar": "2 x 4",
      "resultado": "V"
     }
    ],
    "ultimos_jogos_visitante": [
     {
      "data": "2026-11-29",
-     "competicao": "Premier League",
+     "competicao": "Serie A",
      "local": "casa",
-     "adversario": "Bournemouth",
-     "placar": "1 x 2",
-     "resultado": "D"
+     "adversario": "Monza",
+     "placar": "4 x 0",
+     "resultado": "V"
     },
     {
      "data": "2026-11-21",
-     "competicao": "Premier League",
+     "competicao": "Serie A",
      "local": "fora",
-     "adversario": "Manchester City",
-     "placar": "1 x 1",
-     "resultado": "E"
+     "adversario": "Parma",
+     "placar": "1 x 5",
+     "resultado": "V"
     },
     {
      "data": "2026-11-07",
-     "competicao": "Premier League",
+     "competicao": "Serie A",
      "local": "casa",
-     "adversario": "Newcastle United",
-     "placar": "1 x 1",
-     "resultado": "E"
+     "adversario": "Sassuolo",
+     "placar": "3 x 0",
+     "resultado": "V"
     },
     {
      "data": "2026-10-31",
-     "competicao": "Premier League",
+     "competicao": "Serie A",
      "local": "fora",
-     "adversario": "Aston Villa",
-     "placar": "1 x 1",
-     "resultado": "E"
+     "adversario": "Udinese",
+     "placar": "2 x 5",
+     "resultado": "V"
     },
     {
-     "data": "2026-10-24",
-     "competicao": "Premier League",
-     "local": "fora",
-     "adversario": "Coventry City",
-     "placar": "0 x 1",
+     "data": "2026-10-27",
+     "competicao": "Serie A",
+     "local": "casa",
+     "adversario": "Cagliari",
+     "placar": "4 x 2",
      "resultado": "V"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-03-01",
-     "liga": "Premier League",
-     "mandante": "Fulham",
-     "visitante": "Tottenham Hotspur",
-     "placar": "2 x 1"
+     "data": "2026-04-25",
+     "liga": "Serie A",
+     "mandante": "Bologna",
+     "visitante": "Roma",
+     "placar": "0 x 2"
     },
     {
-     "data": "2025-11-29",
-     "liga": "Premier League",
-     "mandante": "Tottenham Hotspur",
-     "visitante": "Fulham",
-     "placar": "1 x 2"
+     "data": "2025-08-23",
+     "liga": "Serie A",
+     "mandante": "Roma",
+     "visitante": "Bologna",
+     "placar": "1 x 0"
     },
     {
-     "data": "2025-03-16",
+     "data": "2025-01-12",
+     "liga": "Serie A",
+     "mandante": "Bologna",
+     "visitante": "Roma",
+     "placar": "2 x 2"
+    },
+    {
+     "data": "2024-11-10",
+     "liga": "Serie A",
+     "mandante": "Roma",
+     "visitante": "Bologna",
+     "placar": "2 x 3"
+    },
+    {
+     "data": "2024-04-22",
+     "liga": "Serie A",
+     "mandante": "Roma",
+     "visitante": "Bologna",
+     "placar": "1 x 3"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "17:00",
+   "competicao": "Championship",
+   "mandante": "Sheffield United",
+   "visitante": "West Ham United",
+   "status": "scheduled",
+   "rodada": 19,
+   "match_id": "mt_466280862",
+   "data_hora_utc": "2026-12-04T20:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Queens Park Rangers",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Southampton",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Watford",
+     "placar": "4 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Charlton Athletic",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-03",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Preston North End",
+     "placar": "2 x 3",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Stoke City",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Portsmouth",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Preston North End",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Blackburn Rovers",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-04",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Cardiff City",
+     "placar": "3 x 3",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2024-01-21",
      "liga": "Premier League",
-     "mandante": "Fulham",
-     "visitante": "Tottenham Hotspur",
+     "mandante": "Sheffield United",
+     "visitante": "West Ham United",
+     "placar": "2 x 2"
+    },
+    {
+     "data": "2023-09-30",
+     "liga": "Premier League",
+     "mandante": "West Ham United",
+     "visitante": "Sheffield United",
      "placar": "2 x 0"
     },
     {
-     "data": "2024-12-01",
+     "data": "2021-02-15",
      "liga": "Premier League",
-     "mandante": "Tottenham Hotspur",
-     "visitante": "Fulham",
+     "mandante": "West Ham United",
+     "visitante": "Sheffield United",
+     "placar": "3 x 0"
+    },
+    {
+     "data": "2020-11-22",
+     "liga": "Premier League",
+     "mandante": "Sheffield United",
+     "visitante": "West Ham United",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2020-01-10",
+     "liga": "Premier League",
+     "mandante": "Sheffield United",
+     "visitante": "West Ham United",
+     "placar": "1 x 0"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "17:00",
+   "competicao": "LaLiga",
+   "mandante": "Deportivo Alavés",
+   "visitante": "Espanyol",
+   "status": "scheduled",
+   "rodada": 15,
+   "match_id": "mt_466425089",
+   "data_hora_utc": "2026-12-04T20:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-28",
+     "competicao": "LaLiga",
+     "local": "fora",
+     "adversario": "Real Madrid",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "LaLiga",
+     "local": "casa",
+     "adversario": "Deportivo La Coruña",
+     "placar": "3 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "LaLiga",
+     "local": "fora",
+     "adversario": "Sevilla",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-31",
+     "competicao": "LaLiga",
+     "local": "fora",
+     "adversario": "Barcelona",
+     "placar": "6 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "LaLiga",
+     "local": "casa",
+     "adversario": "Málaga",
+     "placar": "1 x 1",
+     "resultado": "E"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-30",
+     "competicao": "LaLiga",
+     "local": "casa",
+     "adversario": "Getafe",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-20",
+     "competicao": "LaLiga",
+     "local": "fora",
+     "adversario": "Athletic Club",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "LaLiga",
+     "local": "casa",
+     "adversario": "Deportivo La Coruña",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "LaLiga",
+     "local": "fora",
+     "adversario": "Villarreal",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-24",
+     "competicao": "LaLiga",
+     "local": "fora",
+     "adversario": "Racing de Santander",
+     "placar": "2 x 1",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-01-30",
+     "liga": "La Liga",
+     "mandante": "Espanyol",
+     "visitante": "Deportivo Alavés",
+     "placar": "1 x 2"
+    },
+    {
+     "data": "2025-11-02",
+     "liga": "La Liga",
+     "mandante": "Deportivo Alavés",
+     "visitante": "Espanyol",
+     "placar": "2 x 1"
+    },
+    {
+     "data": "2025-02-22",
+     "liga": "La Liga",
+     "mandante": "Deportivo Alavés",
+     "visitante": "Espanyol",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2024-09-14",
+     "liga": "La Liga",
+     "mandante": "Espanyol",
+     "visitante": "Deportivo Alavés",
+     "placar": "3 x 2"
+    },
+    {
+     "data": "2022-05-11",
+     "liga": "La Liga",
+     "mandante": "Deportivo Alavés",
+     "visitante": "Espanyol",
+     "placar": "2 x 1"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "17:15",
+   "competicao": "Liga Portugal Betclic",
+   "mandante": "Sporting",
+   "visitante": "Marítimo",
+   "status": "scheduled",
+   "rodada": 13,
+   "match_id": "mt_644694386",
+   "data_hora_utc": "2026-12-04T20:15:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-11-29",
+     "competicao": "Liga Portugal Betclic",
+     "local": "fora",
+     "adversario": "FC Porto",
+     "placar": "2 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Liga Portugal Betclic",
+     "local": "casa",
+     "adversario": "Moreirense",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-30",
+     "competicao": "Liga Portugal Betclic",
+     "local": "fora",
+     "adversario": "Casa Pia",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-10-25",
+     "competicao": "Liga Portugal Betclic",
+     "local": "casa",
+     "adversario": "Académico Viseu FC",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-09",
+     "competicao": "Liga Portugal Betclic",
+     "local": "fora",
+     "adversario": "Sporting Braga",
+     "placar": "1 x 3",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-11-27",
+     "competicao": "Liga Portugal Betclic",
+     "local": "casa",
+     "adversario": "CD Nacional",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-01",
+     "competicao": "Liga Portugal Betclic",
+     "local": "casa",
+     "adversario": "Santa Clara",
+     "placar": "0 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-23",
+     "competicao": "Liga Portugal Betclic",
+     "local": "fora",
+     "adversario": "Vitória SC",
+     "placar": "5 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-10-10",
+     "competicao": "Liga Portugal Betclic",
+     "local": "casa",
+     "adversario": "FC Porto",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-09-19",
+     "competicao": "Liga Portugal Betclic",
+     "local": "fora",
+     "adversario": "Gil Vicente",
+     "placar": "1 x 1",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2023-05-13",
+     "liga": "Primeira Liga",
+     "mandante": "Sporting",
+     "visitante": "Marítimo",
+     "placar": "2 x 1"
+    },
+    {
+     "data": "2023-01-08",
+     "liga": "Primeira Liga",
+     "mandante": "Marítimo",
+     "visitante": "Sporting",
+     "placar": "1 x 0"
+    },
+    {
+     "data": "2022-02-26",
+     "liga": "Primeira Liga",
+     "mandante": "Marítimo",
+     "visitante": "Sporting",
      "placar": "1 x 1"
     },
     {
-     "data": "2024-03-16",
-     "liga": "Premier League",
-     "mandante": "Fulham",
-     "visitante": "Tottenham Hotspur",
-     "placar": "3 x 0"
+     "data": "2021-09-24",
+     "liga": "Primeira Liga",
+     "mandante": "Sporting",
+     "visitante": "Marítimo",
+     "placar": "1 x 0"
+    },
+    {
+     "data": "2021-05-19",
+     "liga": "Primeira Liga",
+     "mandante": "Sporting",
+     "visitante": "Marítimo",
+     "placar": "5 x 1"
     }
    ]
   }
  ],
  "resultados_ontem": [
   {
-   "hora_brasilia": "15:00",
-   "competicao": "LaLiga",
-   "mandante": "Real Sociedad",
-   "gols_mandante": 0,
-   "gols_visitante": 4,
-   "visitante": "Real Madrid",
-   "placar": "0 x 4",
-   "match_id": "mt_022058245"
-  },
-  {
-   "hora_brasilia": "16:30",
-   "competicao": "Premier League",
-   "mandante": "Chelsea",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Crystal Palace",
-   "placar": "2 x 1",
-   "match_id": "mt_155834777"
-  },
-  {
-   "hora_brasilia": "16:30",
-   "competicao": "Premier League",
-   "mandante": "Hull City",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Nottingham Forest",
-   "placar": "1 x 1",
-   "match_id": "mt_466259120"
-  },
-  {
-   "hora_brasilia": "16:30",
-   "competicao": "Premier League",
-   "mandante": "Liverpool",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Sunderland",
-   "placar": "2 x 1",
-   "match_id": "mt_377405248"
-  },
-  {
-   "hora_brasilia": "16:30",
-   "competicao": "Premier League",
-   "mandante": "Manchester City",
-   "gols_mandante": 2,
-   "gols_visitante": 0,
-   "visitante": "Leeds United",
-   "placar": "2 x 0",
-   "match_id": "mt_733621060"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Scottish Premiership",
-   "mandante": "Falkirk FC",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Motherwell",
-   "placar": "1 x 1",
-   "match_id": "mt_022575401"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Scottish Premiership",
-   "mandante": "Dundee FC",
-   "gols_mandante": 1,
-   "gols_visitante": 3,
-   "visitante": "Celtic",
-   "placar": "1 x 3",
-   "match_id": "mt_466292746"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Scottish Premiership",
-   "mandante": "Heart of Midlothian",
-   "gols_mandante": 4,
-   "gols_visitante": 1,
-   "visitante": "Aberdeen",
-   "placar": "4 x 1",
-   "match_id": "mt_899727586"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Scottish Premiership",
-   "mandante": "Kilmarnock",
-   "gols_mandante": 1,
-   "gols_visitante": 2,
-   "visitante": "Hibernian",
-   "placar": "1 x 2",
-   "match_id": "mt_733616976"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Scottish Premiership",
-   "mandante": "Rangers",
-   "gols_mandante": 3,
-   "gols_visitante": 0,
-   "visitante": "Dundee United",
-   "placar": "3 x 0",
-   "match_id": "mt_155848011"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Scottish Premiership",
-   "mandante": "St. Johnstone",
-   "gols_mandante": 1,
-   "gols_visitante": 4,
-   "visitante": "St. Mirren",
-   "placar": "1 x 4",
-   "match_id": "mt_200131733"
-  },
-  {
-   "hora_brasilia": "17:15",
-   "competicao": "Premier League",
-   "mandante": "Aston Villa",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Everton",
-   "placar": "2 x 1",
-   "match_id": "mt_644018552"
-  },
-  {
-   "hora_brasilia": "17:15",
-   "competicao": "Premier League",
-   "mandante": "Bournemouth",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "Brighton & Hove Albion",
-   "placar": "0 x 0",
-   "match_id": "mt_899742665"
-  },
-  {
-   "hora_brasilia": "17:15",
-   "competicao": "Premier League",
-   "mandante": "Brentford",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Arsenal",
-   "placar": "1 x 1",
-   "match_id": "mt_733621005"
-  },
-  {
-   "hora_brasilia": "17:15",
-   "competicao": "Premier League",
-   "mandante": "Newcastle United",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Manchester United",
-   "placar": "2 x 1",
-   "match_id": "mt_200193812"
-  },
-  {
-   "hora_brasilia": "17:30",
-   "competicao": "LaLiga",
-   "mandante": "Barcelona",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Atlético Madrid",
-   "placar": "2 x 1",
-   "match_id": "mt_899874954"
-  },
-  {
-   "hora_brasilia": "21:00",
+   "hora_brasilia": "00:00",
    "competicao": "MLS",
-   "mandante": "New England Revolution",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Philadelphia Union",
-   "placar": "2 x 1",
-   "match_id": "mt_372650527"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Vasco da Gama",
+   "mandante": "San Jose Earthquakes",
    "gols_mandante": 3,
-   "gols_visitante": 0,
-   "visitante": "Vitória",
-   "placar": "3 x 0",
-   "match_id": "mt_209839016"
+   "gols_visitante": 1,
+   "visitante": "Houston Dynamo",
+   "placar": "3 x 1",
+   "match_id": "mt_372655547"
   },
   {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Flamengo",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "Chapecoense",
-   "placar": "0 x 0",
-   "match_id": "mt_986406832"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Santos",
-   "gols_mandante": 4,
-   "gols_visitante": 0,
-   "visitante": "Botafogo",
-   "placar": "4 x 0",
-   "match_id": "mt_517367193"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Palmeiras",
+   "hora_brasilia": "17:00",
+   "competicao": "Premier League",
+   "mandante": "Tottenham Hotspur",
    "gols_mandante": 1,
    "gols_visitante": 1,
-   "visitante": "Coritiba",
+   "visitante": "Fulham",
    "placar": "1 x 1",
-   "match_id": "mt_028978255"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Red Bull Bragantino",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Fluminense",
-   "placar": "2 x 1",
-   "match_id": "mt_465195624"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Cruzeiro",
-   "gols_mandante": 3,
-   "gols_visitante": 2,
-   "visitante": "Internacional",
-   "placar": "3 x 2",
-   "match_id": "mt_641581468"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Grêmio",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Mirassol",
-   "placar": "1 x 0",
-   "match_id": "mt_370250730"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Athletico",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "São Paulo",
-   "placar": "1 x 1",
-   "match_id": "mt_894624983"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Bahia",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Atlético Mineiro",
-   "placar": "2 x 1",
-   "match_id": "mt_732012373"
-  },
-  {
-   "hora_brasilia": "21:30",
-   "competicao": "Brasileirão Série A",
-   "mandante": "Remo",
-   "gols_mandante": 0,
-   "gols_visitante": 3,
-   "visitante": "Corinthians",
-   "placar": "0 x 3",
-   "match_id": "mt_153743510"
-  },
-  {
-   "hora_brasilia": "22:30",
-   "competicao": "MLS",
-   "mandante": "St.Louis City",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Los Angeles FC",
-   "placar": "1 x 0",
-   "match_id": "mt_029178797"
+   "match_id": "mt_511976357"
   }
  ]
 }

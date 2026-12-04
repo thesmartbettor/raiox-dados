@@ -15562,7 +15562,7 @@ mt_644018552,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00
 mt_899742665,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Bournemouth,Brighton & Hove Albion,tm_1772,tm_1552,0,0,1
 mt_733621005,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Brentford,Arsenal,tm_1662,tm_9145,1,1,1
 mt_200193812,comp_3039,Premier League,sn_8406098,13,finished,2026-12-02T20:15:00Z,Newcastle United,Manchester United,tm_7938,tm_4643,2,1,1
-mt_511976357,comp_3039,Premier League,sn_8406098,13,scheduled,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,tm_5130,tm_5290,,,0
+mt_511976357,comp_3039,Premier League,sn_8406098,13,finished,2026-12-03T20:00:00Z,Tottenham Hotspur,Fulham,tm_5130,tm_5290,1,1,1
 mt_200193133,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-05T12:30:00Z,Chelsea,Liverpool,tm_8531,tm_0406,,,0
 mt_466259146,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,tm_1002,tm_3498,,,0
 mt_899742686,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-05T15:00:00Z,Bournemouth,Hull City,tm_1772,tm_6115,,,0
@@ -55928,3 +55928,4 @@ mt_372655547,comp_9799,MLS,sn_8454787,,finished,2026-12-03T03:00:00Z,San Jose Ea
 mt_157493007,comp_9799,MLS,sn_8454787,195,scheduled,2026-12-06T00:30:00Z,New England Revolution,Columbus Crew,tm_20633,tm_02201,,,0
 mt_645821332,comp_9799,MLS,sn_8454787,195,scheduled,2026-12-06T17:00:00Z,Charlotte FC,FC Cincinnati,tm_8670388,tm_3714078,,,0
 mt_208359661,comp_9799,MLS,sn_8454787,227,scheduled,2026-12-06T20:30:00Z,FC Dallas,St.Louis City,tm_98106,tm_5357142,,,0
+mt_730142995,comp_9799,MLS,sn_8454787,227,scheduled,2026-12-06T23:30:00Z,Vancouver Whitecaps,San Jose Earthquakes,tm_155376,tm_460479,,,0
