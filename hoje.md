@@ -1,101 +1,130 @@
-# Futebol: jogos de 05/12/2026 e resultados de 04/12/2026
+# Futebol: jogos de 06/12/2026 e resultados de 05/12/2026
 
-Gerado em 05/12/2026 06:26 (Brasília). Horários de Brasília.
+Gerado em 06/12/2026 06:25 (Brasília). Horários de Brasília.
 
-## Jogos de hoje (69)
+## Jogos de hoje (46)
 
 | Hora | Competição | Mandante | Visitante | Forma mandante | Forma visitante | Últimos confrontos |
 |---|---|---|---|---|---|---|
-| 07:30 | Trendyol Süper Lig | Konyaspor | Gaziantep FK | VDDDV | DDDDD | 2026 Gaziantep FK 1 x 1 Konyaspor; 2025 Konyaspor 3 x 0 Gaziantep FK; 2025 Konyaspor 1 x 0 Gaziantep FK |
-| 09:00 | 2. Bundesliga | 1. FC Kaiserslautern | SpVgg Greuther Fürth | DEVDV | EDDVD | 2026 1. FC Kaiserslautern 1 x 0 SpVgg Greuther Fürth; 2025 SpVgg Greuther Fürth 0 x 3 1. FC Kaiserslautern; 2025 SpVgg Greuther Fürth 2 x 4 1. FC Kaiserslautern |
-| 09:00 | 2. Bundesliga | Karlsruher SC | Holstein Kiel | DEDVD | VDDDV | 2026 Karlsruher SC 3 x 1 Holstein Kiel; 2025 Holstein Kiel 3 x 0 Karlsruher SC; 2024 Holstein Kiel 1 x 0 Karlsruher SC |
-| 09:00 | 2. Bundesliga | 1. FC Nürnberg | VfL Bochum 1848 | DDVVD | VDVVE | 2026 VfL Bochum 1848 1 x 1 1. FC Nürnberg; 2025 1. FC Nürnberg 2 x 1 VfL Bochum 1848; 2021 1. FC Nürnberg 1 x 1 VfL Bochum 1848 |
-| 09:30 | Championship | Bolton Wanderers | Blackburn Rovers | VDEDV | VVEVD | 2019 Blackburn Rovers 2 x 0 Bolton Wanderers; 2018 Bolton Wanderers 0 x 1 Blackburn Rovers; 2015 Bolton Wanderers 1 x 0 Blackburn Rovers |
-| 09:30 | Championship | Bristol City | Swansea City | DEDDD | VDEDD | 2026 Swansea City 1 x 0 Bristol City; 2025 Bristol City 3 x 0 Swansea City; 2025 Bristol City 0 x 1 Swansea City |
-| 09:30 | Championship | Middlesbrough | Derby County | DVVED | EDDVD | 2026 Derby County 1 x 0 Middlesbrough; 2025 Middlesbrough 2 x 1 Derby County; 2025 Middlesbrough 1 x 0 Derby County |
-| 09:30 | Championship | Watford | Millwall | EDDEV | DDDDD | 2026 Watford 0 x 2 Millwall; 2025 Millwall 1 x 0 Watford; 2025 Watford 1 x 2 Millwall |
-| 09:30 | Premier League | Chelsea | Liverpool | VDDDV | VEVVD | 2026 Liverpool 1 x 1 Chelsea; 2025 Chelsea 2 x 1 Liverpool; 2025 Chelsea 3 x 1 Liverpool |
-| 10:00 | LaLiga | Racing de Santander | Deportivo La Coruña | VVVDV | DDEVD | 2026 Deportivo La Coruña 0 x 1 Racing de Santander; 2025 Racing de Santander 2 x 1 Deportivo La Coruña; 2025 Racing de Santander 2 x 1 Deportivo La Coruña |
-| 10:00 | LaLiga 2 | Real Sociedad B | Leganés | DDEEV | EVVDD | 2026 Leganés 2 x 0 Real Sociedad B; 2025 Real Sociedad B 2 x 1 Leganés; 2022 Leganés 1 x 1 Real Sociedad B |
-| 10:00 | Ligue 2 | USL Dunkerque | Red Star FC | VVDEV | VDDDD | 2026 Red Star FC 1 x 0 USL Dunkerque; 2025 USL Dunkerque 3 x 0 Red Star FC; 2025 Red Star FC 1 x 1 USL Dunkerque |
-| 10:00 | Trendyol Süper Lig | Amed Sportif Faaliyetler | Alanyaspor | VDDVV | DDDDD | - |
-| 11:00 | Serie A | Monza | Como | DVDDD | VVDVV | 2025 Monza 1 x 3 Como; 2024 Como 1 x 1 Monza; 2022 Como 2 x 0 Monza |
-| 11:00 | Serie B | Cesena | Carrarese | EVVVE | VVVDD | 2026 Carrarese 0 x 0 Cesena; 2025 Cesena 2 x 1 Carrarese; 2024 Carrarese 2 x 0 Cesena |
-| 11:00 | Serie B | Mantova | Ascoli | VVDEE | VDEEE | 2010 Mantova 0 x 0 Ascoli; 2009 Ascoli 2 x 1 Mantova; 2009 Ascoli 2 x 0 Mantova |
-| 11:00 | Serie B | Modena | Arezzo | VEVVE | VDEDE | 2007 Arezzo 0 x 0 Modena; 2007 Modena 1 x 1 Arezzo; 2006 Modena 0 x 0 Arezzo |
-| 11:30 | Bundesliga | RB Leipzig | 1. FSV Mainz 05 | EVVVV | VDDDD | 2026 RB Leipzig 1 x 2 1. FSV Mainz 05; 2025 1. FSV Mainz 05 0 x 1 RB Leipzig; 2025 RB Leipzig 1 x 2 1. FSV Mainz 05 |
-| 11:30 | Bundesliga | SC Freiburg | TSG Hoffenheim | EVVVD | DDVDV | 2026 TSG Hoffenheim 3 x 0 SC Freiburg; 2025 SC Freiburg 1 x 1 TSG Hoffenheim; 2025 SC Freiburg 3 x 2 TSG Hoffenheim |
-| 11:30 | Bundesliga | Bayer 04 Leverkusen | Borussia M'gladbach | VVVDD | EDDEV | 2026 Borussia M'gladbach 1 x 1 Bayer 04 Leverkusen; 2025 Bayer 04 Leverkusen 1 x 1 Borussia M'gladbach; 2025 Bayer 04 Leverkusen 3 x 1 Borussia M'gladbach |
-| 11:30 | Bundesliga | 1. FC Union Berlin | Hamburger SV | DDDEE | EDVDD | 2026 Hamburger SV 3 x 2 1. FC Union Berlin; 2025 1. FC Union Berlin 0 x 0 Hamburger SV; 2019 1. FC Union Berlin 2 x 0 Hamburger SV |
-| 11:30 | Bundesliga | FC Augsburg | 1. FC Köln | VVDDE | VEDEE | 2026 FC Augsburg 2 x 0 1. FC Köln; 2025 1. FC Köln 1 x 1 FC Augsburg; 2024 FC Augsburg 1 x 1 1. FC Köln |
-| 12:00 | Championship | Cardiff City | Lincoln City | DDDVE | EDDDD | 2026 Cardiff City 0 x 2 Lincoln City; 2025 Lincoln City 2 x 1 Cardiff City; 2001 Lincoln City 2 x 0 Cardiff City |
-| 12:00 | Championship | Charlton Athletic | Birmingham City | DVDVD | DVDVV | 2026 Charlton Athletic 1 x 0 Birmingham City; 2025 Birmingham City 1 x 1 Charlton Athletic; 2025 Birmingham City 1 x 0 Charlton Athletic |
-| 12:00 | Championship | Norwich City | Wrexham | EEVVV | VEVEV | 2026 Wrexham 1 x 2 Norwich City; 2025 Norwich City 2 x 3 Wrexham |
-| 12:00 | Championship | Portsmouth | West Bromwich Albion | DVEDV | VVEVE | 2026 Portsmouth 3 x 0 West Bromwich Albion; 2025 West Bromwich Albion 1 x 1 Portsmouth; 2025 West Bromwich Albion 5 x 1 Portsmouth |
-| 12:00 | Championship | Stoke City | Queens Park Rangers | DVVVV | EEVVE | 2026 Stoke City 0 x 0 Queens Park Rangers; 2025 Queens Park Rangers 1 x 0 Stoke City; 2025 Stoke City 3 x 1 Queens Park Rangers |
-| 12:00 | Championship | Wolverhampton | Southampton | EVVEV | VEVDE | 2025 Southampton 1 x 2 Wolverhampton; 2024 Wolverhampton 2 x 0 Southampton; 2023 Southampton 1 x 2 Wolverhampton |
-| 12:00 | League One | Peterborough United | Oxford United | DDVDE | VEVVE | 2024 Peterborough United 1 x 1 Oxford United; 2024 Oxford United 1 x 0 Peterborough United; 2024 Oxford United 5 x 0 Peterborough United |
-| 12:00 | League Two | Walsall | Crawley Town | EVEVD | DEEVV | 2026 Walsall 0 x 0 Crawley Town; 2025 Crawley Town 1 x 1 Walsall; 2024 Crawley Town 1 x 1 Walsall |
-| 12:00 | League Two | Tranmere Rovers | Salford City | VVDVE | DEEVV | 2026 Tranmere Rovers 0 x 2 Salford City; 2025 Salford City 3 x 1 Tranmere Rovers; 2025 Salford City 2 x 0 Tranmere Rovers |
-| 12:00 | Premier League | Aston Villa | Crystal Palace | VEEEE | DDDDD | 2026 Crystal Palace 0 x 0 Aston Villa; 2025 Aston Villa 0 x 3 Crystal Palace; 2025 Crystal Palace 4 x 1 Aston Villa |
-| 12:00 | Premier League | Bournemouth | Hull City | EVVVV | EVVDE | 2022 Bournemouth 0 x 1 Hull City; 2021 Hull City 0 x 0 Bournemouth; 2017 Hull City 3 x 1 Bournemouth |
-| 12:00 | Premier League | Leeds United | Ipswich Town | DVVVD | DEDDE | 2023 Leeds United 4 x 0 Ipswich Town; 2023 Ipswich Town 3 x 4 Leeds United; 2019 Ipswich Town 3 x 2 Leeds United |
-| 12:00 | Premier League | Manchester United | Coventry City | DDDED | VDVDV | 2001 Manchester United 4 x 2 Coventry City; 2000 Coventry City 1 x 2 Manchester United; 2000 Manchester United 3 x 2 Coventry City |
-| 12:00 | Scottish Premiership | Aberdeen | Dundee United | DVDVD | DDVEE | 2026 Dundee United 3 x 2 Aberdeen; 2026 Aberdeen 2 x 0 Dundee United; 2026 Dundee United 0 x 0 Aberdeen |
-| 12:00 | Scottish Premiership | Celtic | St. Johnstone | VDVVD | DVDVE | 2026 St. Johnstone 0 x 1 Celtic; 2025 St. Johnstone 1 x 0 Celtic; 2024 Celtic 4 x 0 St. Johnstone |
-| 12:00 | Scottish Premiership | Dundee FC | Falkirk FC | DDDDD | EDVVV | 2026 Falkirk FC 1 x 2 Dundee FC; 2026 Falkirk FC 1 x 0 Dundee FC; 2025 Dundee FC 1 x 0 Falkirk FC |
-| 12:00 | Scottish Premiership | Motherwell | Kilmarnock | EVDEV | DVDDE | 2026 Kilmarnock 3 x 2 Motherwell; 2026 Motherwell 4 x 0 Kilmarnock; 2025 Kilmarnock 1 x 3 Motherwell |
-| 12:15 | LaLiga | Rayo Vallecano | Levante UD | VDDVD | DEEDD | 2026 Rayo Vallecano 1 x 1 Levante UD; 2025 Levante UD 0 x 3 Rayo Vallecano; 2022 Rayo Vallecano 2 x 4 Levante UD |
-| 12:15 | LaLiga 2 | CE Sabadell | Eibar | EEDED | VDEED | 2014 Eibar 1 x 0 CE Sabadell; 2013 CE Sabadell 1 x 0 Eibar |
-| 12:30 | Eredivisie | Willem II Tilburg | Feyenoord | EDEDD | EDDEE | 2025 Willem II Tilburg 1 x 1 Feyenoord; 2024 Feyenoord 1 x 1 Willem II Tilburg; 2022 Feyenoord 2 x 0 Willem II Tilburg |
-| 12:30 | Liga Portugal Betclic | CD Nacional | Benfica | VVDVD | VVVVV | 2026 Benfica 2 x 0 CD Nacional; 2025 CD Nacional 1 x 2 Benfica; 2025 Benfica 3 x 0 CD Nacional |
-| 13:00 | Trendyol Süper Lig | Başakşehir FK | Fenerbahçe | VVVVD | VEVDD | 2026 Fenerbahçe 3 x 1 Başakşehir FK; 2025 Başakşehir FK 1 x 1 Fenerbahçe; 2025 Başakşehir FK 1 x 4 Fenerbahçe |
-| 13:15 | Ligue 1 | Lille | Auxerre | DDVVE | DEDDE | 2026 Lille 0 x 2 Auxerre; 2025 Auxerre 3 x 4 Lille; 2025 Lille 3 x 1 Auxerre |
-| 13:15 | Serie B | Padova | L.R. Vicenza | DDEEE | EDEDD | 2013 Padova 0 x 1 L.R. Vicenza; 2012 L.R. Vicenza 0 x 2 Padova; 2012 L.R. Vicenza 0 x 1 Padova |
-| 14:00 | Serie A | Frosinone | Inter | VDDVV | VEVDV | 2024 Frosinone 0 x 5 Inter; 2023 Inter 2 x 0 Frosinone; 2019 Frosinone 1 x 3 Inter |
-| 14:30 | Bundesliga | Eintracht Frankfurt | SV Werder Bremen | EVEVD | EVDVV | 2026 SV Werder Bremen 3 x 3 Eintracht Frankfurt; 2025 Eintracht Frankfurt 4 x 1 SV Werder Bremen; 2025 SV Werder Bremen 2 x 0 Eintracht Frankfurt |
-| 14:30 | LaLiga | Villarreal | Real Sociedad | VDVDV | DDDVD | 2026 Villarreal 3 x 1 Real Sociedad; 2025 Real Sociedad 2 x 3 Villarreal; 2025 Villarreal 2 x 2 Real Sociedad |
-| 14:30 | LaLiga 2 | FC Andorra | Real Oviedo | DDDDD | EDDVD | 2024 Real Oviedo 3 x 0 FC Andorra; 2023 FC Andorra 1 x 0 Real Oviedo; 2023 FC Andorra 3 x 1 Real Oviedo |
-| 14:30 | Premier League | Nottingham Forest | Brighton & Hove Albion | EVDVD | EDDVV | 2026 Brighton & Hove Albion 2 x 1 Nottingham Forest; 2025 Nottingham Forest 0 x 2 Brighton & Hove Albion; 2025 Nottingham Forest 7 x 0 Brighton & Hove Albion |
-| 14:30 | Scottish Premiership | St. Mirren | Heart of Midlothian | VDDDD | VVVDE | 2026 Heart of Midlothian 5 x 0 St. Mirren; 2026 St. Mirren 1 x 0 Heart of Midlothian; 2026 Heart of Midlothian 2 x 0 St. Mirren |
-| 14:45 | Eredivisie | Sparta Rotterdam | NEC Nijmegen | EDDVD | DDVDE | 2026 Sparta Rotterdam 1 x 1 NEC Nijmegen; 2025 NEC Nijmegen 3 x 1 Sparta Rotterdam; 2025 Sparta Rotterdam 2 x 0 NEC Nijmegen |
-| 15:00 | Liga Portugal Betclic | Santa Clara | FC Porto | VDVDV | VVVVV | 2026 FC Porto 1 x 0 Santa Clara; 2026 Santa Clara 0 x 1 FC Porto; 2025 FC Porto 1 x 1 Santa Clara |
-| 15:30 | Serie B | Juve Stabia | Benevento | DDDVE | DVDED | 2020 Benevento 1 x 0 Juve Stabia; 2019 Juve Stabia 1 x 1 Benevento |
-| 16:00 | Eredivisie | AZ Alkmaar | PSV Eindhoven | EVVDD | VVVVE | 2026 PSV Eindhoven 2 x 1 AZ Alkmaar; 2025 AZ Alkmaar 1 x 5 PSV Eindhoven; 2025 PSV Eindhoven 2 x 2 AZ Alkmaar |
-| 16:30 | 2. Bundesliga | Hannover 96 | Hertha BSC | VVEVD | VVVVV | 2026 Hertha BSC 2 x 3 Hannover 96; 2025 Hannover 96 0 x 3 Hertha BSC; 2025 Hertha BSC 1 x 1 Hannover 96 |
-| 16:45 | Ligue 1 | RC Lens | Le Havre | VEDDV | DDDDD | 2026 RC Lens 1 x 0 Le Havre; 2025 Le Havre 1 x 2 RC Lens; 2025 RC Lens 3 x 4 Le Havre |
-| 16:45 | Ligue 1 | AS Monaco | Angers | VEEDE | DDDDE | 2026 AS Monaco 2 x 0 Angers; 2025 Angers 1 x 1 AS Monaco; 2025 Angers 0 x 2 AS Monaco |
-| 16:45 | Ligue 1 | Paris FC | Le Mans | DVVVD | VVEDE | 2019 Paris FC 0 x 3 Le Mans |
-| 16:45 | Ligue 1 | RC Strasbourg | Lorient | VDDVD | DEVDE | 2026 Lorient 2 x 3 RC Strasbourg; 2025 RC Strasbourg 0 x 0 Lorient; 2024 RC Strasbourg 1 x 3 Lorient |
-| 16:45 | Ligue 2 | Saint-Étienne | Nancy | VVDVV | VVVVV | 2026 Nancy 1 x 1 Saint-Étienne; 2025 Saint-Étienne 2 x 1 Nancy; 2017 Nancy 3 x 1 Saint-Étienne |
-| 16:45 | Serie A | Napoli | Lecce | EVEDV | DDEDD | 2026 Napoli 2 x 1 Lecce; 2025 Lecce 0 x 1 Napoli; 2025 Lecce 0 x 1 Napoli |
-| 17:00 | Eredivisie | Fortuna Sittard | PEC Zwolle | DVEEV | EVEVE | 2026 Fortuna Sittard 3 x 2 PEC Zwolle; 2025 PEC Zwolle 1 x 0 Fortuna Sittard; 2025 Fortuna Sittard 1 x 4 PEC Zwolle |
-| 17:00 | LaLiga | Barcelona | Celta Vigo | VVVVV | DDEDE | 2026 Barcelona 1 x 0 Celta Vigo; 2025 Celta Vigo 2 x 4 Barcelona; 2025 Barcelona 4 x 3 Celta Vigo |
-| 17:00 | LaLiga 2 | CD Tenerife | CD Eldense | DEVEE | VDVDD | 2025 CD Tenerife 0 x 1 CD Eldense; 2024 CD Eldense 2 x 1 CD Tenerife; 2024 CD Tenerife 1 x 0 CD Eldense |
-| 17:00 | Premier League | Brentford | Manchester City | EVVDV | VEEDD | 2026 Manchester City 3 x 0 Brentford; 2025 Brentford 0 x 1 Manchester City; 2025 Brentford 2 x 2 Manchester City |
-| 17:30 | Liga Portugal Betclic | Sporting Braga | FC Arouca | EVVDD | EDVVV | 2026 Sporting Braga 1 x 0 FC Arouca; 2025 FC Arouca 0 x 4 Sporting Braga; 2025 Sporting Braga 2 x 1 FC Arouca |
-| 21:30 | MLS | New England Revolution | Columbus Crew | VDVDD | VVVVV | 2026 Columbus Crew 1 x 3 New England Revolution; 2026 New England Revolution 2 x 1 Columbus Crew; 2026 New England Revolution 2 x 1 Columbus Crew |
+| 07:30 | Trendyol Süper Lig | Erzurumspor FK | Kocaelispor | DDDDV | VEVEV | 2001 Kocaelispor 1 x 0 Erzurumspor FK; 2000 Erzurumspor FK 1 x 0 Kocaelispor; 2000 Kocaelispor 4 x 0 Erzurumspor FK |
+| 08:15 | Eredivisie | SC Heerenveen | SC Cambuur | VVVVV | EVDVV | 2023 SC Cambuur 1 x 2 SC Heerenveen; 2022 SC Heerenveen 2 x 1 SC Cambuur; 2022 SC Heerenveen 3 x 3 SC Cambuur |
+| 08:30 | Serie A | Genoa | Torino | DVDVV | DDEDD | 2026 Genoa 3 x 0 Torino; 2025 Torino 2 x 1 Genoa; 2025 Torino 1 x 1 Genoa |
+| 09:00 | Championship | Burnley | Preston North End | VDEDE | EVEVD | 2025 Preston North End 0 x 0 Burnley; 2024 Burnley 0 x 0 Preston North End; 2023 Burnley 3 x 0 Preston North End |
+| 09:30 | 2. Bundesliga | FC St. Pauli | 1. FC Heidenheim | DVDDE | VDEDE | 2026 1. FC Heidenheim 2 x 0 FC St. Pauli; 2025 FC St. Pauli 2 x 1 1. FC Heidenheim; 2025 1. FC Heidenheim 0 x 2 FC St. Pauli |
+| 09:30 | 2. Bundesliga | Darmstadt 98 | Eintracht Braunschweig | DVDEE | EVEDV | 2026 Eintracht Braunschweig 2 x 2 Darmstadt 98; 2025 Darmstadt 98 2 x 1 Eintracht Braunschweig; 2025 Eintracht Braunschweig 1 x 0 Darmstadt 98 |
+| 09:30 | 2. Bundesliga | VfL Wolfsburg | 1. FC Magdeburg | EVDVE | VVVEV | - |
+| 10:00 | LaLiga | Osasuna | Elche | EVEDD | DEDDV | 2026 Elche 0 x 0 Osasuna; 2025 Osasuna 1 x 1 Elche; 2023 Osasuna 2 x 1 Elche |
+| 10:00 | LaLiga 2 | Celta Vigo B | Mallorca | EEDDE | EEEVE | - |
+| 10:00 | Trendyol Süper Lig | Gençlerbirliği | Eyüpspor | DVDVD | DDDDD | 2026 Eyüpspor 1 x 0 Gençlerbirliği; 2025 Gençlerbirliği 1 x 0 Eyüpspor |
+| 10:00 | Trendyol Süper Lig | Beşiktaş | Samsunspor | EVVEV | VDVDD | 2026 Samsunspor 2 x 1 Beşiktaş; 2025 Beşiktaş 1 x 1 Samsunspor; 2025 Beşiktaş 0 x 0 Samsunspor |
+| 10:30 | Eredivisie | AFC Ajax | FC Utrecht | EVEVV | VDDDE | 2026 AFC Ajax 0 x 0 FC Utrecht; 2026 AFC Ajax 1 x 2 FC Utrecht; 2025 FC Utrecht 2 x 1 AFC Ajax |
+| 10:30 | Eredivisie | Go Ahead Eagles | FC Twente | DDVDV | VVEVV | 2026 Go Ahead Eagles 1 x 4 FC Twente; 2025 FC Twente 2 x 0 Go Ahead Eagles; 2025 Go Ahead Eagles 2 x 2 FC Twente |
+| 11:00 | Ligue 1 | Troyes | Olympique Lyonnais | DVDVE | DVDVD | 2023 Troyes 1 x 3 Olympique Lyonnais; 2022 Olympique Lyonnais 4 x 1 Troyes; 2022 Troyes 0 x 1 Olympique Lyonnais |
+| 11:00 | Premier League | Everton | Fulham | DEDVV | EDEEE | 2026 Fulham 1 x 2 Everton; 2025 Everton 2 x 0 Fulham; 2025 Fulham 1 x 3 Everton |
+| 11:00 | Premier League | Newcastle United | Sunderland | VVEED | DDEVD | 2026 Newcastle United 1 x 2 Sunderland; 2025 Sunderland 1 x 0 Newcastle United; 2016 Newcastle United 1 x 1 Sunderland |
+| 11:00 | Serie A | Lazio | Atalanta | VVEVV | VEVDE | 2026 Lazio 0 x 2 Atalanta; 2025 Atalanta 0 x 0 Lazio; 2025 Atalanta 0 x 1 Lazio |
+| 11:00 | Serie B | Avellino | Südtirol | DVVEV | DDVEE | 2026 Avellino 3 x 2 Südtirol; 2025 Südtirol 0 x 1 Avellino |
+| 11:00 | Serie B | Cremonese | Catanzaro | VDDVV | VVVDE | 2025 Cremonese 4 x 0 Catanzaro; 2024 Catanzaro 1 x 2 Cremonese; 2024 Cremonese 4 x 1 Catanzaro |
+| 11:30 | Bundesliga | FC Schalke 04 | Borussia Dortmund | DEDDE | DVVEV | 2023 FC Schalke 04 2 x 2 Borussia Dortmund; 2022 Borussia Dortmund 1 x 0 FC Schalke 04; 2021 FC Schalke 04 0 x 4 Borussia Dortmund |
+| 12:15 | LaLiga | Athletic Club | Real Madrid | VDEVV | VDVVV | 2026 Real Madrid 4 x 2 Athletic Club; 2025 Athletic Club 0 x 3 Real Madrid; 2025 Real Madrid 1 x 0 Athletic Club |
+| 12:15 | LaLiga 2 | CD Castellón | Almería | EVVEV | VVVVE | 2026 Almería 3 x 2 CD Castellón; 2026 CD Castellón 1 x 1 Almería; 2026 CD Castellón 2 x 0 Almería |
+| 12:30 | Liga Portugal Betclic | CF Estrela Amadora | Gil Vicente | EDDDD | VVEDV | 2026 CF Estrela Amadora 2 x 2 Gil Vicente; 2025 Gil Vicente 2 x 0 CF Estrela Amadora; 2025 CF Estrela Amadora 1 x 1 Gil Vicente |
+| 12:30 | Liga Portugal Betclic | Rio Ave | Casa Pia | EDDDV | EEDVD | 2026 Casa Pia 1 x 1 Rio Ave; 2026 Rio Ave 3 x 1 Casa Pia; 2025 Casa Pia 2 x 1 Rio Ave |
+| 12:45 | Eredivisie | ADO Den Haag | Excelsior | DDVDD | VVDDD | 2024 Excelsior 7 x 1 ADO Den Haag; 2024 ADO Den Haag 1 x 2 Excelsior; 2022 ADO Den Haag 3 x 3 Excelsior |
+| 13:00 | Trendyol Süper Lig | Trabzonspor | Çorum FK | VVVVV | DDDVD | - |
+| 13:15 | Ligue 1 | Stade Rennais | Stade Brestois | DEDDV | VVVVD | 2026 Stade Brestois 3 x 4 Stade Rennais; 2025 Stade Rennais 3 x 1 Stade Brestois; 2025 Stade Rennais 1 x 2 Stade Brestois |
+| 13:15 | Serie B | Hellas Verona | Palermo | EDDEV | VVDEV | 2019 Palermo 1 x 0 Hellas Verona; 2018 Hellas Verona 1 x 1 Palermo; 2016 Palermo 3 x 2 Hellas Verona |
+| 13:30 | Bundesliga | SV 07 Elversberg | VfB Stuttgart | DDDVD | EEVVD | - |
+| 13:30 | Premier League | Tottenham Hotspur | Arsenal | EVVDV | EEEVV | 2026 Tottenham Hotspur 1 x 4 Arsenal; 2025 Arsenal 4 x 1 Tottenham Hotspur; 2025 Arsenal 2 x 1 Tottenham Hotspur |
+| 14:00 | MLS | Charlotte FC | FC Cincinnati | VVEVV | VVVDV | 2026 FC Cincinnati 3 x 3 Charlotte FC; 2026 FC Cincinnati 3 x 3 Charlotte FC; 2026 Charlotte FC 2 x 2 FC Cincinnati |
+| 14:00 | Serie A | Juventus | Udinese | DVEVD | VEDDE | 2026 Udinese 0 x 1 Juventus; 2025 Juventus 3 x 1 Udinese; 2025 Juventus 2 x 0 Udinese |
+| 14:30 | LaLiga | Getafe | Valencia | EDDVD | EVDVD | 2026 Getafe 0 x 1 Valencia; 2025 Valencia 3 x 0 Getafe; 2025 Valencia 3 x 0 Getafe |
+| 14:30 | LaLiga 2 | Sporting Gijón | Granada | DDEDV | VEVVV | 2026 Granada 1 x 2 Sporting Gijón; 2025 Sporting Gijón 1 x 0 Granada; 2025 Granada 3 x 1 Sporting Gijón |
+| 14:30 | LaLiga 2 | AD Ceuta | Albacete Balompié | DDDDD | VDVVV | 2026 AD Ceuta 1 x 0 Albacete Balompié; 2025 Albacete Balompié 0 x 0 AD Ceuta |
+| 15:00 | Liga Portugal Betclic | Estoril Praia | Vitória SC | DDDDD | EDEVD | 2026 Estoril Praia 4 x 2 Vitória SC; 2025 Vitória SC 3 x 2 Estoril Praia; 2025 Estoril Praia 1 x 0 Vitória SC |
+| 15:30 | Serie B | Virtus Entella | Empoli | DVDDD | EDDEE | 2026 Empoli 1 x 1 Virtus Entella; 2025 Virtus Entella 1 x 0 Empoli; 2021 Empoli 1 x 0 Virtus Entella |
+| 16:45 | Ligue 1 | Olympique de Marseille | Nice | VDVVV | VDVVV | 2026 Olympique de Marseille 1 x 1 Nice; 2025 Nice 1 x 5 Olympique de Marseille; 2025 Nice 2 x 0 Olympique de Marseille |
+| 16:45 | Serie A | Milan | Parma | VVVVD | DDDVE | 2026 Milan 0 x 1 Parma; 2025 Parma 2 x 2 Milan; 2025 Milan 3 x 2 Parma |
+| 17:00 | LaLiga | Atlético Madrid | Real Betis | DVVDV | DEVVE | 2026 Atlético Madrid 0 x 1 Real Betis; 2025 Real Betis 0 x 2 Atlético Madrid; 2025 Atlético Madrid 4 x 1 Real Betis |
+| 17:00 | LaLiga 2 | Girona FC | Real Valladolid | DVVDD | VEDVV | 2025 Real Valladolid 0 x 1 Girona FC; 2024 Girona FC 3 x 0 Real Valladolid; 2023 Real Valladolid 1 x 0 Girona FC |
+| 17:30 | Liga Portugal Betclic | Famalicão | Académico Viseu FC | DVDVD | DDVVV | - |
+| 17:30 | MLS | FC Dallas | St.Louis City | EVVED | VDVVD | 2026 St.Louis City 3 x 3 FC Dallas; 2026 St.Louis City 3 x 3 FC Dallas; 2026 FC Dallas 1 x 1 St.Louis City |
+| 19:00 | Liga Profesional de Fútbol | River Plate | CA Independiente | VVVDV | EVVED | 2025 CA Independiente 0 x 0 River Plate; 2025 River Plate 2 x 0 CA Independiente; 2024 CA Independiente 0 x 0 River Plate |
+| 20:30 | MLS | Vancouver Whitecaps | San Jose Earthquakes | VVVVV | VDVDV | 2026 San Jose Earthquakes 1 x 1 Vancouver Whitecaps; 2026 San Jose Earthquakes 1 x 1 Vancouver Whitecaps; 2026 Vancouver Whitecaps 0 x 1 San Jose Earthquakes |
+| 22:00 | Liga Profesional de Fútbol | Rosario Central | Boca Juniors | EVVVV | EVVVV | 2025 Rosario Central 1 x 1 Boca Juniors; 2025 Boca Juniors 1 x 0 Rosario Central; 2024 Boca Juniors 2 x 1 Rosario Central |
 
 Forma: últimos 5 jogos, do mais recente ao mais antigo (V vitória, E empate, D derrota).
 
-## Resultados de ontem (17)
+## Resultados de ontem (69)
 
 | Competição | Mandante | Placar | Visitante |
 |---|---|---|---|
-| Trendyol Süper Lig | Galatasaray | 3 x 2 | Çaykur Rizespor |
-| 2. Bundesliga | Arminia Bielefeld | 0 x 0 | SG Dynamo Dresden |
-| 2. Bundesliga | Energie Cottbus | 2 x 1 | VfL Osnabrück |
-| Eredivisie | SC Telstar | 1 x 1 | FC Groningen |
-| Ligue 2 | Annecy FC | 3 x 3 | Stade Lavallois |
-| Ligue 2 | Clermont Foot | 0 x 3 | Metz |
-| Ligue 2 | Dijon | 0 x 0 | Sochaux |
-| Ligue 2 | US Boulogne Côte-d'Opale | 4 x 3 | Pau FC |
-| Ligue 2 | Grenoble Foot 38 | 1 x 2 | Guingamp |
-| Ligue 2 | Montpellier | 1 x 1 | Nantes |
-| Bundesliga | FC Bayern München | 1 x 0 | SC Paderborn 07 |
-| Serie B | Pisa | 2 x 0 | Sampdoria |
-| Ligue 1 | Toulouse | 0 x 2 | Paris Saint-Germain |
-| Serie A | Bologna | 1 x 0 | Roma |
-| Championship | Sheffield United | 1 x 1 | West Ham United |
-| LaLiga | Deportivo Alavés | 2 x 2 | Espanyol |
-| Liga Portugal Betclic | Sporting | 3 x 2 | Marítimo |
+| Trendyol Süper Lig | Konyaspor | 2 x 0 | Gaziantep FK |
+| 2. Bundesliga | 1. FC Kaiserslautern | 3 x 2 | SpVgg Greuther Fürth |
+| 2. Bundesliga | Karlsruher SC | 0 x 1 | Holstein Kiel |
+| 2. Bundesliga | 1. FC Nürnberg | 1 x 3 | VfL Bochum 1848 |
+| Championship | Bolton Wanderers | 3 x 1 | Blackburn Rovers |
+| Championship | Bristol City | 2 x 4 | Swansea City |
+| Championship | Middlesbrough | 1 x 1 | Derby County |
+| Championship | Watford | 1 x 2 | Millwall |
+| Premier League | Chelsea | 3 x 0 | Liverpool |
+| LaLiga | Racing de Santander | 1 x 2 | Deportivo La Coruña |
+| LaLiga 2 | Real Sociedad B | 2 x 0 | Leganés |
+| Ligue 2 | USL Dunkerque | 3 x 2 | Red Star FC |
+| Trendyol Süper Lig | Amed Sportif Faaliyetler | 1 x 1 | Alanyaspor |
+| Serie A | Monza | 2 x 0 | Como |
+| Serie B | Cesena | 0 x 2 | Carrarese |
+| Serie B | Mantova | 2 x 2 | Ascoli |
+| Serie B | Modena | 3 x 0 | Arezzo |
+| Bundesliga | RB Leipzig | 1 x 3 | 1. FSV Mainz 05 |
+| Bundesliga | SC Freiburg | 1 x 1 | TSG Hoffenheim |
+| Bundesliga | Bayer 04 Leverkusen | 3 x 1 | Borussia M'gladbach |
+| Bundesliga | 1. FC Union Berlin | 1 x 2 | Hamburger SV |
+| Bundesliga | FC Augsburg | 2 x 0 | 1. FC Köln |
+| Championship | Cardiff City | 3 x 2 | Lincoln City |
+| Championship | Charlton Athletic | 2 x 1 | Birmingham City |
+| Championship | Norwich City | 1 x 1 | Wrexham |
+| Championship | Portsmouth | 0 x 2 | West Bromwich Albion |
+| Championship | Stoke City | 1 x 0 | Queens Park Rangers |
+| Championship | Wolverhampton | 4 x 1 | Southampton |
+| League One | Peterborough United | 1 x 1 | Oxford United |
+| League Two | Walsall | 0 x 2 | Crawley Town |
+| League Two | Tranmere Rovers | 2 x 1 | Salford City |
+| Premier League | Aston Villa | 3 x 3 | Crystal Palace |
+| Premier League | Bournemouth | 0 x 2 | Hull City |
+| Premier League | Leeds United | 2 x 1 | Ipswich Town |
+| Scottish Premiership | Aberdeen | 1 x 2 | Dundee United |
+| Scottish Premiership | Celtic | 5 x 1 | St. Johnstone |
+| Scottish Premiership | Dundee FC | 1 x 0 | Falkirk FC |
+| Scottish Premiership | Motherwell | 0 x 1 | Kilmarnock |
+| LaLiga | Rayo Vallecano | 2 x 1 | Levante UD |
+| LaLiga 2 | CE Sabadell | 0 x 0 | Eibar |
+| Eredivisie | Willem II Tilburg | 1 x 0 | Feyenoord |
+| Liga Portugal Betclic | CD Nacional | 0 x 4 | Benfica |
+| Trendyol Süper Lig | Başakşehir FK | 2 x 2 | Fenerbahçe |
+| Ligue 1 | Lille | 1 x 1 | Auxerre |
+| Serie B | Padova | 1 x 1 | L.R. Vicenza |
+| Premier League | Manchester United | 3 x 1 | Coventry City |
+| Serie A | Frosinone | 4 x 4 | Inter |
+| Bundesliga | Eintracht Frankfurt | 2 x 1 | SV Werder Bremen |
+| LaLiga | Villarreal | 3 x 1 | Real Sociedad |
+| LaLiga 2 | FC Andorra | 1 x 0 | Real Oviedo |
+| Premier League | Nottingham Forest | 0 x 0 | Brighton & Hove Albion |
+| Scottish Premiership | St. Mirren | 0 x 5 | Heart of Midlothian |
+| Eredivisie | Sparta Rotterdam | 0 x 3 | NEC Nijmegen |
+| Liga Portugal Betclic | Santa Clara | 2 x 2 | FC Porto |
+| Serie B | Juve Stabia | 2 x 1 | Benevento |
+| Eredivisie | AZ Alkmaar | 1 x 2 | PSV Eindhoven |
+| 2. Bundesliga | Hannover 96 | 3 x 3 | Hertha BSC |
+| Ligue 1 | RC Lens | 0 x 1 | Le Havre |
+| Ligue 1 | AS Monaco | 2 x 1 | Angers |
+| Ligue 1 | Paris FC | 0 x 0 | Le Mans |
+| Ligue 1 | RC Strasbourg | 0 x 2 | Lorient |
+| Ligue 2 | Saint-Étienne | 0 x 0 | Nancy |
+| Serie A | Napoli | 0 x 1 | Lecce |
+| Eredivisie | Fortuna Sittard | 0 x 0 | PEC Zwolle |
+| LaLiga | Barcelona | 4 x 1 | Celta Vigo |
+| LaLiga 2 | CD Tenerife | 1 x 1 | CD Eldense |
+| Premier League | Brentford | 1 x 1 | Manchester City |
+| Liga Portugal Betclic | Sporting Braga | 3 x 2 | FC Arouca |
+| MLS | New England Revolution | 2 x 1 | Columbus Crew |
