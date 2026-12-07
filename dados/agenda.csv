@@ -4053,9 +4053,9 @@ mt_733041905,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-05T19:45:00Z,RC Le
 mt_988470149,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-05T19:45:00Z,AS Monaco,Angers,tm_58813,tm_01158,2,1,1
 mt_511386296,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-05T19:45:00Z,Paris FC,Le Mans,tm_11910,tm_97723,0,0,1
 mt_466109720,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-05T19:45:00Z,RC Strasbourg,Lorient,tm_74493,tm_62238,0,2,1
-mt_377265848,comp_0256,Ligue 1,sn_3011424,13,scheduled,2026-12-06T14:00:00Z,Troyes,Olympique Lyonnais,tm_97782,tm_74434,,,0
-mt_022917458,comp_0256,Ligue 1,sn_3011424,13,scheduled,2026-12-06T16:15:00Z,Stade Rennais,Stade Brestois,tm_83353,tm_40658,,,0
-mt_200853681,comp_0256,Ligue 1,sn_3011424,13,scheduled,2026-12-06T19:45:00Z,Olympique de Marseille,Nice,tm_25550,tm_25567,,,0
+mt_377265848,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-06T14:00:00Z,Troyes,Olympique Lyonnais,tm_97782,tm_74434,1,2,1
+mt_022917458,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-06T16:15:00Z,Stade Rennais,Stade Brestois,tm_83353,tm_40658,4,3,1
+mt_200853681,comp_0256,Ligue 1,sn_3011424,13,finished,2026-12-06T19:45:00Z,Olympique de Marseille,Nice,tm_25550,tm_25567,1,0,1
 mt_733041960,comp_0256,Ligue 1,sn_3011424,14,scheduled,2026-12-11T19:45:00Z,Auxerre,Toulouse,tm_62226,tm_25581,,,0
 mt_466109746,comp_0256,Ligue 1,sn_3011424,14,scheduled,2026-12-12T16:15:00Z,Paris Saint-Germain,Paris FC,tm_01119,tm_11910,,,0
 mt_899632570,comp_0256,Ligue 1,sn_3011424,14,scheduled,2026-12-12T19:45:00Z,Angers,RC Strasbourg,tm_01158,tm_74493,,,0
@@ -6889,9 +6889,9 @@ mt_155194744,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-05T12:00:00Z
 mt_511586361,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-05T12:00:00Z,Karlsruher SC,Holstein Kiel,tm_51223,tm_51235,0,1,1
 mt_022017983,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-05T12:00:00Z,1. FC Nürnberg,VfL Bochum 1848,tm_51271,tm_98181,1,3,1
 mt_988970230,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-05T19:30:00Z,Hannover 96,Hertha BSC,tm_20600,tm_89548,3,3,1
-mt_733741500,comp_0406,2. Bundesliga,sn_6190936,14,scheduled,2026-12-06T12:30:00Z,FC St. Pauli,1. FC Heidenheim,tm_64315,tm_44984,,,0
-mt_511586372,comp_0406,2. Bundesliga,sn_6190936,14,scheduled,2026-12-06T12:30:00Z,Darmstadt 98,Eintracht Braunschweig,tm_64302,tm_37810,,,0
-mt_733741093,comp_0406,2. Bundesliga,sn_6190936,14,scheduled,2026-12-06T12:30:00Z,VfL Wolfsburg,1. FC Magdeburg,tm_02484,tm_20622,,,0
+mt_733741500,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-06T12:30:00Z,FC St. Pauli,1. FC Heidenheim,tm_64315,tm_44984,2,1,1
+mt_511586372,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-06T12:30:00Z,Darmstadt 98,Eintracht Braunschweig,tm_64302,tm_37810,1,0,1
+mt_733741093,comp_0406,2. Bundesliga,sn_6190936,14,finished,2026-12-06T12:30:00Z,VfL Wolfsburg,1. FC Magdeburg,tm_02484,tm_20622,0,3,1
 mt_200253723,comp_0406,2. Bundesliga,sn_6190936,15,scheduled,2026-12-11T17:30:00Z,Arminia Bielefeld,1. FC Kaiserslautern,tm_15059,tm_46190,,,0
 mt_155194700,comp_0406,2. Bundesliga,sn_6190936,15,scheduled,2026-12-11T17:30:00Z,1. FC Magdeburg,1. FC Nürnberg,tm_20622,tm_51271,,,0
 mt_511586497,comp_0406,2. Bundesliga,sn_6190936,15,scheduled,2026-12-12T12:00:00Z,Hertha BSC,Darmstadt 98,tm_89548,tm_64302,,,0
@@ -8011,11 +8011,11 @@ mt_733716306,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T13:00:00Z,Real
 mt_466496188,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T15:15:00Z,CE Sabadell,Eibar,tm_461664,tm_73719,0,0,0
 mt_155145897,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T17:30:00Z,FC Andorra,Real Oviedo,tm_2766781,tm_20291,1,0,0
 mt_899829608,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T20:00:00Z,CD Tenerife,CD Eldense,tm_98332,tm_219292,1,1,0
-mt_511561916,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-06T13:00:00Z,Celta Vigo B,Mallorca,tm_645438,tm_64068,,,0
-mt_988908379,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-06T15:15:00Z,CD Castellón,Almería,tm_32315,tm_89830,,,0
-mt_988908427,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-06T17:30:00Z,Sporting Gijón,Granada,tm_98969,tm_752314,,,0
-mt_466492616,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-06T17:30:00Z,AD Ceuta,Albacete Balompié,tm_73736,tm_89845,,,0
-mt_377354721,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-06T20:00:00Z,Girona FC,Real Valladolid,tm_029137,tm_20127,,,0
+mt_511561916,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T13:00:00Z,Celta Vigo B,Mallorca,tm_645438,tm_64068,0,1,0
+mt_988908379,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T15:15:00Z,CD Castellón,Almería,tm_32315,tm_89830,2,0,0
+mt_988908427,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,Sporting Gijón,Granada,tm_98969,tm_752314,0,0,0
+mt_466492616,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,AD Ceuta,Albacete Balompié,tm_73736,tm_89845,0,0,0
+mt_377354721,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T20:00:00Z,Girona FC,Real Valladolid,tm_029137,tm_20127,2,0,0
 mt_733713645,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-07T15:15:00Z,Burgos Club de Fútbol,Cádiz,tm_02018,tm_86496,,,0
 mt_899827966,comp_0976,LaLiga 2,sn_1368511,17,scheduled,2026-12-07T17:30:00Z,Córdoba,Las Palmas,tm_15137,tm_305504,,,0
 mt_730145536,comp_0976,LaLiga 2,sn_1368511,13,scheduled,2026-12-09T20:00:00Z,CD Castellón,Eibar,tm_32315,tm_73719,,,0
@@ -15570,9 +15570,9 @@ mt_511976968,comp_3039,Premier League,sn_8406098,14,finished,2026-12-05T15:00:00
 mt_466259297,comp_3039,Premier League,sn_8406098,14,finished,2026-12-05T16:35:00Z,Manchester United,Coventry City,tm_4643,tm_2954,3,1,1
 mt_377405452,comp_3039,Premier League,sn_8406098,14,finished,2026-12-05T17:30:00Z,Nottingham Forest,Brighton & Hove Albion,tm_0836,tm_1552,0,0,1
 mt_155834711,comp_3039,Premier League,sn_8406098,14,finished,2026-12-05T20:00:00Z,Brentford,Manchester City,tm_1662,tm_3039,1,1,1
-mt_988360306,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-06T14:00:00Z,Everton,Fulham,tm_8091,tm_5290,,,0
-mt_644018089,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-06T14:00:00Z,Newcastle United,Sunderland,tm_7938,tm_2674,,,0
-mt_899742727,comp_3039,Premier League,sn_8406098,14,scheduled,2026-12-06T16:30:00Z,Tottenham Hotspur,Arsenal,tm_5130,tm_9145,,,0
+mt_988360306,comp_3039,Premier League,sn_8406098,14,finished,2026-12-06T14:00:00Z,Everton,Fulham,tm_8091,tm_5290,2,2,1
+mt_644018089,comp_3039,Premier League,sn_8406098,14,finished,2026-12-06T14:00:00Z,Newcastle United,Sunderland,tm_7938,tm_2674,0,1,1
+mt_899742727,comp_3039,Premier League,sn_8406098,14,finished,2026-12-06T16:30:00Z,Tottenham Hotspur,Arsenal,tm_5130,tm_9145,1,1,1
 mt_022587584,comp_3039,Premier League,sn_8406098,15,scheduled,2026-12-12T15:00:00Z,Fulham,Brentford,tm_5290,tm_1662,,,0
 mt_644018015,comp_3039,Premier League,sn_8406098,15,scheduled,2026-12-12T15:00:00Z,Ipswich Town,Newcastle United,tm_9825,tm_7938,,,0
 mt_377405404,comp_3039,Premier League,sn_8406098,15,scheduled,2026-12-12T15:00:00Z,Liverpool,Leeds United,tm_0406,tm_0256,,,0
@@ -16387,12 +16387,11 @@ mt_377266561,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-05T15:30:00Z,Wi
 mt_155799491,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-05T17:45:00Z,Sparta Rotterdam,NEC Nijmegen,tm_10401,tm_91026,0,3,1
 mt_644522814,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-05T19:00:00Z,AZ Alkmaar,PSV Eindhoven,tm_10458,tm_91010,1,2,1
 mt_022911722,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-05T20:00:00Z,Fortuna Sittard,PEC Zwolle,tm_38581,tm_26389,0,0,1
-mt_988477086,comp_3809,Eredivisie,sn_5744954,15,scheduled,2026-12-06T11:15:00Z,SC Heerenveen,SC Cambuur,tm_04732,tm_10474,,,0
-mt_022911711,comp_3809,Eredivisie,sn_5744954,15,scheduled,2026-12-06T13:30:00Z,AFC Ajax,FC Utrecht,tm_52627,tm_85290,,,0
-mt_644522823,comp_3809,Eredivisie,sn_5744954,15,scheduled,2026-12-06T13:30:00Z,Go Ahead Eagles,FC Twente,tm_79161,tm_47976,,,0
-mt_466100906,comp_3809,Eredivisie,sn_5744954,15,scheduled,2026-12-06T15:45:00Z,ADO Den Haag,Excelsior,tm_63899,tm_38512,,,0
+mt_988477086,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-06T11:15:00Z,SC Heerenveen,SC Cambuur,tm_04732,tm_10474,0,0,0
+mt_022911711,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-06T13:30:00Z,AFC Ajax,FC Utrecht,tm_52627,tm_85290,4,0,1
+mt_644522823,comp_3809,Eredivisie,sn_5744954,15,finished,2026-12-06T13:30:00Z,Go Ahead Eagles,FC Twente,tm_79161,tm_47976,3,2,1
+mt_466100906,comp_3809,Eredivisie,sn_5744954,15,postponed,2026-12-06T15:45:00Z,ADO Den Haag,Excelsior,tm_63899,tm_38512,,,0
 mt_377266572,comp_3809,Eredivisie,sn_5744954,16,scheduled,2026-12-12T15:30:00Z,FC Utrecht,Fortuna Sittard,tm_85290,tm_38581,,,0
-mt_644522849,comp_3809,Eredivisie,sn_5744954,16,scheduled,2026-12-12T17:00:00Z,FC Twente,Sparta Rotterdam,tm_47976,tm_10401,,,0
 mt_733044137,comp_3809,Eredivisie,sn_5744954,16,scheduled,2026-12-12T17:45:00Z,SC Heerenveen,Go Ahead Eagles,tm_04732,tm_79161,,,0
 mt_155799404,comp_3809,Eredivisie,sn_5744954,16,scheduled,2026-12-12T20:00:00Z,PEC Zwolle,Excelsior,tm_26389,tm_38512,,,0
 mt_899633297,comp_3809,Eredivisie,sn_5744954,16,scheduled,2026-12-13T11:15:00Z,PSV Eindhoven,SC Telstar,tm_91010,tm_91047,,,0
@@ -16418,6 +16417,7 @@ mt_733047975,comp_3809,Eredivisie,sn_5744954,18,scheduled,2027-01-10T11:15:00Z,N
 mt_466104745,comp_3809,Eredivisie,sn_5744954,18,scheduled,2027-01-10T13:30:00Z,ADO Den Haag,SC Telstar,tm_63899,tm_91047,,,0
 mt_155791017,comp_3809,Eredivisie,sn_5744954,18,scheduled,2027-01-10T13:30:00Z,Feyenoord,PSV Eindhoven,tm_79196,tm_91010,,,0
 mt_200852621,comp_3809,Eredivisie,sn_5744954,18,scheduled,2027-01-10T15:45:00Z,FC Groningen,Go Ahead Eagles,tm_26302,tm_79161,,,0
+mt_644522849,comp_3809,Eredivisie,sn_5744954,16,scheduled,2027-02-06T17:00:00Z,FC Twente,Sparta Rotterdam,tm_47976,tm_10401,,,0
 mt_196586441,comp_3809,Eredivisie,sn_6184920,1,finished,2024-08-09T18:00:00Z,FC Groningen,NAC Breda,tm_26302,tm_38578,4,1,1
 mt_830970226,comp_3809,Eredivisie,sn_6184920,1,finished,2024-08-10T14:30:00Z,Feyenoord,Willem II Tilburg,tm_79196,tm_26373,1,1,1
 mt_584194678,comp_3809,Eredivisie,sn_6184920,1,finished,2024-08-10T16:45:00Z,NEC Nijmegen,FC Twente,tm_91026,tm_47976,1,2,1
@@ -20650,8 +20650,8 @@ mt_733601276,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Cr
 mt_155874311,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Grimsby Town,Colchester United,tm_8321,tm_6047,2,1,1
 mt_200183533,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,York City,Shrewsbury Town,tm_5570,tm_9606,4,1,1
 mt_511936868,comp_4023,League Two,sn_8407455,18,finished,2026-12-01T19:45:00Z,Oldham Athletic,Bristol Rovers,tm_4203,tm_6637,0,0,1
-mt_514977323,comp_4023,League Two,sn_8407455,9,finished,2026-12-05T15:00:00Z,Walsall,Crawley Town,tm_6267,tm_41151,0,2,0
-mt_372554831,comp_4023,League Two,sn_8407455,18,finished,2026-12-05T15:00:00Z,Tranmere Rovers,Salford City,tm_2784,tm_807442,2,1,0
+mt_514977323,comp_4023,League Two,sn_8407455,9,finished,2026-12-05T15:00:00Z,Walsall,Crawley Town,tm_6267,tm_41151,0,2,1
+mt_372554831,comp_4023,League Two,sn_8407455,18,finished,2026-12-05T15:00:00Z,Tranmere Rovers,Salford City,tm_2784,tm_807442,2,1,1
 mt_644058289,comp_4023,League Two,sn_8407455,19,scheduled,2026-12-12T12:30:00Z,Chesterfield,Grimsby Town,tm_8701,tm_8321,,,0
 mt_466219058,comp_4023,League Two,sn_8407455,19,scheduled,2026-12-12T12:30:00Z,Tranmere Rovers,York City,tm_2784,tm_5570,,,0
 mt_022597172,comp_4023,League Two,sn_8407455,19,scheduled,2026-12-12T15:00:00Z,Cheltenham Town,Crewe Alexandra,tm_7608,tm_7428,,,0
@@ -22870,8 +22870,8 @@ mt_513717923,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-1
 mt_730294323,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-11-29T01:00:00Z,Instituto De Córdoba,River Plate,tm_32231,tm_26071,0,1,1
 mt_984686312,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-11-29T20:00:00Z,Rosario Central,Barracas Central,tm_38728,tm_8442265,2,2,1
 mt_730209262,comp_4540,Liga Profesional de Fútbol,sn_5721417,27,finished,2026-11-29T23:30:00Z,Boca Juniors,Gimnasia y Esgrima,tm_91813,tm_47685,0,0,1
-mt_513871255,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,scheduled,2026-12-06T22:00:00Z,River Plate,CA Independiente,tm_26071,tm_79355,,,0
-mt_208590628,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,scheduled,2026-12-07T01:00:00Z,Rosario Central,Boca Juniors,tm_38728,tm_91813,,,0
+mt_513871255,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,finished,2026-12-06T22:00:00Z,River Plate,CA Independiente,tm_26071,tm_79355,6,1,1
+mt_208590628,comp_4540,Liga Profesional de Fútbol,sn_5721417,28,finished,2026-12-07T01:00:00Z,Rosario Central,Boca Juniors,tm_38728,tm_91813,2,0,1
 mt_363867823,comp_4540,Liga Profesional de Fútbol,sn_6120504,1,finished,2025-07-11T18:30:00Z,Aldosivi,Central Córdoba,tm_699356,tm_6118804,0,0,1
 mt_191095089,comp_4540,Liga Profesional de Fútbol,sn_6120504,1,finished,2025-07-11T23:00:00Z,Talleres,San Lorenzo,tm_10567,tm_26068,1,2,1
 mt_979178131,comp_4540,Liga Profesional de Fútbol,sn_6120504,1,finished,2025-07-12T19:00:00Z,Rosario Central,Godoy Cruz,tm_38728,tm_00100,1,1,1
@@ -23867,8 +23867,8 @@ mt_155198555,comp_4643,Bundesliga,sn_0835912,12,finished,2026-12-05T14:30:00Z,Ba
 mt_988973882,comp_4643,Bundesliga,sn_0835912,12,finished,2026-12-05T14:30:00Z,1. FC Union Berlin,Hamburger SV,tm_37885,tm_64584,1,2,1
 mt_644620491,comp_4643,Bundesliga,sn_0835912,12,finished,2026-12-05T14:30:00Z,FC Augsburg,1. FC Köln,tm_15641,tm_20721,2,0,1
 mt_200251006,comp_4643,Bundesliga,sn_0835912,12,finished,2026-12-05T17:30:00Z,Eintracht Frankfurt,SV Werder Bremen,tm_02978,tm_02413,2,1,1
-mt_644620438,comp_4643,Bundesliga,sn_0835912,12,scheduled,2026-12-06T14:30:00Z,FC Schalke 04,Borussia Dortmund,tm_15093,tm_51366,,,0
-mt_511589113,comp_4643,Bundesliga,sn_0835912,12,scheduled,2026-12-06T16:30:00Z,SV 07 Elversberg,VfB Stuttgart,tm_89026,tm_37258,,,0
+mt_644620438,comp_4643,Bundesliga,sn_0835912,12,finished,2026-12-06T14:30:00Z,FC Schalke 04,Borussia Dortmund,tm_15093,tm_51366,0,1,1
+mt_511589113,comp_4643,Bundesliga,sn_0835912,12,finished,2026-12-06T16:30:00Z,SV 07 Elversberg,VfB Stuttgart,tm_89026,tm_37258,5,2,1
 mt_899837953,comp_4643,Bundesliga,sn_0835912,13,scheduled,2026-12-11T19:30:00Z,Hamburger SV,FC Schalke 04,tm_64584,tm_15093,,,0
 mt_022015225,comp_4643,Bundesliga,sn_0835912,13,scheduled,2026-12-12T14:30:00Z,VfB Stuttgart,1. FC Union Berlin,tm_37258,tm_37885,,,0
 mt_377364780,comp_4643,Bundesliga,sn_0835912,13,scheduled,2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg,tm_51366,tm_15641,,,0
@@ -28558,10 +28558,10 @@ mt_981777176,comp_5450,Serie B,sn_3025358,15,finished,2026-12-05T14:00:00Z,Manto
 mt_512888288,comp_5450,Serie B,sn_3025358,15,finished,2026-12-05T14:00:00Z,Modena,Arezzo,tm_64545,tm_20886,3,0,1
 mt_024111412,comp_5450,Serie B,sn_3025358,15,finished,2026-12-05T16:15:00Z,Padova,L.R. Vicenza,tm_20817,tm_98421,1,1,1
 mt_206555653,comp_5450,Serie B,sn_3025358,15,finished,2026-12-05T18:30:00Z,Juve Stabia,Benevento,tm_05193,tm_73615,2,1,1
-mt_378666801,comp_5450,Serie B,sn_3025358,15,scheduled,2026-12-06T14:00:00Z,Avellino,Südtirol,tm_15775,tm_15847,,,0
-mt_739444926,comp_5450,Serie B,sn_3025358,15,scheduled,2026-12-06T14:00:00Z,Cremonese,Catanzaro,tm_20131,tm_64035,,,0
-mt_150999031,comp_5450,Serie B,sn_3025358,15,scheduled,2026-12-06T16:15:00Z,Hellas Verona,Palermo,tm_20809,tm_46171,,,0
-mt_643222329,comp_5450,Serie B,sn_3025358,15,scheduled,2026-12-06T18:30:00Z,Virtus Entella,Empoli,tm_176195,tm_46168,,,0
+mt_378666801,comp_5450,Serie B,sn_3025358,15,finished,2026-12-06T14:00:00Z,Avellino,Südtirol,tm_15775,tm_15847,1,1,1
+mt_739444926,comp_5450,Serie B,sn_3025358,15,finished,2026-12-06T14:00:00Z,Cremonese,Catanzaro,tm_20131,tm_64035,1,1,1
+mt_150999031,comp_5450,Serie B,sn_3025358,15,finished,2026-12-06T16:15:00Z,Hellas Verona,Palermo,tm_20809,tm_46171,2,2,1
+mt_643222329,comp_5450,Serie B,sn_3025358,15,finished,2026-12-06T18:30:00Z,Virtus Entella,Empoli,tm_176195,tm_46168,1,1,1
 mt_739444947,comp_5450,Serie B,sn_3025358,16,scheduled,2026-12-08T11:30:00Z,Benevento,Padova,tm_73615,tm_20817,,,0
 mt_150999054,comp_5450,Serie B,sn_3025358,16,scheduled,2026-12-08T14:00:00Z,Carrarese,Pisa,tm_46149,tm_37240,,,0
 mt_024111424,comp_5450,Serie B,sn_3025358,16,scheduled,2026-12-08T14:00:00Z,L.R. Vicenza,Mantova,tm_98421,tm_15838,,,0
@@ -33364,10 +33364,10 @@ mt_733561705,comp_5840,Serie A,sn_6199313,14,finished,2026-12-04T19:45:00Z,Bolog
 mt_200719333,comp_5840,Serie A,sn_6199313,14,finished,2026-12-05T14:00:00Z,Monza,Como,tm_73004,tm_02924,2,0,1
 mt_200713281,comp_5840,Serie A,sn_6199313,14,finished,2026-12-05T17:00:00Z,Frosinone,Inter,tm_20175,tm_37262,4,4,1
 mt_466829420,comp_5840,Serie A,sn_6199313,14,finished,2026-12-05T19:45:00Z,Napoli,Lecce,tm_02943,tm_73026,0,1,1
-mt_155684177,comp_5840,Serie A,sn_6199313,14,scheduled,2026-12-06T11:30:00Z,Genoa,Torino,tm_51322,tm_64529,,,0
-mt_644908604,comp_5840,Serie A,sn_6199313,14,scheduled,2026-12-06T14:00:00Z,Lazio,Atalanta,tm_73047,tm_64513,,,0
-mt_511496596,comp_5840,Serie A,sn_6199313,14,scheduled,2026-12-06T17:00:00Z,Juventus,Udinese,tm_37201,tm_46107,,,0
-mt_988230949,comp_5840,Serie A,sn_6199313,14,scheduled,2026-12-06T19:45:00Z,Milan,Parma,tm_98476,tm_15731,,,0
+mt_155684177,comp_5840,Serie A,sn_6199313,14,finished,2026-12-06T11:30:00Z,Genoa,Torino,tm_51322,tm_64529,2,2,1
+mt_644908604,comp_5840,Serie A,sn_6199313,14,finished,2026-12-06T14:00:00Z,Lazio,Atalanta,tm_73047,tm_64513,2,2,1
+mt_511496596,comp_5840,Serie A,sn_6199313,14,finished,2026-12-06T17:00:00Z,Juventus,Udinese,tm_37201,tm_46107,4,0,1
+mt_988230949,comp_5840,Serie A,sn_6199313,14,finished,2026-12-06T19:45:00Z,Milan,Parma,tm_98476,tm_15731,1,0,1
 mt_022357058,comp_5840,Serie A,sn_6199313,14,scheduled,2026-12-07T17:30:00Z,Venezia,Sassuolo,tm_89646,tm_51921,,,0
 mt_377145327,comp_5840,Serie A,sn_6199313,14,scheduled,2026-12-07T19:45:00Z,Fiorentina,Cagliari,tm_51388,tm_73052,,,0
 mt_022357001,comp_5840,Serie A,sn_6199313,15,scheduled,2026-12-11T19:45:00Z,Udinese,Frosinone,tm_46107,tm_20175,,,0
@@ -37416,7 +37416,7 @@ mt_644092920,comp_8321,Championship,sn_3014533,19,finished,2026-12-05T15:00:00Z,
 mt_155869659,comp_8321,Championship,sn_3014533,19,finished,2026-12-05T15:00:00Z,Portsmouth,West Bromwich Albion,tm_9756,tm_8814,0,2,1
 mt_155869605,comp_8321,Championship,sn_3014533,19,finished,2026-12-05T15:00:00Z,Stoke City,Queens Park Rangers,tm_7348,tm_2949,1,0,1
 mt_899703003,comp_8321,Championship,sn_3014533,19,finished,2026-12-05T15:00:00Z,Wolverhampton,Southampton,tm_5104,tm_4893,4,1,1
-mt_899703027,comp_8321,Championship,sn_3014533,19,scheduled,2026-12-06T12:00:00Z,Burnley,Preston North End,tm_6573,tm_2504,,,0
+mt_899703027,comp_8321,Championship,sn_3014533,19,finished,2026-12-06T12:00:00Z,Burnley,Preston North End,tm_6573,tm_2504,1,1,1
 mt_377416126,comp_8321,Championship,sn_3014533,20,scheduled,2026-12-08T19:45:00Z,Blackburn Rovers,Norwich City,tm_6917,tm_5188,,,0
 mt_200175788,comp_8321,Championship,sn_3014533,20,scheduled,2026-12-08T19:45:00Z,Millwall,Sheffield United,tm_4023,tm_4513,,,0
 mt_644092902,comp_8321,Championship,sn_3014533,20,scheduled,2026-12-08T19:45:00Z,Queens Park Rangers,Wolverhampton,tm_2949,tm_5104,,,0
@@ -42422,10 +42422,10 @@ mt_644694386,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-04T2
 mt_511541264,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-05T15:30:00Z,CD Nacional,Benfica,tm_52779,tm_63118,0,4,1
 mt_466486792,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-05T18:00:00Z,Santa Clara,FC Porto,tm_26997,tm_91602,2,2,1
 mt_155165049,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-05T20:30:00Z,Sporting Braga,FC Arouca,tm_79214,tm_373760,3,2,1
-mt_733753912,comp_8385,Liga Portugal Betclic,sn_6190962,13,scheduled,2026-12-06T15:30:00Z,CF Estrela Amadora,Gil Vicente,tm_47570,tm_10330,,,0
-mt_022032479,comp_8385,Liga Portugal Betclic,sn_6190962,13,scheduled,2026-12-06T15:30:00Z,Rio Ave,Casa Pia,tm_63134,tm_487248,,,0
-mt_200270630,comp_8385,Liga Portugal Betclic,sn_6190962,13,scheduled,2026-12-06T18:00:00Z,Estoril Praia,Vitória SC,tm_17364,tm_79223,,,0
-mt_988928101,comp_8385,Liga Portugal Betclic,sn_6190962,13,scheduled,2026-12-06T20:30:00Z,Famalicão,Académico Viseu FC,tm_216266,tm_91673,,,0
+mt_733753912,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-06T15:30:00Z,CF Estrela Amadora,Gil Vicente,tm_47570,tm_10330,1,0,1
+mt_022032479,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-06T15:30:00Z,Rio Ave,Casa Pia,tm_63134,tm_487248,2,2,1
+mt_200270630,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-06T18:00:00Z,Estoril Praia,Vitória SC,tm_17364,tm_79223,0,0,1
+mt_988928101,comp_8385,Liga Portugal Betclic,sn_6190962,13,finished,2026-12-06T20:30:00Z,Famalicão,Académico Viseu FC,tm_216266,tm_91673,3,1,1
 mt_899809522,comp_8385,Liga Portugal Betclic,sn_6190962,13,scheduled,2026-12-07T20:15:00Z,FC Alverca,Moreirense,tm_8932260,tm_04880,,,0
 mt_377317805,comp_8385,Liga Portugal Betclic,sn_6190962,14,scheduled,2026-12-11T20:15:00Z,Académico Viseu FC,FC Arouca,tm_91673,tm_373760,,,0
 mt_733753924,comp_8385,Liga Portugal Betclic,sn_6190962,14,scheduled,2026-12-12T15:30:00Z,Estoril Praia,Santa Clara,tm_17364,tm_26997,,,0
@@ -47911,10 +47911,10 @@ mt_022058158,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-05T13:00:00Z,Racing
 mt_899874370,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-05T15:15:00Z,Rayo Vallecano,Levante UD,tm_89774,tm_73725,2,1,1
 mt_022058101,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-05T17:30:00Z,Villarreal,Real Sociedad,tm_73664,tm_02555,3,1,1
 mt_022058197,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-05T20:00:00Z,Barcelona,Celta Vigo,tm_37445,tm_20116,4,1,1
-mt_200219581,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-06T13:00:00Z,Osasuna,Elche,tm_15885,tm_64612,,,0
-mt_899874309,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-06T15:15:00Z,Athletic Club,Real Madrid,tm_46224,tm_73673,,,0
-mt_899874365,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-06T17:30:00Z,Getafe,Valencia,tm_73740,tm_89783,,,0
-mt_200219578,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-06T20:00:00Z,Atlético Madrid,Real Betis,tm_64681,tm_64056,,,0
+mt_200219581,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-06T13:00:00Z,Osasuna,Elche,tm_15885,tm_64612,2,0,1
+mt_899874309,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-06T15:15:00Z,Athletic Club,Real Madrid,tm_46224,tm_73673,1,1,1
+mt_899874365,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-06T17:30:00Z,Getafe,Valencia,tm_73740,tm_89783,0,3,1
+mt_200219578,comp_8814,LaLiga,sn_8407970,15,finished,2026-12-06T20:00:00Z,Atlético Madrid,Real Betis,tm_64681,tm_64056,5,6,1
 mt_200219512,comp_8814,LaLiga,sn_8407970,15,scheduled,2026-12-07T20:00:00Z,Sevilla,Málaga,tm_51959,tm_15810,,,0
 mt_466492752,comp_8814,LaLiga,sn_8407970,8,cancelled,2026-12-09T19:00:00Z,Rayo Vallecano,Athletic Club,tm_89774,tm_46224,,,0
 mt_644601489,comp_8814,LaLiga,sn_8407970,16,scheduled,2026-12-11T20:00:00Z,Elche,Sevilla,tm_64612,tm_51959,,,0
@@ -48799,10 +48799,10 @@ mt_150435798,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-04T17:
 mt_512671317,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-05T10:30:00Z,Konyaspor,Gaziantep FK,tm_47092,tm_87298,2,0,1
 mt_981068480,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-05T13:00:00Z,Amed Sportif Faaliyetler,Alanyaspor,tm_2066285,tm_99419,1,1,1
 mt_206390852,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-05T16:00:00Z,Başakşehir FK,Fenerbahçe,tm_63286,tm_91646,2,2,1
-mt_024782921,comp_9235,Trendyol Süper Lig,sn_1361088,14,scheduled,2026-12-06T10:30:00Z,Erzurumspor FK,Kocaelispor,tm_552827,tm_47528,,,0
-mt_895249630,comp_9235,Trendyol Süper Lig,sn_1361088,14,scheduled,2026-12-06T13:00:00Z,Gençlerbirliği,Eyüpspor,tm_966479,tm_134619,,,0
-mt_739123040,comp_9235,Trendyol Süper Lig,sn_1361088,14,scheduled,2026-12-06T13:00:00Z,Beşiktaş,Samsunspor,tm_10361,tm_52738,,,0
-mt_467956867,comp_9235,Trendyol Süper Lig,sn_1361088,14,scheduled,2026-12-06T16:00:00Z,Trabzonspor,Çorum FK,tm_26983,tm_7246939,,,0
+mt_024782921,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-06T10:30:00Z,Erzurumspor FK,Kocaelispor,tm_552827,tm_47528,2,2,1
+mt_895249630,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-06T13:00:00Z,Gençlerbirliği,Eyüpspor,tm_966479,tm_134619,0,0,1
+mt_739123040,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-06T13:00:00Z,Beşiktaş,Samsunspor,tm_10361,tm_52738,6,2,1
+mt_467956867,comp_9235,Trendyol Süper Lig,sn_1361088,14,finished,2026-12-06T16:00:00Z,Trabzonspor,Çorum FK,tm_26983,tm_7246939,3,0,1
 mt_378507268,comp_9235,Trendyol Süper Lig,sn_1361088,14,scheduled,2026-12-07T17:00:00Z,Kasımpaşa,Göztepe,tm_55893,tm_04892,,,0
 mt_150435751,comp_9235,Trendyol Süper Lig,sn_1361088,15,scheduled,2026-12-11T17:00:00Z,Çorum FK,Amed Sportif Faaliyetler,tm_7246939,tm_2066285,,,0
 mt_981068217,comp_9235,Trendyol Süper Lig,sn_1361088,15,scheduled,2026-12-12T10:30:00Z,Erzurumspor FK,Kasımpaşa,tm_552827,tm_55893,,,0
@@ -55926,6 +55926,8 @@ mt_372650527,comp_9799,MLS,sn_8454787,,finished,2026-12-03T00:00:00Z,New England
 mt_029178797,comp_9799,MLS,sn_8454787,,finished,2026-12-03T01:30:00Z,St.Louis City,Los Angeles FC,tm_5357142,tm_1068777,1,0,1
 mt_372655547,comp_9799,MLS,sn_8454787,,finished,2026-12-03T03:00:00Z,San Jose Earthquakes,Houston Dynamo,tm_460479,tm_89986,3,1,1
 mt_157493007,comp_9799,MLS,sn_8454787,195,finished,2026-12-06T00:30:00Z,New England Revolution,Columbus Crew,tm_20633,tm_02201,2,1,1
-mt_645821332,comp_9799,MLS,sn_8454787,195,scheduled,2026-12-06T17:00:00Z,Charlotte FC,FC Cincinnati,tm_8670388,tm_3714078,,,0
-mt_208359661,comp_9799,MLS,sn_8454787,227,scheduled,2026-12-06T20:30:00Z,FC Dallas,St.Louis City,tm_98106,tm_5357142,,,0
-mt_730142995,comp_9799,MLS,sn_8454787,227,scheduled,2026-12-06T23:30:00Z,Vancouver Whitecaps,San Jose Earthquakes,tm_155376,tm_460479,,,0
+mt_645821332,comp_9799,MLS,sn_8454787,195,finished,2026-12-06T17:00:00Z,Charlotte FC,FC Cincinnati,tm_8670388,tm_3714078,3,1,1
+mt_208359661,comp_9799,MLS,sn_8454787,227,finished,2026-12-06T20:30:00Z,FC Dallas,St.Louis City,tm_98106,tm_5357142,0,2,1
+mt_730142995,comp_9799,MLS,sn_8454787,227,finished,2026-12-06T23:30:00Z,Vancouver Whitecaps,San Jose Earthquakes,tm_155376,tm_460479,4,2,1
+mt_984076119,comp_9799,MLS,sn_8454787,217,scheduled,2026-12-11T22:00:00Z,Vancouver Whitecaps,St.Louis City,tm_155376,tm_5357142,,,0
+mt_372560887,comp_9799,MLS,sn_8454787,183,scheduled,2026-12-12T23:30:00Z,New England Revolution,Charlotte FC,tm_20633,tm_8670388,,,0

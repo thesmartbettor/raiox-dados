@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-06T06:25:55-03:00",
- "data_brasilia": "2026-12-06",
+ "gerado_em": "2026-12-07T06:26:03-03:00",
+ "data_brasilia": "2026-12-07",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
  "observacoes": [],
- "pacote_origem": "2026-12-06T06:25:32-03:00",
- "jogos_hoje": 46,
- "resultados_ontem": 69,
+ "pacote_origem": "2026-12-07T06:25:38-03:00",
+ "jogos_hoje": 9,
+ "resultados_ontem": 45,
  "tabelas": {
   "partidas": {
    "linhas": 304915,
@@ -14,7 +14,7 @@
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/partidas.csv"
   },
   "agenda": {
-   "linhas": 55930,
+   "linhas": 55932,
    "arquivo": "dados/agenda.csv",
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/agenda.csv"
   },
@@ -29,7 +29,7 @@
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/apelidos_times.csv"
   },
   "atualizacao": {
-   "linhas": 13,
+   "linhas": 14,
    "arquivo": "dados/atualizacao.csv",
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/atualizacao.csv"
   }
@@ -44,16 +44,16 @@
    "sha1": "66746d2b3b5eafc7b00b4a4c53f0960868b54f44"
   },
   "dados/agenda.csv": {
-   "bytes": 7177881,
-   "sha1": "03fd5ef1003957e675dfe37e58ff905914b8919c"
+   "bytes": 7178191,
+   "sha1": "7766a8b699e466c5c5e4826e8869b2ae9704e568"
   },
   "dados/apelidos_times.csv": {
    "bytes": 44050,
    "sha1": "638051301e9186656b0803e91f6e0c30e036bbb2"
   },
   "dados/atualizacao.csv": {
-   "bytes": 1163,
-   "sha1": "4c1979ff2c536b3b0fd7efb5e81a8773c30622a5"
+   "bytes": 1248,
+   "sha1": "98f876a48bf0099a01e5b6ee61cf84e044d306ee"
   },
   "dados/jogador_partida.csv": {
    "bytes": 10794546,
@@ -64,12 +64,12 @@
    "sha1": "01aef186c0c358c9e7809e5ee56ea6db52650ff1"
   },
   "hoje.json": {
-   "bytes": 143839,
-   "sha1": "7d43a30adbfec6b23e8595f181b79b0ff2ed15af"
+   "bytes": 35208,
+   "sha1": "ba961c7774a9c4dfc7255da70e5b576c5dac1938"
   },
   "hoje.md": {
-   "bytes": 11750,
-   "sha1": "530cfec8059943fd792b20c9430834440f5c4ff0"
+   "bytes": 4269,
+   "sha1": "5856d28bc674005f49325a2a1488c7dd5bfd8dd6"
   },
   "requirements.txt": {
    "bytes": 131,
