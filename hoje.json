@@ -1,1584 +1,1748 @@
 {
- "gerado_em": "2026-12-07T06:26:03-03:00",
- "data_brasilia": "2026-12-07",
+ "gerado_em": "2026-12-08T06:26:04-03:00",
+ "data_brasilia": "2026-12-08",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
  "observacoes": [],
  "jogos_hoje": [
   {
-   "hora_brasilia": "12:15",
-   "competicao": "LaLiga 2",
-   "mandante": "Burgos Club de Fútbol",
-   "visitante": "Cádiz",
+   "hora_brasilia": "08:30",
+   "competicao": "Serie B",
+   "mandante": "Benevento",
+   "visitante": "Padova",
    "status": "scheduled",
-   "rodada": 17,
-   "match_id": "mt_733713645",
-   "data_hora_utc": "2026-12-07T15:15:00Z",
+   "rodada": 16,
+   "match_id": "mt_739444947",
+   "data_hora_utc": "2026-12-08T11:30:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-28",
-     "competicao": "LaLiga 2",
+     "data": "2026-12-05",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Eibar",
+     "adversario": "Juve Stabia",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Palermo",
      "placar": "3 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-11-22",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-24",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Albacete Balompié",
-     "placar": "1 x 0",
+     "adversario": "Empoli",
+     "placar": "5 x 0",
      "resultado": "V"
     },
     {
-     "data": "2026-11-13",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-21",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Leganés",
+     "adversario": "Sampdoria",
      "placar": "3 x 1",
      "resultado": "D"
     },
     {
      "data": "2026-11-07",
-     "competicao": "LaLiga 2",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Celta Vigo B",
-     "placar": "2 x 1",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-01",
-     "competicao": "LaLiga 2",
-     "local": "casa",
-     "adversario": "CD Castellón",
+     "adversario": "Avellino",
      "placar": "1 x 1",
      "resultado": "E"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-11-29",
-     "competicao": "LaLiga 2",
+     "data": "2026-12-05",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Córdoba",
-     "placar": "1 x 3",
+     "adversario": "L.R. Vicenza",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Modena",
+     "placar": "3 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-11-21",
-     "competicao": "LaLiga 2",
-     "local": "fora",
-     "adversario": "Real Sociedad B",
-     "placar": "0 x 3",
-     "resultado": "V"
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Sampdoria",
+     "placar": "1 x 2",
+     "resultado": "D"
     },
     {
-     "data": "2026-11-15",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-22",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Eibar",
+     "adversario": "Arezzo",
      "placar": "1 x 1",
      "resultado": "E"
     },
     {
      "data": "2026-11-07",
-     "competicao": "LaLiga 2",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Real Oviedo",
-     "placar": "1 x 2",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-02",
-     "competicao": "LaLiga 2",
-     "local": "fora",
-     "adversario": "Mallorca",
-     "placar": "2 x 1",
-     "resultado": "D"
+     "adversario": "Empoli",
+     "placar": "2 x 2",
+     "resultado": "E"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-02-14",
-     "liga": "Segunda División",
-     "mandante": "Burgos Club de Fútbol",
-     "visitante": "Cádiz",
-     "placar": "1 x 1"
+     "data": "2019-05-05",
+     "liga": "Serie B",
+     "mandante": "Benevento",
+     "visitante": "Padova",
+     "placar": "3 x 3"
     },
     {
-     "data": "2025-10-20",
-     "liga": "Segunda División",
-     "mandante": "Cádiz",
-     "visitante": "Burgos Club de Fútbol",
-     "placar": "1 x 3"
-    },
-    {
-     "data": "2025-04-19",
-     "liga": "Segunda División",
-     "mandante": "Burgos Club de Fútbol",
-     "visitante": "Cádiz",
-     "placar": "2 x 2"
-    },
-    {
-     "data": "2024-12-19",
-     "liga": "Segunda División",
-     "mandante": "Cádiz",
-     "visitante": "Burgos Club de Fútbol",
-     "placar": "1 x 1"
+     "data": "2018-12-27",
+     "liga": "Serie B",
+     "mandante": "Padova",
+     "visitante": "Benevento",
+     "placar": "0 x 1"
     }
    ]
   },
   {
-   "hora_brasilia": "14:00",
-   "competicao": "Trendyol Süper Lig",
-   "mandante": "Kasımpaşa",
-   "visitante": "Göztepe",
+   "hora_brasilia": "11:00",
+   "competicao": "Serie B",
+   "mandante": "Carrarese",
+   "visitante": "Pisa",
    "status": "scheduled",
-   "rodada": 14,
-   "match_id": "mt_378507268",
-   "data_hora_utc": "2026-12-07T17:00:00Z",
+   "rodada": 16,
+   "match_id": "mt_150999054",
+   "data_hora_utc": "2026-12-08T14:00:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-27",
-     "competicao": "Trendyol Süper Lig",
+     "data": "2026-12-05",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Çaykur Rizespor",
-     "placar": "3 x 2",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-22",
-     "competicao": "Trendyol Süper Lig",
-     "local": "casa",
-     "adversario": "Alanyaspor",
-     "placar": "2 x 1",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-06",
-     "competicao": "Trendyol Süper Lig",
-     "local": "fora",
-     "adversario": "Gaziantep FK",
+     "adversario": "Cesena",
      "placar": "0 x 2",
      "resultado": "V"
     },
     {
-     "data": "2026-11-01",
-     "competicao": "Trendyol Süper Lig",
+     "data": "2026-11-28",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Beşiktaş",
-     "placar": "2 x 2",
-     "resultado": "E"
+     "adversario": "Juve Stabia",
+     "placar": "3 x 1",
+     "resultado": "V"
     },
     {
-     "data": "2026-10-24",
-     "competicao": "Trendyol Süper Lig",
+     "data": "2026-11-24",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Eyüpspor",
+     "adversario": "L.R. Vicenza",
      "placar": "0 x 1",
      "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Virtus Entella",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Sampdoria",
+     "placar": "0 x 1",
+     "resultado": "D"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-11-30",
-     "competicao": "Trendyol Süper Lig",
+     "data": "2026-12-04",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Trabzonspor",
-     "placar": "0 x 1",
+     "adversario": "Sampdoria",
+     "placar": "2 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Arezzo",
+     "placar": "1 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-11-22",
-     "competicao": "Trendyol Süper Lig",
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Modena",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Erzurumspor FK",
+     "adversario": "Empoli",
      "placar": "0 x 1",
      "resultado": "V"
     },
     {
      "data": "2026-11-07",
-     "competicao": "Trendyol Süper Lig",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "Başakşehir FK",
-     "placar": "1 x 2",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-10-31",
-     "competicao": "Trendyol Süper Lig",
-     "local": "fora",
-     "adversario": "Fenerbahçe",
-     "placar": "1 x 2",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-10-25",
-     "competicao": "Trendyol Süper Lig",
-     "local": "casa",
-     "adversario": "Çorum FK",
-     "placar": "2 x 0",
-     "resultado": "V"
+     "adversario": "Südtirol",
+     "placar": "2 x 2",
+     "resultado": "E"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-04-12",
-     "liga": "Süper Lig",
-     "mandante": "Göztepe",
-     "visitante": "Kasımpaşa",
-     "placar": "3 x 3"
-    },
-    {
-     "data": "2025-11-08",
-     "liga": "Süper Lig",
-     "mandante": "Kasımpaşa",
-     "visitante": "Göztepe",
-     "placar": "0 x 2"
-    },
-    {
-     "data": "2025-05-30",
-     "liga": "Süper Lig",
-     "mandante": "Kasımpaşa",
-     "visitante": "Göztepe",
-     "placar": "1 x 2"
-    },
-    {
      "data": "2025-01-13",
-     "liga": "Süper Lig",
-     "mandante": "Göztepe",
-     "visitante": "Kasımpaşa",
-     "placar": "5 x 0"
+     "liga": "Serie B",
+     "mandante": "Pisa",
+     "visitante": "Carrarese",
+     "placar": "2 x 1"
     },
     {
-     "data": "2022-03-05",
-     "liga": "Süper Lig",
-     "mandante": "Göztepe",
-     "visitante": "Kasımpaşa",
+     "data": "2024-11-23",
+     "liga": "Serie B",
+     "mandante": "Carrarese",
+     "visitante": "Pisa",
+     "placar": "1 x 0"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "11:00",
+   "competicao": "Serie B",
+   "mandante": "L.R. Vicenza",
+   "visitante": "Mantova",
+   "status": "scheduled",
+   "rodada": 16,
+   "match_id": "mt_024111424",
+   "data_hora_utc": "2026-12-08T14:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Padova",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Cesena",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Carrarese",
+     "placar": "0 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Ascoli",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Cremonese",
+     "placar": "1 x 4",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Ascoli",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Südtirol",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Arezzo",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-22",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Avellino",
+     "placar": "4 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Hellas Verona",
+     "placar": "0 x 0",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2010-03-27",
+     "liga": "Serie B",
+     "mandante": "Mantova",
+     "visitante": "L.R. Vicenza",
+     "placar": "1 x 0"
+    },
+    {
+     "data": "2009-10-26",
+     "liga": "Serie B",
+     "mandante": "L.R. Vicenza",
+     "visitante": "Mantova",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2009-02-07",
+     "liga": "Serie B",
+     "mandante": "L.R. Vicenza",
+     "visitante": "Mantova",
+     "placar": "1 x 0"
+    },
+    {
+     "data": "2008-10-08",
+     "liga": "Serie B",
+     "mandante": "Mantova",
+     "visitante": "L.R. Vicenza",
+     "placar": "0 x 0"
+    },
+    {
+     "data": "2008-02-12",
+     "liga": "Serie B",
+     "mandante": "Mantova",
+     "visitante": "L.R. Vicenza",
      "placar": "2 x 3"
     }
    ]
   },
   {
-   "hora_brasilia": "14:30",
-   "competicao": "LaLiga 2",
-   "mandante": "Córdoba",
-   "visitante": "Las Palmas",
+   "hora_brasilia": "13:15",
+   "competicao": "Serie B",
+   "mandante": "Ascoli",
+   "visitante": "Juve Stabia",
    "status": "scheduled",
-   "rodada": 17,
-   "match_id": "mt_899827966",
-   "data_hora_utc": "2026-12-07T17:30:00Z",
+   "rodada": 16,
+   "match_id": "mt_895333537",
+   "data_hora_utc": "2026-12-08T16:15:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-29",
-     "competicao": "LaLiga 2",
+     "data": "2026-12-05",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Cádiz",
-     "placar": "1 x 3",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-22",
-     "competicao": "LaLiga 2",
-     "local": "casa",
-     "adversario": "Real Oviedo",
-     "placar": "3 x 0",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-14",
-     "competicao": "LaLiga 2",
-     "local": "fora",
-     "adversario": "Mallorca",
-     "placar": "3 x 3",
+     "adversario": "Mantova",
+     "placar": "2 x 2",
      "resultado": "E"
     },
     {
-     "data": "2026-11-07",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-28",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "AD Ceuta",
-     "placar": "3 x 0",
+     "adversario": "Virtus Entella",
+     "placar": "2 x 0",
      "resultado": "V"
     },
     {
-     "data": "2026-10-31",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-24",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Celta Vigo B",
+     "adversario": "Cesena",
+     "placar": "5 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "L.R. Vicenza",
      "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-06",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Palermo",
+     "placar": "1 x 1",
      "resultado": "E"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-11-28",
-     "competicao": "LaLiga 2",
+     "data": "2026-12-05",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "FC Andorra",
-     "placar": "4 x 1",
+     "adversario": "Benevento",
+     "placar": "2 x 1",
      "resultado": "V"
     },
     {
-     "data": "2026-11-22",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-28",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Sporting Gijón",
-     "placar": "0 x 2",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-15",
-     "competicao": "LaLiga 2",
-     "local": "fora",
-     "adversario": "Granada",
-     "placar": "1 x 0",
+     "adversario": "Carrarese",
+     "placar": "3 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-11-09",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-24",
+     "competicao": "Serie B",
      "local": "casa",
-     "adversario": "CD Eldense",
-     "placar": "2 x 0",
-     "resultado": "V"
+     "adversario": "Catanzaro",
+     "placar": "1 x 3",
+     "resultado": "D"
     },
     {
-     "data": "2026-11-02",
-     "competicao": "LaLiga 2",
+     "data": "2026-11-21",
+     "competicao": "Serie B",
      "local": "fora",
-     "adversario": "Real Oviedo",
-     "placar": "2 x 3",
+     "adversario": "Modena",
+     "placar": "2 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Arezzo",
+     "placar": "1 x 0",
      "resultado": "V"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-01-24",
-     "liga": "Segunda División",
-     "mandante": "Las Palmas",
-     "visitante": "Córdoba",
+     "data": "2020-02-07",
+     "liga": "Serie B",
+     "mandante": "Ascoli",
+     "visitante": "Juve Stabia",
+     "placar": "2 x 2"
+    },
+    {
+     "data": "2019-09-21",
+     "liga": "Serie B",
+     "mandante": "Juve Stabia",
+     "visitante": "Ascoli",
+     "placar": "1 x 5"
+    },
+    {
+     "data": "2013-03-16",
+     "liga": "Serie B",
+     "mandante": "Juve Stabia",
+     "visitante": "Ascoli",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2012-10-20",
+     "liga": "Serie B",
+     "mandante": "Ascoli",
+     "visitante": "Juve Stabia",
+     "placar": "2 x 4"
+    },
+    {
+     "data": "2012-03-10",
+     "liga": "Serie B",
+     "mandante": "Ascoli",
+     "visitante": "Juve Stabia",
+     "placar": "0 x 0"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "15:30",
+   "competicao": "Serie B",
+   "mandante": "Sampdoria",
+   "visitante": "Modena",
+   "status": "scheduled",
+   "rodada": 16,
+   "match_id": "mt_378666874",
+   "data_hora_utc": "2026-12-08T18:30:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-04",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Pisa",
+     "placar": "2 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Cremonese",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Padova",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Benevento",
+     "placar": "3 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Carrarese",
+     "placar": "0 x 1",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Arezzo",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-29",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Padova",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Pisa",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Serie B",
+     "local": "casa",
+     "adversario": "Juve Stabia",
+     "placar": "2 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-08",
+     "competicao": "Serie B",
+     "local": "fora",
+     "adversario": "Virtus Entella",
+     "placar": "0 x 2",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-07",
+     "liga": "Serie B",
+     "mandante": "Modena",
+     "visitante": "Sampdoria",
      "placar": "1 x 2"
     },
     {
      "data": "2025-08-25",
-     "liga": "Segunda División",
-     "mandante": "Córdoba",
-     "visitante": "Las Palmas",
-     "placar": "1 x 3"
+     "liga": "Serie B",
+     "mandante": "Sampdoria",
+     "visitante": "Modena",
+     "placar": "0 x 2"
     },
     {
-     "data": "2019-05-12",
-     "liga": "Segunda División",
-     "mandante": "Las Palmas",
-     "visitante": "Córdoba",
+     "data": "2025-02-08",
+     "liga": "Serie B",
+     "mandante": "Sampdoria",
+     "visitante": "Modena",
      "placar": "1 x 0"
     },
     {
-     "data": "2018-12-22",
-     "liga": "Segunda División",
-     "mandante": "Córdoba",
-     "visitante": "Las Palmas",
-     "placar": "4 x 1"
+     "data": "2024-09-29",
+     "liga": "Serie B",
+     "mandante": "Modena",
+     "visitante": "Sampdoria",
+     "placar": "1 x 3"
     },
     {
-     "data": "2014-03-08",
-     "liga": "Segunda División",
-     "mandante": "Córdoba",
-     "visitante": "Las Palmas",
-     "placar": "0 x 1"
-    }
-   ]
-  },
-  {
-   "hora_brasilia": "14:30",
-   "competicao": "Serie A",
-   "mandante": "Venezia",
-   "visitante": "Sassuolo",
-   "status": "scheduled",
-   "rodada": 14,
-   "match_id": "mt_022357058",
-   "data_hora_utc": "2026-12-07T17:30:00Z",
-   "ultimos_jogos_mandante": [
-    {
-     "data": "2026-11-27",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Bologna",
-     "placar": "0 x 0",
-     "resultado": "E"
-    },
-    {
-     "data": "2026-11-22",
-     "competicao": "Serie A",
-     "local": "fora",
-     "adversario": "Juventus",
-     "placar": "4 x 0",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-06",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Udinese",
-     "placar": "2 x 1",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-01",
-     "competicao": "Serie A",
-     "local": "fora",
-     "adversario": "Como",
-     "placar": "1 x 0",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-10-28",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Inter",
-     "placar": "0 x 2",
-     "resultado": "D"
-    }
-   ],
-   "ultimos_jogos_visitante": [
-    {
-     "data": "2026-11-29",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Napoli",
-     "placar": "0 x 0",
-     "resultado": "E"
-    },
-    {
-     "data": "2026-11-22",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Genoa",
-     "placar": "0 x 2",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-07",
-     "competicao": "Serie A",
-     "local": "fora",
-     "adversario": "Roma",
-     "placar": "3 x 0",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-02",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Fiorentina",
-     "placar": "2 x 4",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-10-27",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Lazio",
-     "placar": "2 x 6",
-     "resultado": "D"
-    }
-   ],
-   "confronto_direto": [
-    {
-     "data": "2022-03-06",
-     "liga": "Serie A",
-     "mandante": "Venezia",
-     "visitante": "Sassuolo",
-     "placar": "1 x 4"
-    },
-    {
-     "data": "2021-10-23",
-     "liga": "Serie A",
-     "mandante": "Sassuolo",
-     "visitante": "Venezia",
-     "placar": "3 x 1"
-    }
-   ]
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "Ligue 2",
-   "mandante": "Rodez AF",
-   "visitante": "Stade de Reims",
-   "status": "scheduled",
-   "rodada": 14,
-   "match_id": "mt_377488724",
-   "data_hora_utc": "2026-12-07T19:45:00Z",
-   "ultimos_jogos_mandante": [
-    {
-     "data": "2026-11-20",
-     "competicao": "Ligue 2",
-     "local": "fora",
-     "adversario": "Guingamp",
-     "placar": "1 x 3",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-07",
-     "competicao": "Ligue 2",
-     "local": "fora",
-     "adversario": "Clermont Foot",
-     "placar": "1 x 0",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-10-30",
-     "competicao": "Ligue 2",
-     "local": "casa",
-     "adversario": "USL Dunkerque",
-     "placar": "1 x 0",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-10-24",
-     "competicao": "Ligue 2",
-     "local": "fora",
-     "adversario": "Dijon",
-     "placar": "1 x 2",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-10-19",
-     "competicao": "Ligue 2",
-     "local": "casa",
-     "adversario": "Montpellier",
-     "placar": "0 x 3",
-     "resultado": "D"
-    }
-   ],
-   "ultimos_jogos_visitante": [
-    {
-     "data": "2026-11-21",
-     "competicao": "Ligue 2",
-     "local": "casa",
-     "adversario": "Saint-Étienne",
-     "placar": "0 x 1",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-06",
-     "competicao": "Ligue 2",
-     "local": "fora",
-     "adversario": "Grenoble Foot 38",
-     "placar": "3 x 2",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-02",
-     "competicao": "Ligue 2",
-     "local": "casa",
-     "adversario": "Sochaux",
-     "placar": "2 x 0",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-10-26",
-     "competicao": "Ligue 2",
-     "local": "fora",
-     "adversario": "US Boulogne Côte-d'Opale",
-     "placar": "1 x 1",
-     "resultado": "E"
-    },
-    {
-     "data": "2026-10-16",
-     "competicao": "Ligue 2",
-     "local": "casa",
-     "adversario": "Dijon",
-     "placar": "4 x 2",
-     "resultado": "V"
-    }
-   ],
-   "confronto_direto": [
-    {
-     "data": "2026-03-14",
-     "liga": "Ligue 2",
-     "mandante": "Stade de Reims",
-     "visitante": "Rodez AF",
-     "placar": "1 x 2"
-    },
-    {
-     "data": "2025-10-17",
-     "liga": "Ligue 2",
-     "mandante": "Rodez AF",
-     "visitante": "Stade de Reims",
+     "data": "2024-02-03",
+     "liga": "Serie B",
+     "mandante": "Sampdoria",
+     "visitante": "Modena",
      "placar": "2 x 2"
     }
    ]
   },
   {
    "hora_brasilia": "16:45",
-   "competicao": "Serie A",
-   "mandante": "Fiorentina",
-   "visitante": "Cagliari",
+   "competicao": "Championship",
+   "mandante": "Blackburn Rovers",
+   "visitante": "Norwich City",
    "status": "scheduled",
-   "rodada": 14,
-   "match_id": "mt_377145327",
-   "data_hora_utc": "2026-12-07T19:45:00Z",
+   "rodada": 20,
+   "match_id": "mt_377416126",
+   "data_hora_utc": "2026-12-08T19:45:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-29",
-     "competicao": "Serie A",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Udinese",
-     "placar": "1 x 0",
+     "adversario": "Bolton Wanderers",
+     "placar": "3 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-11-23",
-     "competicao": "Serie A",
-     "local": "fora",
-     "adversario": "Monza",
-     "placar": "3 x 0",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-08",
-     "competicao": "Serie A",
+     "data": "2026-11-28",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Juventus",
-     "placar": "2 x 2",
-     "resultado": "E"
-    },
-    {
-     "data": "2026-11-02",
-     "competicao": "Serie A",
-     "local": "fora",
-     "adversario": "Sassuolo",
-     "placar": "2 x 4",
+     "adversario": "Charlton Athletic",
+     "placar": "1 x 0",
      "resultado": "V"
     },
     {
-     "data": "2026-10-29",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Atalanta",
+     "data": "2026-11-25",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Watford",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-22",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Burnley",
      "placar": "2 x 2",
      "resultado": "E"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "West Ham United",
+     "placar": "2 x 1",
+     "resultado": "V"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-11-30",
-     "competicao": "Serie A",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Milan",
+     "adversario": "Wrexham",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Preston North End",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Queens Park Rangers",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Cardiff City",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Bristol City",
+     "placar": "0 x 5",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-07",
+     "liga": "Championship",
+     "mandante": "Norwich City",
+     "visitante": "Blackburn Rovers",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2025-08-30",
+     "liga": "Championship",
+     "mandante": "Blackburn Rovers",
+     "visitante": "Norwich City",
+     "placar": "0 x 2"
+    },
+    {
+     "data": "2025-03-01",
+     "liga": "Championship",
+     "mandante": "Blackburn Rovers",
+     "visitante": "Norwich City",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2024-08-17",
+     "liga": "Championship",
+     "mandante": "Norwich City",
+     "visitante": "Blackburn Rovers",
+     "placar": "2 x 2"
+    },
+    {
+     "data": "2024-02-24",
+     "liga": "Championship",
+     "mandante": "Blackburn Rovers",
+     "visitante": "Norwich City",
+     "placar": "1 x 1"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:45",
+   "competicao": "Championship",
+   "mandante": "Millwall",
+   "visitante": "Sheffield United",
+   "status": "scheduled",
+   "rodada": 20,
+   "match_id": "mt_200175788",
+   "data_hora_utc": "2026-12-08T19:45:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Watford",
+     "placar": "1 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Burnley",
      "placar": "0 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-11-21",
-     "competicao": "Serie A",
+     "data": "2026-11-25",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Como",
-     "placar": "2 x 0",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-11-07",
-     "competicao": "Serie A",
-     "local": "casa",
-     "adversario": "Frosinone",
-     "placar": "1 x 0",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-01",
-     "competicao": "Serie A",
-     "local": "fora",
-     "adversario": "Lazio",
+     "adversario": "Stoke City",
      "placar": "2 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-10-27",
-     "competicao": "Serie A",
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Queens Park Rangers",
+     "placar": "0 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Roma",
-     "placar": "4 x 2",
+     "adversario": "West Bromwich Albion",
+     "placar": "3 x 0",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-04",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "West Ham United",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Queens Park Rangers",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Southampton",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Watford",
+     "placar": "4 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Charlton Athletic",
+     "placar": "2 x 1",
      "resultado": "D"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-01-24",
-     "liga": "Serie A",
-     "mandante": "Fiorentina",
-     "visitante": "Cagliari",
-     "placar": "1 x 2"
-    },
-    {
-     "data": "2025-08-24",
-     "liga": "Serie A",
-     "mandante": "Cagliari",
-     "visitante": "Fiorentina",
+     "data": "2026-01-31",
+     "liga": "Championship",
+     "mandante": "Millwall",
+     "visitante": "Sheffield United",
      "placar": "1 x 1"
     },
     {
-     "data": "2025-04-23",
-     "liga": "Serie A",
-     "mandante": "Cagliari",
-     "visitante": "Fiorentina",
-     "placar": "1 x 2"
+     "data": "2025-08-23",
+     "liga": "Championship",
+     "mandante": "Sheffield United",
+     "visitante": "Millwall",
+     "placar": "0 x 1"
     },
     {
-     "data": "2024-12-08",
-     "liga": "Serie A",
-     "mandante": "Fiorentina",
-     "visitante": "Cagliari",
-     "placar": "1 x 0"
+     "data": "2025-04-08",
+     "liga": "Championship",
+     "mandante": "Sheffield United",
+     "visitante": "Millwall",
+     "placar": "0 x 1"
     },
     {
-     "data": "2024-05-23",
-     "liga": "Serie A",
-     "mandante": "Cagliari",
-     "visitante": "Fiorentina",
-     "placar": "2 x 3"
+     "data": "2024-12-11",
+     "liga": "Championship",
+     "mandante": "Millwall",
+     "visitante": "Sheffield United",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2023-02-18",
+     "liga": "Championship",
+     "mandante": "Millwall",
+     "visitante": "Sheffield United",
+     "placar": "3 x 2"
     }
    ]
   },
   {
-   "hora_brasilia": "17:00",
-   "competicao": "LaLiga",
-   "mandante": "Sevilla",
-   "visitante": "Málaga",
+   "hora_brasilia": "16:45",
+   "competicao": "Championship",
+   "mandante": "Queens Park Rangers",
+   "visitante": "Wolverhampton",
    "status": "scheduled",
-   "rodada": 15,
-   "match_id": "mt_200219512",
-   "data_hora_utc": "2026-12-07T20:00:00Z",
+   "rodada": 20,
+   "match_id": "mt_644092902",
+   "data_hora_utc": "2026-12-08T19:45:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-29",
-     "competicao": "LaLiga",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Real Sociedad",
-     "placar": "2 x 4",
+     "adversario": "Stoke City",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Sheffield United",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Norwich City",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Millwall",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Lincoln City",
+     "placar": "2 x 1",
+     "resultado": "V"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Southampton",
+     "placar": "4 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Lincoln City",
+     "placar": "0 x 0",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Derby County",
+     "placar": "3 x 0",
      "resultado": "V"
     },
     {
      "data": "2026-11-21",
-     "competicao": "LaLiga",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Real Betis",
+     "adversario": "Charlton Athletic",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Wrexham",
+     "placar": "1 x 1",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2018-02-10",
+     "liga": "Championship",
+     "mandante": "Wolverhampton",
+     "visitante": "Queens Park Rangers",
+     "placar": "2 x 1"
+    },
+    {
+     "data": "2017-10-28",
+     "liga": "Championship",
+     "mandante": "Queens Park Rangers",
+     "visitante": "Wolverhampton",
+     "placar": "2 x 1"
+    },
+    {
+     "data": "2016-12-31",
+     "liga": "Championship",
+     "mandante": "Wolverhampton",
+     "visitante": "Queens Park Rangers",
+     "placar": "1 x 2"
+    },
+    {
+     "data": "2016-12-01",
+     "liga": "Championship",
+     "mandante": "Queens Park Rangers",
+     "visitante": "Wolverhampton",
+     "placar": "1 x 2"
+    },
+    {
+     "data": "2016-01-23",
+     "liga": "Championship",
+     "mandante": "Queens Park Rangers",
+     "visitante": "Wolverhampton",
+     "placar": "1 x 1"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:45",
+   "competicao": "Championship",
+   "mandante": "Swansea City",
+   "visitante": "Bolton Wanderers",
+   "status": "scheduled",
+   "rodada": 20,
+   "match_id": "mt_155869687",
+   "data_hora_utc": "2026-12-08T19:45:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Bristol City",
+     "placar": "2 x 4",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-29",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Cardiff City",
+     "placar": "3 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Middlesbrough",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "West Bromwich Albion",
+     "placar": "2 x 2",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Birmingham City",
+     "placar": "2 x 1",
+     "resultado": "D"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Blackburn Rovers",
+     "placar": "3 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Birmingham City",
+     "placar": "2 x 4",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "West Bromwich Albion",
+     "placar": "1 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Portsmouth",
      "placar": "1 x 1",
      "resultado": "E"
     },
     {
      "data": "2026-11-06",
-     "competicao": "LaLiga",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Derby County",
+     "placar": "3 x 1",
+     "resultado": "D"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2019-03-02",
+     "liga": "Championship",
+     "mandante": "Swansea City",
+     "visitante": "Bolton Wanderers",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2018-11-10",
+     "liga": "Championship",
+     "mandante": "Bolton Wanderers",
+     "visitante": "Swansea City",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2012-04-21",
+     "liga": "Premier League",
+     "mandante": "Bolton Wanderers",
+     "visitante": "Swansea City",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2011-10-29",
+     "liga": "Premier League",
+     "mandante": "Swansea City",
+     "visitante": "Bolton Wanderers",
+     "placar": "3 x 1"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:45",
+   "competicao": "Championship",
+   "mandante": "West Bromwich Albion",
+   "visitante": "Cardiff City",
+   "status": "scheduled",
+   "rodada": 20,
+   "match_id": "mt_022531308",
+   "data_hora_utc": "2026-12-08T19:45:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Portsmouth",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Deportivo Alavés",
-     "placar": "0 x 0",
+     "adversario": "Bristol City",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Bolton Wanderers",
+     "placar": "1 x 3",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Swansea City",
+     "placar": "2 x 2",
      "resultado": "E"
     },
     {
-     "data": "2026-11-01",
-     "competicao": "LaLiga",
-     "local": "fora",
-     "adversario": "Getafe",
-     "placar": "3 x 1",
-     "resultado": "D"
-    },
-    {
-     "data": "2026-10-26",
-     "competicao": "LaLiga",
+     "data": "2026-11-07",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Osasuna",
-     "placar": "2 x 0",
+     "adversario": "Millwall",
+     "placar": "3 x 0",
      "resultado": "V"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-11-28",
-     "competicao": "LaLiga",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Athletic Club",
-     "placar": "3 x 4",
-     "resultado": "D"
+     "adversario": "Lincoln City",
+     "placar": "3 x 2",
+     "resultado": "V"
     },
     {
-     "data": "2026-11-22",
-     "competicao": "LaLiga",
+     "data": "2026-11-29",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Osasuna",
-     "placar": "1 x 0",
+     "adversario": "Swansea City",
+     "placar": "3 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-11-07",
-     "competicao": "LaLiga",
+     "data": "2026-11-24",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Racing de Santander",
-     "placar": "1 x 2",
+     "adversario": "Preston North End",
+     "placar": "0 x 4",
      "resultado": "D"
     },
     {
-     "data": "2026-10-31",
-     "competicao": "LaLiga",
+     "data": "2026-11-21",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Real Betis",
+     "adversario": "Norwich City",
      "placar": "2 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-10-23",
-     "competicao": "LaLiga",
-     "local": "fora",
-     "adversario": "Deportivo Alavés",
-     "placar": "1 x 1",
-     "resultado": "E"
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Burnley",
+     "placar": "5 x 4",
+     "resultado": "V"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2018-02-28",
-     "liga": "La Liga",
-     "mandante": "Málaga",
-     "visitante": "Sevilla",
-     "placar": "0 x 1"
+     "data": "2025-04-26",
+     "liga": "Championship",
+     "mandante": "Cardiff City",
+     "visitante": "West Bromwich Albion",
+     "placar": "0 x 0"
     },
     {
-     "data": "2017-09-30",
-     "liga": "La Liga",
-     "mandante": "Sevilla",
-     "visitante": "Málaga",
+     "data": "2024-10-26",
+     "liga": "Championship",
+     "mandante": "West Bromwich Albion",
+     "visitante": "Cardiff City",
+     "placar": "0 x 0"
+    },
+    {
+     "data": "2024-02-13",
+     "liga": "Championship",
+     "mandante": "West Bromwich Albion",
+     "visitante": "Cardiff City",
      "placar": "2 x 0"
     },
     {
-     "data": "2017-05-01",
-     "liga": "La Liga",
-     "mandante": "Málaga",
-     "visitante": "Sevilla",
-     "placar": "4 x 2"
+     "data": "2023-11-28",
+     "liga": "Championship",
+     "mandante": "Cardiff City",
+     "visitante": "West Bromwich Albion",
+     "placar": "0 x 1"
     },
     {
-     "data": "2016-12-17",
-     "liga": "La Liga",
-     "mandante": "Sevilla",
-     "visitante": "Málaga",
-     "placar": "4 x 1"
+     "data": "2023-03-15",
+     "liga": "Championship",
+     "mandante": "Cardiff City",
+     "visitante": "West Bromwich Albion",
+     "placar": "1 x 1"
+    }
+   ]
+  },
+  {
+   "hora_brasilia": "16:45",
+   "competicao": "Championship",
+   "mandante": "Wrexham",
+   "visitante": "Charlton Athletic",
+   "status": "scheduled",
+   "rodada": 20,
+   "match_id": "mt_511948367",
+   "data_hora_utc": "2026-12-08T19:45:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Norwich City",
+     "placar": "1 x 1",
+     "resultado": "E"
     },
     {
-     "data": "2016-01-16",
-     "liga": "La Liga",
-     "mandante": "Sevilla",
-     "visitante": "Málaga",
-     "placar": "2 x 1"
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Portsmouth",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Bristol City",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Lincoln City",
+     "placar": "0 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Wolverhampton",
+     "placar": "1 x 1",
+     "resultado": "E"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-05",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Birmingham City",
+     "placar": "2 x 1",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Blackburn Rovers",
+     "placar": "1 x 0",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Lincoln City",
+     "placar": "4 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Wolverhampton",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Sheffield United",
+     "placar": "2 x 1",
+     "resultado": "V"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-02-28",
+     "liga": "Championship",
+     "mandante": "Charlton Athletic",
+     "visitante": "Wrexham",
+     "placar": "0 x 1"
+    },
+    {
+     "data": "2025-11-08",
+     "liga": "Championship",
+     "mandante": "Wrexham",
+     "visitante": "Charlton Athletic",
+     "placar": "1 x 0"
+    },
+    {
+     "data": "2025-04-26",
+     "liga": "League One",
+     "mandante": "Wrexham",
+     "visitante": "Charlton Athletic",
+     "placar": "3 x 0"
+    },
+    {
+     "data": "2024-10-26",
+     "liga": "League One",
+     "mandante": "Charlton Athletic",
+     "visitante": "Wrexham",
+     "placar": "2 x 2"
     }
    ]
   },
   {
    "hora_brasilia": "17:00",
-   "competicao": "Scottish Premiership",
-   "mandante": "Hibernian",
-   "visitante": "Rangers",
+   "competicao": "Championship",
+   "mandante": "Birmingham City",
+   "visitante": "Watford",
    "status": "scheduled",
-   "rodada": 17,
-   "match_id": "mt_649941634",
-   "data_hora_utc": "2026-12-07T20:00:00Z",
+   "rodada": 20,
+   "match_id": "mt_988327224",
+   "data_hora_utc": "2026-12-08T20:00:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-12-02",
-     "competicao": "Scottish Premiership",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Kilmarnock",
-     "placar": "1 x 2",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-28",
-     "competicao": "Scottish Premiership",
-     "local": "fora",
-     "adversario": "Motherwell",
-     "placar": "3 x 0",
+     "adversario": "Charlton Athletic",
+     "placar": "2 x 1",
      "resultado": "D"
     },
     {
-     "data": "2026-11-24",
-     "competicao": "Scottish Premiership",
+     "data": "2026-11-28",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Dundee FC",
-     "placar": "2 x 1",
+     "adversario": "Bolton Wanderers",
+     "placar": "2 x 4",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-25",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Burnley",
+     "placar": "0 x 2",
      "resultado": "V"
     },
     {
      "data": "2026-11-21",
-     "competicao": "Scottish Premiership",
-     "local": "casa",
-     "adversario": "Dundee United",
-     "placar": "0 x 4",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Stoke City",
+     "placar": "1 x 0",
      "resultado": "D"
     },
     {
      "data": "2026-11-07",
-     "competicao": "Scottish Premiership",
-     "local": "fora",
-     "adversario": "Aberdeen",
-     "placar": "0 x 4",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Swansea City",
+     "placar": "2 x 1",
      "resultado": "V"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-12-02",
-     "competicao": "Scottish Premiership",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Dundee United",
-     "placar": "3 x 0",
-     "resultado": "V"
+     "adversario": "Millwall",
+     "placar": "1 x 2",
+     "resultado": "D"
     },
     {
      "data": "2026-11-28",
-     "competicao": "Scottish Premiership",
-     "local": "casa",
-     "adversario": "Falkirk FC",
-     "placar": "2 x 1",
-     "resultado": "V"
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Derby County",
+     "placar": "0 x 0",
+     "resultado": "E"
     },
     {
-     "data": "2026-11-24",
-     "competicao": "Scottish Premiership",
+     "data": "2026-11-25",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Aberdeen",
-     "placar": "3 x 2",
-     "resultado": "V"
+     "adversario": "Blackburn Rovers",
+     "placar": "0 x 1",
+     "resultado": "D"
     },
     {
      "data": "2026-11-21",
-     "competicao": "Scottish Premiership",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Motherwell",
-     "placar": "1 x 2",
-     "resultado": "V"
+     "adversario": "Sheffield United",
+     "placar": "4 x 0",
+     "resultado": "D"
     },
     {
      "data": "2026-11-07",
-     "competicao": "Scottish Premiership",
-     "local": "fora",
-     "adversario": "St. Mirren",
-     "placar": "0 x 2",
-     "resultado": "V"
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Middlesbrough",
+     "placar": "0 x 0",
+     "resultado": "E"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-08-09",
-     "liga": "Premiership",
-     "mandante": "Rangers",
-     "visitante": "Hibernian",
-     "placar": "1 x 2"
+     "data": "2026-01-01",
+     "liga": "Championship",
+     "mandante": "Watford",
+     "visitante": "Birmingham City",
+     "placar": "3 x 0"
     },
     {
-     "data": "2026-05-13",
-     "liga": "Premiership",
-     "mandante": "Rangers",
-     "visitante": "Hibernian",
-     "placar": "1 x 2"
+     "data": "2025-12-01",
+     "liga": "Championship",
+     "mandante": "Birmingham City",
+     "visitante": "Watford",
+     "placar": "2 x 1"
     },
     {
-     "data": "2026-02-01",
-     "liga": "Premiership",
-     "mandante": "Hibernian",
-     "visitante": "Rangers",
-     "placar": "0 x 0"
-    },
-    {
-     "data": "2025-12-15",
-     "liga": "Premiership",
-     "mandante": "Rangers",
-     "visitante": "Hibernian",
-     "placar": "1 x 0"
-    },
-    {
-     "data": "2025-10-29",
-     "liga": "Premiership",
-     "mandante": "Hibernian",
-     "visitante": "Rangers",
+     "data": "2024-03-16",
+     "liga": "Championship",
+     "mandante": "Birmingham City",
+     "visitante": "Watford",
      "placar": "0 x 1"
+    },
+    {
+     "data": "2023-09-16",
+     "liga": "Championship",
+     "mandante": "Watford",
+     "visitante": "Birmingham City",
+     "placar": "2 x 0"
+    },
+    {
+     "data": "2023-03-14",
+     "liga": "Championship",
+     "mandante": "Watford",
+     "visitante": "Birmingham City",
+     "placar": "3 x 0"
     }
    ]
   },
   {
-   "hora_brasilia": "17:15",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "FC Alverca",
-   "visitante": "Moreirense",
+   "hora_brasilia": "17:00",
+   "competicao": "Championship",
+   "mandante": "West Ham United",
+   "visitante": "Middlesbrough",
    "status": "scheduled",
-   "rodada": 13,
-   "match_id": "mt_899809522",
-   "data_hora_utc": "2026-12-07T20:15:00Z",
+   "rodada": 20,
+   "match_id": "mt_733654570",
+   "data_hora_utc": "2026-12-08T20:00:00Z",
    "ultimos_jogos_mandante": [
     {
-     "data": "2026-11-28",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-12-04",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Académico Viseu FC",
-     "placar": "1 x 2",
-     "resultado": "V"
-    },
-    {
-     "data": "2026-11-07",
-     "competicao": "Liga Portugal Betclic",
-     "local": "casa",
-     "adversario": "Casa Pia",
+     "adversario": "Sheffield United",
      "placar": "1 x 1",
      "resultado": "E"
     },
     {
-     "data": "2026-11-02",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-11-28",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Stoke City",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-24",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Benfica",
+     "adversario": "Portsmouth",
      "placar": "1 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-10-24",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-11-21",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "FC Arouca",
-     "placar": "0 x 1",
-     "resultado": "D"
+     "adversario": "Preston North End",
+     "placar": "1 x 1",
+     "resultado": "E"
     },
     {
-     "data": "2026-10-12",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-11-07",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Famalicão",
-     "placar": "1 x 4",
-     "resultado": "V"
+     "adversario": "Blackburn Rovers",
+     "placar": "2 x 1",
+     "resultado": "D"
     }
    ],
    "ultimos_jogos_visitante": [
     {
-     "data": "2026-11-28",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-12-05",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "Santa Clara",
-     "placar": "0 x 2",
-     "resultado": "D"
+     "adversario": "Derby County",
+     "placar": "1 x 1",
+     "resultado": "E"
     },
     {
-     "data": "2026-11-07",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-11-27",
+     "competicao": "Championship",
      "local": "fora",
-     "adversario": "Sporting",
-     "placar": "1 x 0",
+     "adversario": "Southampton",
+     "placar": "2 x 0",
      "resultado": "D"
     },
     {
-     "data": "2026-10-31",
-     "competicao": "Liga Portugal Betclic",
+     "data": "2026-11-24",
+     "competicao": "Championship",
      "local": "casa",
-     "adversario": "CF Estrela Amadora",
+     "adversario": "Swansea City",
      "placar": "2 x 1",
      "resultado": "V"
     },
     {
-     "data": "2026-10-25",
-     "competicao": "Liga Portugal Betclic",
-     "local": "fora",
-     "adversario": "Estoril Praia",
-     "placar": "1 x 3",
+     "data": "2026-11-21",
+     "competicao": "Championship",
+     "local": "casa",
+     "adversario": "Bristol City",
+     "placar": "2 x 0",
      "resultado": "V"
     },
     {
-     "data": "2026-10-09",
-     "competicao": "Liga Portugal Betclic",
-     "local": "casa",
-     "adversario": "Gil Vicente",
-     "placar": "0 x 1",
-     "resultado": "D"
+     "data": "2026-11-07",
+     "competicao": "Championship",
+     "local": "fora",
+     "adversario": "Watford",
+     "placar": "0 x 0",
+     "resultado": "E"
     }
    ],
    "confronto_direto": [
     {
-     "data": "2026-01-17",
-     "liga": "Primeira Liga",
-     "mandante": "FC Alverca",
-     "visitante": "Moreirense",
+     "data": "2017-01-21",
+     "liga": "Premier League",
+     "mandante": "Middlesbrough",
+     "visitante": "West Ham United",
+     "placar": "1 x 3"
+    },
+    {
+     "data": "2016-10-01",
+     "liga": "Premier League",
+     "mandante": "West Ham United",
+     "visitante": "Middlesbrough",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2012-03-20",
+     "liga": "Championship",
+     "mandante": "West Ham United",
+     "visitante": "Middlesbrough",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2011-11-29",
+     "liga": "Championship",
+     "mandante": "Middlesbrough",
+     "visitante": "West Ham United",
+     "placar": "0 x 2"
+    },
+    {
+     "data": "2009-05-24",
+     "liga": "Premier League",
+     "mandante": "West Ham United",
+     "visitante": "Middlesbrough",
      "placar": "2 x 1"
-    },
-    {
-     "data": "2025-08-10",
-     "liga": "Primeira Liga",
-     "mandante": "Moreirense",
-     "visitante": "FC Alverca",
-     "placar": "2 x 1"
-    },
-    {
-     "data": "2004-05-09",
-     "liga": "Primeira Liga",
-     "mandante": "Moreirense",
-     "visitante": "FC Alverca",
-     "placar": "3 x 1"
-    },
-    {
-     "data": "2004-01-11",
-     "liga": "Primeira Liga",
-     "mandante": "FC Alverca",
-     "visitante": "Moreirense",
-     "placar": "1 x 2"
     }
    ]
   }
  ],
  "resultados_ontem": [
   {
-   "hora_brasilia": "07:30",
-   "competicao": "Trendyol Süper Lig",
-   "mandante": "Erzurumspor FK",
-   "gols_mandante": 2,
-   "gols_visitante": 2,
-   "visitante": "Kocaelispor",
-   "placar": "2 x 2",
-   "match_id": "mt_024782921"
-  },
-  {
-   "hora_brasilia": "08:15",
-   "competicao": "Eredivisie",
-   "mandante": "SC Heerenveen",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "SC Cambuur",
-   "placar": "0 x 0",
-   "match_id": "mt_988477086"
-  },
-  {
-   "hora_brasilia": "08:30",
-   "competicao": "Serie A",
-   "mandante": "Genoa",
-   "gols_mandante": 2,
-   "gols_visitante": 2,
-   "visitante": "Torino",
-   "placar": "2 x 2",
-   "match_id": "mt_155684177"
-  },
-  {
-   "hora_brasilia": "09:00",
-   "competicao": "Championship",
-   "mandante": "Burnley",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Preston North End",
-   "placar": "1 x 1",
-   "match_id": "mt_899703027"
-  },
-  {
-   "hora_brasilia": "09:30",
-   "competicao": "2. Bundesliga",
-   "mandante": "FC St. Pauli",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "1. FC Heidenheim",
-   "placar": "2 x 1",
-   "match_id": "mt_733741500"
-  },
-  {
-   "hora_brasilia": "09:30",
-   "competicao": "2. Bundesliga",
-   "mandante": "Darmstadt 98",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Eintracht Braunschweig",
-   "placar": "1 x 0",
-   "match_id": "mt_511586372"
-  },
-  {
-   "hora_brasilia": "09:30",
-   "competicao": "2. Bundesliga",
-   "mandante": "VfL Wolfsburg",
-   "gols_mandante": 0,
-   "gols_visitante": 3,
-   "visitante": "1. FC Magdeburg",
-   "placar": "0 x 3",
-   "match_id": "mt_733741093"
-  },
-  {
-   "hora_brasilia": "10:00",
-   "competicao": "LaLiga",
-   "mandante": "Osasuna",
-   "gols_mandante": 2,
-   "gols_visitante": 0,
-   "visitante": "Elche",
-   "placar": "2 x 0",
-   "match_id": "mt_200219581"
-  },
-  {
-   "hora_brasilia": "10:00",
-   "competicao": "LaLiga 2",
-   "mandante": "Celta Vigo B",
-   "gols_mandante": 0,
-   "gols_visitante": 1,
-   "visitante": "Mallorca",
-   "placar": "0 x 1",
-   "match_id": "mt_511561916"
-  },
-  {
-   "hora_brasilia": "10:00",
-   "competicao": "Trendyol Süper Lig",
-   "mandante": "Gençlerbirliği",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "Eyüpspor",
-   "placar": "0 x 0",
-   "match_id": "mt_895249630"
-  },
-  {
-   "hora_brasilia": "10:00",
-   "competicao": "Trendyol Süper Lig",
-   "mandante": "Beşiktaş",
-   "gols_mandante": 6,
-   "gols_visitante": 2,
-   "visitante": "Samsunspor",
-   "placar": "6 x 2",
-   "match_id": "mt_739123040"
-  },
-  {
-   "hora_brasilia": "10:30",
-   "competicao": "Eredivisie",
-   "mandante": "AFC Ajax",
-   "gols_mandante": 4,
-   "gols_visitante": 0,
-   "visitante": "FC Utrecht",
-   "placar": "4 x 0",
-   "match_id": "mt_022911711"
-  },
-  {
-   "hora_brasilia": "10:30",
-   "competicao": "Eredivisie",
-   "mandante": "Go Ahead Eagles",
-   "gols_mandante": 3,
-   "gols_visitante": 2,
-   "visitante": "FC Twente",
-   "placar": "3 x 2",
-   "match_id": "mt_644522823"
-  },
-  {
-   "hora_brasilia": "11:00",
-   "competicao": "Ligue 1",
-   "mandante": "Troyes",
-   "gols_mandante": 1,
-   "gols_visitante": 2,
-   "visitante": "Olympique Lyonnais",
-   "placar": "1 x 2",
-   "match_id": "mt_377265848"
-  },
-  {
-   "hora_brasilia": "11:00",
-   "competicao": "Premier League",
-   "mandante": "Everton",
-   "gols_mandante": 2,
-   "gols_visitante": 2,
-   "visitante": "Fulham",
-   "placar": "2 x 2",
-   "match_id": "mt_988360306"
-  },
-  {
-   "hora_brasilia": "11:00",
-   "competicao": "Premier League",
-   "mandante": "Newcastle United",
-   "gols_mandante": 0,
-   "gols_visitante": 1,
-   "visitante": "Sunderland",
-   "placar": "0 x 1",
-   "match_id": "mt_644018089"
-  },
-  {
-   "hora_brasilia": "11:00",
-   "competicao": "Serie A",
-   "mandante": "Lazio",
-   "gols_mandante": 2,
-   "gols_visitante": 2,
-   "visitante": "Atalanta",
-   "placar": "2 x 2",
-   "match_id": "mt_644908604"
-  },
-  {
-   "hora_brasilia": "11:00",
-   "competicao": "Serie B",
-   "mandante": "Avellino",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Südtirol",
-   "placar": "1 x 1",
-   "match_id": "mt_378666801"
-  },
-  {
-   "hora_brasilia": "11:00",
-   "competicao": "Serie B",
-   "mandante": "Cremonese",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Catanzaro",
-   "placar": "1 x 1",
-   "match_id": "mt_739444926"
-  },
-  {
-   "hora_brasilia": "11:30",
-   "competicao": "Bundesliga",
-   "mandante": "FC Schalke 04",
-   "gols_mandante": 0,
-   "gols_visitante": 1,
-   "visitante": "Borussia Dortmund",
-   "placar": "0 x 1",
-   "match_id": "mt_644620438"
-  },
-  {
-   "hora_brasilia": "12:15",
-   "competicao": "LaLiga",
-   "mandante": "Athletic Club",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Real Madrid",
-   "placar": "1 x 1",
-   "match_id": "mt_899874309"
-  },
-  {
    "hora_brasilia": "12:15",
    "competicao": "LaLiga 2",
-   "mandante": "CD Castellón",
-   "gols_mandante": 2,
-   "gols_visitante": 0,
-   "visitante": "Almería",
-   "placar": "2 x 0",
-   "match_id": "mt_988908379"
-  },
-  {
-   "hora_brasilia": "12:30",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "CF Estrela Amadora",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Gil Vicente",
-   "placar": "1 x 0",
-   "match_id": "mt_733753912"
-  },
-  {
-   "hora_brasilia": "12:30",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "Rio Ave",
-   "gols_mandante": 2,
-   "gols_visitante": 2,
-   "visitante": "Casa Pia",
-   "placar": "2 x 2",
-   "match_id": "mt_022032479"
-  },
-  {
-   "hora_brasilia": "13:00",
-   "competicao": "Trendyol Süper Lig",
-   "mandante": "Trabzonspor",
-   "gols_mandante": 3,
-   "gols_visitante": 0,
-   "visitante": "Çorum FK",
-   "placar": "3 x 0",
-   "match_id": "mt_467956867"
-  },
-  {
-   "hora_brasilia": "13:15",
-   "competicao": "Ligue 1",
-   "mandante": "Stade Rennais",
+   "mandante": "Burgos Club de Fútbol",
    "gols_mandante": 4,
    "gols_visitante": 3,
-   "visitante": "Stade Brestois",
+   "visitante": "Cádiz",
    "placar": "4 x 3",
-   "match_id": "mt_022917458"
+   "match_id": "mt_733713645"
   },
   {
-   "hora_brasilia": "13:15",
-   "competicao": "Serie B",
-   "mandante": "Hellas Verona",
-   "gols_mandante": 2,
-   "gols_visitante": 2,
-   "visitante": "Palermo",
-   "placar": "2 x 2",
-   "match_id": "mt_150999031"
-  },
-  {
-   "hora_brasilia": "13:30",
-   "competicao": "Bundesliga",
-   "mandante": "SV 07 Elversberg",
-   "gols_mandante": 5,
-   "gols_visitante": 2,
-   "visitante": "VfB Stuttgart",
-   "placar": "5 x 2",
-   "match_id": "mt_511589113"
-  },
-  {
-   "hora_brasilia": "13:30",
-   "competicao": "Premier League",
-   "mandante": "Tottenham Hotspur",
+   "hora_brasilia": "14:00",
+   "competicao": "Trendyol Süper Lig",
+   "mandante": "Kasımpaşa",
    "gols_mandante": 1,
    "gols_visitante": 1,
-   "visitante": "Arsenal",
+   "visitante": "Göztepe",
    "placar": "1 x 1",
-   "match_id": "mt_899742727"
+   "match_id": "mt_378507268"
   },
   {
-   "hora_brasilia": "14:00",
-   "competicao": "MLS",
-   "mandante": "Charlotte FC",
-   "gols_mandante": 3,
-   "gols_visitante": 1,
-   "visitante": "FC Cincinnati",
-   "placar": "3 x 1",
-   "match_id": "mt_645821332"
-  },
-  {
-   "hora_brasilia": "14:00",
-   "competicao": "Serie A",
-   "mandante": "Juventus",
+   "hora_brasilia": "14:30",
+   "competicao": "LaLiga 2",
+   "mandante": "Córdoba",
    "gols_mandante": 4,
-   "gols_visitante": 0,
-   "visitante": "Udinese",
-   "placar": "4 x 0",
-   "match_id": "mt_511496596"
-  },
-  {
-   "hora_brasilia": "14:30",
-   "competicao": "LaLiga",
-   "mandante": "Getafe",
-   "gols_mandante": 0,
-   "gols_visitante": 3,
-   "visitante": "Valencia",
-   "placar": "0 x 3",
-   "match_id": "mt_899874365"
-  },
-  {
-   "hora_brasilia": "14:30",
-   "competicao": "LaLiga 2",
-   "mandante": "Sporting Gijón",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "Granada",
-   "placar": "0 x 0",
-   "match_id": "mt_988908427"
-  },
-  {
-   "hora_brasilia": "14:30",
-   "competicao": "LaLiga 2",
-   "mandante": "AD Ceuta",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "Albacete Balompié",
-   "placar": "0 x 0",
-   "match_id": "mt_466492616"
-  },
-  {
-   "hora_brasilia": "15:00",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "Estoril Praia",
-   "gols_mandante": 0,
-   "gols_visitante": 0,
-   "visitante": "Vitória SC",
-   "placar": "0 x 0",
-   "match_id": "mt_200270630"
-  },
-  {
-   "hora_brasilia": "15:30",
-   "competicao": "Serie B",
-   "mandante": "Virtus Entella",
-   "gols_mandante": 1,
    "gols_visitante": 1,
-   "visitante": "Empoli",
-   "placar": "1 x 1",
-   "match_id": "mt_643222329"
+   "visitante": "Las Palmas",
+   "placar": "4 x 1",
+   "match_id": "mt_899827966"
+  },
+  {
+   "hora_brasilia": "14:30",
+   "competicao": "Serie A",
+   "mandante": "Venezia",
+   "gols_mandante": 2,
+   "gols_visitante": 1,
+   "visitante": "Sassuolo",
+   "placar": "2 x 1",
+   "match_id": "mt_022357058"
   },
   {
    "hora_brasilia": "16:45",
-   "competicao": "Ligue 1",
-   "mandante": "Olympique de Marseille",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Nice",
-   "placar": "1 x 0",
-   "match_id": "mt_200853681"
+   "competicao": "Ligue 2",
+   "mandante": "Rodez AF",
+   "gols_mandante": 0,
+   "gols_visitante": 1,
+   "visitante": "Stade de Reims",
+   "placar": "0 x 1",
+   "match_id": "mt_377488724"
   },
   {
    "hora_brasilia": "16:45",
    "competicao": "Serie A",
-   "mandante": "Milan",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Parma",
-   "placar": "1 x 0",
-   "match_id": "mt_988230949"
+   "mandante": "Fiorentina",
+   "gols_mandante": 3,
+   "gols_visitante": 1,
+   "visitante": "Cagliari",
+   "placar": "3 x 1",
+   "match_id": "mt_377145327"
   },
   {
    "hora_brasilia": "17:00",
    "competicao": "LaLiga",
-   "mandante": "Atlético Madrid",
-   "gols_mandante": 5,
-   "gols_visitante": 6,
-   "visitante": "Real Betis",
-   "placar": "5 x 6",
-   "match_id": "mt_200219578"
-  },
-  {
-   "hora_brasilia": "17:00",
-   "competicao": "LaLiga 2",
-   "mandante": "Girona FC",
-   "gols_mandante": 2,
-   "gols_visitante": 0,
-   "visitante": "Real Valladolid",
-   "placar": "2 x 0",
-   "match_id": "mt_377354721"
-  },
-  {
-   "hora_brasilia": "17:30",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "Famalicão",
-   "gols_mandante": 3,
-   "gols_visitante": 1,
-   "visitante": "Académico Viseu FC",
-   "placar": "3 x 1",
-   "match_id": "mt_988928101"
-  },
-  {
-   "hora_brasilia": "17:30",
-   "competicao": "MLS",
-   "mandante": "FC Dallas",
-   "gols_mandante": 0,
-   "gols_visitante": 2,
-   "visitante": "St.Louis City",
-   "placar": "0 x 2",
-   "match_id": "mt_208359661"
-  },
-  {
-   "hora_brasilia": "19:00",
-   "competicao": "Liga Profesional de Fútbol",
-   "mandante": "River Plate",
+   "mandante": "Sevilla",
    "gols_mandante": 6,
    "gols_visitante": 1,
-   "visitante": "CA Independiente",
+   "visitante": "Málaga",
    "placar": "6 x 1",
-   "match_id": "mt_513871255"
+   "match_id": "mt_200219512"
   },
   {
-   "hora_brasilia": "20:30",
-   "competicao": "MLS",
-   "mandante": "Vancouver Whitecaps",
+   "hora_brasilia": "17:00",
+   "competicao": "Scottish Premiership",
+   "mandante": "Hibernian",
+   "gols_mandante": 1,
+   "gols_visitante": 2,
+   "visitante": "Rangers",
+   "placar": "1 x 2",
+   "match_id": "mt_649941634"
+  },
+  {
+   "hora_brasilia": "17:15",
+   "competicao": "Liga Portugal Betclic",
+   "mandante": "FC Alverca",
    "gols_mandante": 4,
    "gols_visitante": 2,
-   "visitante": "San Jose Earthquakes",
+   "visitante": "Moreirense",
    "placar": "4 x 2",
-   "match_id": "mt_730142995"
-  },
-  {
-   "hora_brasilia": "22:00",
-   "competicao": "Liga Profesional de Fútbol",
-   "mandante": "Rosario Central",
-   "gols_mandante": 2,
-   "gols_visitante": 0,
-   "visitante": "Boca Juniors",
-   "placar": "2 x 0",
-   "match_id": "mt_208590628"
+   "match_id": "mt_899809522"
   }
  ]
 }
