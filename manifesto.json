@@ -1,12 +1,12 @@
 {
- "gerado_em": "2026-12-10T06:26:05-03:00",
- "data_brasilia": "2026-12-10",
+ "gerado_em": "2026-12-11T06:26:04-03:00",
+ "data_brasilia": "2026-12-11",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
  "observacoes": [],
- "pacote_origem": "2026-12-10T06:25:40-03:00",
- "jogos_hoje": 1,
- "resultados_ontem": 13,
+ "pacote_origem": "2026-12-11T06:25:37-03:00",
+ "jogos_hoje": 16,
+ "resultados_ontem": 1,
  "tabelas": {
   "partidas": {
    "linhas": 305177,
@@ -29,7 +29,7 @@
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/apelidos_times.csv"
   },
   "atualizacao": {
-   "linhas": 17,
+   "linhas": 18,
    "arquivo": "dados/atualizacao.csv",
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/atualizacao.csv"
   }
@@ -44,16 +44,16 @@
    "sha1": "66746d2b3b5eafc7b00b4a4c53f0960868b54f44"
   },
   "dados/agenda.csv": {
-   "bytes": 7178372,
-   "sha1": "824c2d74afb5b9218bcc283722e82267b8626333"
+   "bytes": 7178373,
+   "sha1": "00fac7a5a003b434678a99849057dcc9fdfe6d02"
   },
   "dados/apelidos_times.csv": {
    "bytes": 44050,
    "sha1": "638051301e9186656b0803e91f6e0c30e036bbb2"
   },
   "dados/atualizacao.csv": {
-   "bytes": 1503,
-   "sha1": "014f4add12130ef9be1eb2e96bab2b37a5a9df70"
+   "bytes": 1588,
+   "sha1": "b680de0bf7e36ec1663237199aba7318e240c873"
   },
   "dados/jogador_partida.csv": {
    "bytes": 10794546,
@@ -64,12 +64,12 @@
    "sha1": "e878688db1e9b20d1ae1ddf6e3df17233b9b48f7"
   },
   "hoje.json": {
-   "bytes": 6141,
-   "sha1": "d60cc1e4e923ca98c4341f0c3b52b9997f673aa1"
+   "bytes": 43456,
+   "sha1": "955d994b402b71637a0e4c5eb86c7f2e01ba039a"
   },
   "hoje.md": {
-   "bytes": 1308,
-   "sha1": "e304f8f437d5da14c1f37898c453aefe6a78a232"
+   "bytes": 3027,
+   "sha1": "834b6cfdec4e52dbd4de18f6276f5913f456b207"
   },
   "requirements.txt": {
    "bytes": 131,

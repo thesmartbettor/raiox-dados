@@ -768,7 +768,7 @@ mt_988329128,comp_0196,League One,sn_3014087,18,finished,2026-12-01T19:45:00Z,Ma
 mt_022530433,comp_0196,League One,sn_3014087,18,finished,2026-12-01T19:45:00Z,Notts County,AFC Wimbledon,tm_6527,tm_371423,1,1,1
 mt_644096335,comp_0196,League One,sn_3014087,18,finished,2026-12-01T20:00:00Z,Reading,Doncaster Rovers,tm_8941,tm_0872,1,2,1
 mt_156114380,comp_0196,League One,sn_3014087,15,finished,2026-12-05T15:00:00Z,Peterborough United,Oxford United,tm_0976,tm_4558,1,1,1
-mt_377413813,comp_0196,League One,sn_3014087,19,scheduled,2026-12-10T20:00:00Z,Leicester City,Sheffield Wednesday,tm_2064,tm_9685,,,0
+mt_377413813,comp_0196,League One,sn_3014087,19,finished,2026-12-10T20:00:00Z,Leicester City,Sheffield Wednesday,tm_2064,tm_9685,2,0,1
 mt_466284781,comp_0196,League One,sn_3014087,19,scheduled,2026-12-12T12:30:00Z,Burton Albion,Reading,tm_0830,tm_8941,,,0
 mt_511945234,comp_0196,League One,sn_3014087,19,scheduled,2026-12-12T12:30:00Z,Stevenage,Stockport County,tm_5749,tm_1332,,,0
 mt_155861063,comp_0196,League One,sn_3014087,19,scheduled,2026-12-12T15:00:00Z,Bradford City,AFC Wimbledon,tm_9715,tm_371423,,,0
@@ -8018,8 +8018,8 @@ mt_466492616,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,AD C
 mt_377354721,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T20:00:00Z,Girona FC,Real Valladolid,tm_029137,tm_20127,2,0,0
 mt_733713645,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-07T15:15:00Z,Burgos Club de Fútbol,Cádiz,tm_02018,tm_86496,4,3,0
 mt_899827966,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-07T17:30:00Z,Córdoba,Las Palmas,tm_15137,tm_305504,4,1,1
-mt_730145536,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,CD Castellón,Eibar,tm_32315,tm_73719,2,0,0
-mt_896230084,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,FC Andorra,Mallorca,tm_2766781,tm_64068,1,0,0
+mt_730145536,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,CD Castellón,Eibar,tm_32315,tm_73719,2,0,1
+mt_896230084,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,FC Andorra,Mallorca,tm_2766781,tm_64068,1,0,1
 mt_461910010,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,Granada,CD Tenerife,tm_752314,tm_98332,0,2,0
 mt_733713001,comp_0976,LaLiga 2,sn_1368511,18,scheduled,2026-12-11T19:30:00Z,Almería,Albacete Balompié,tm_89830,tm_89845,,,0
 mt_155145773,comp_0976,LaLiga 2,sn_1368511,18,scheduled,2026-12-12T13:00:00Z,Leganés,AD Ceuta,tm_46455,tm_73736,,,0
