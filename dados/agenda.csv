@@ -8028,10 +8028,10 @@ mt_511561332,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-12T17:30:00Z,Real
 mt_988908448,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-12T20:00:00Z,Las Palmas,Celta Vigo B,tm_305504,tm_645438,1,1,1
 mt_200230879,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T13:00:00Z,Eibar,Sporting Gijón,tm_73719,tm_98969,0,0,1
 mt_200230885,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T15:15:00Z,Granada,Girona FC,tm_752314,tm_029137,0,0,1
-mt_644684595,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T17:30:00Z,Córdoba,CD Castellón,tm_15137,tm_32315,1,4,0
-mt_022072993,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T17:30:00Z,Mallorca,Burgos Club de Fútbol,tm_64068,tm_02018,1,0,0
-mt_466496111,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T20:00:00Z,Real Valladolid,CD Tenerife,tm_20127,tm_98332,2,1,0
-mt_022072934,comp_0976,LaLiga 2,sn_1368511,18,scheduled,2026-12-14T19:30:00Z,CD Eldense,FC Andorra,tm_219292,tm_2766781,,,0
+mt_644684595,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T17:30:00Z,Córdoba,CD Castellón,tm_15137,tm_32315,1,4,1
+mt_022072993,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T17:30:00Z,Mallorca,Burgos Club de Fútbol,tm_64068,tm_02018,1,0,1
+mt_466496111,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-13T20:00:00Z,Real Valladolid,CD Tenerife,tm_20127,tm_98332,2,1,1
+mt_022072934,comp_0976,LaLiga 2,sn_1368511,18,finished,2026-12-14T19:30:00Z,CD Eldense,FC Andorra,tm_219292,tm_2766781,1,2,0
 mt_022072825,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-19T13:00:00Z,CE Sabadell,Las Palmas,tm_461664,tm_305504,,,0
 mt_155145300,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-19T15:15:00Z,AD Ceuta,Eibar,tm_73736,tm_73719,,,0
 mt_899829494,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-19T17:30:00Z,Burgos Club de Fútbol,Girona FC,tm_02018,tm_029137,,,0
@@ -15582,7 +15582,7 @@ mt_155834834,comp_3039,Premier League,sn_8406098,15,finished,2026-12-13T14:00:00
 mt_155834893,comp_3039,Premier League,sn_8406098,15,finished,2026-12-13T14:00:00Z,Sunderland,Nottingham Forest,tm_2674,tm_0836,2,2,1
 mt_988360367,comp_3039,Premier League,sn_8406098,15,finished,2026-12-13T16:30:00Z,Coventry City,Aston Villa,tm_2954,tm_1002,0,6,1
 mt_511976971,comp_3039,Premier League,sn_8406098,15,finished,2026-12-13T19:00:00Z,Crystal Palace,Manchester United,tm_3498,tm_4643,2,1,1
-mt_890640006,comp_3039,Premier League,sn_8406098,15,scheduled,2026-12-14T20:00:00Z,Hull City,Tottenham Hotspur,tm_6115,tm_5130,,,0
+mt_890640006,comp_3039,Premier League,sn_8406098,15,finished,2026-12-14T20:00:00Z,Hull City,Tottenham Hotspur,tm_6115,tm_5130,2,0,1
 mt_511976982,comp_3039,Premier League,sn_8406098,16,scheduled,2026-12-19T12:30:00Z,Brentford,Newcastle United,tm_1662,tm_7938,,,0
 mt_988360378,comp_3039,Premier League,sn_8406098,16,scheduled,2026-12-19T15:00:00Z,Bournemouth,Coventry City,tm_1772,tm_2954,,,0
 mt_377405463,comp_3039,Premier League,sn_8406098,16,scheduled,2026-12-19T15:00:00Z,Leeds United,Fulham,tm_0256,tm_5290,,,0
@@ -33379,8 +33379,8 @@ mt_466829446,comp_5840,Serie A,sn_6199313,15,finished,2026-12-13T11:30:00Z,Lazio
 mt_155684188,comp_5840,Serie A,sn_6199313,15,finished,2026-12-13T14:00:00Z,Inter,Torino,tm_37262,tm_64529,3,3,1
 mt_511496557,comp_5840,Serie A,sn_6199313,15,finished,2026-12-13T17:00:00Z,Parma,Fiorentina,tm_15731,tm_51388,1,0,1
 mt_644908663,comp_5840,Serie A,sn_6199313,15,finished,2026-12-13T19:45:00Z,Napoli,Milan,tm_02943,tm_98476,1,1,1
-mt_899072870,comp_5840,Serie A,sn_6199313,15,scheduled,2026-12-14T17:30:00Z,Atalanta,Genoa,tm_64513,tm_51322,,,0
-mt_988230990,comp_5840,Serie A,sn_6199313,15,scheduled,2026-12-14T19:45:00Z,Juventus,Monza,tm_37201,tm_73004,,,0
+mt_899072870,comp_5840,Serie A,sn_6199313,15,finished,2026-12-14T17:30:00Z,Atalanta,Genoa,tm_64513,tm_51322,3,0,1
+mt_988230990,comp_5840,Serie A,sn_6199313,15,finished,2026-12-14T19:45:00Z,Juventus,Monza,tm_37201,tm_73004,1,2,1
 mt_733561776,comp_5840,Serie A,sn_6199313,16,scheduled,2026-12-18T17:30:00Z,Frosinone,Lazio,tm_20175,tm_73047,,,0
 mt_466825997,comp_5840,Serie A,sn_6199313,16,scheduled,2026-12-18T19:45:00Z,Lecce,Inter,tm_73026,tm_37262,,,0
 mt_511497668,comp_5840,Serie A,sn_6199313,16,scheduled,2026-12-19T14:00:00Z,Sassuolo,Parma,tm_51921,tm_15731,,,0
@@ -42436,7 +42436,7 @@ mt_899809544,comp_8385,Liga Portugal Betclic,sn_6190962,14,finished,2026-12-13T1
 mt_988928162,comp_8385,Liga Portugal Betclic,sn_6190962,14,finished,2026-12-13T15:30:00Z,Moreirense,Famalicão,tm_04880,tm_216266,2,2,1
 mt_466486754,comp_8385,Liga Portugal Betclic,sn_6190962,14,finished,2026-12-13T18:00:00Z,Vitória SC,FC Alverca,tm_79223,tm_8932260,2,1,1
 mt_511541273,comp_8385,Liga Portugal Betclic,sn_6190962,14,finished,2026-12-13T20:30:00Z,FC Porto,CF Estrela Amadora,tm_91602,tm_47570,3,2,1
-mt_022032485,comp_8385,Liga Portugal Betclic,sn_6190962,14,scheduled,2026-12-14T20:15:00Z,Benfica,Sporting Braga,tm_63118,tm_79214,,,0
+mt_022032485,comp_8385,Liga Portugal Betclic,sn_6190962,14,finished,2026-12-14T20:15:00Z,Benfica,Sporting Braga,tm_63118,tm_79214,3,2,1
 mt_644694328,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-19T18:00:00Z,FC Alverca,Gil Vicente,tm_8932260,tm_10330,,,0
 mt_899809533,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-19T20:30:00Z,FC Arouca,Casa Pia,tm_373760,tm_487248,,,0
 mt_200270657,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-20T15:30:00Z,CD Nacional,Moreirense,tm_52779,tm_04880,,,0
@@ -47927,7 +47927,7 @@ mt_377340631,comp_8814,LaLiga,sn_8407970,16,finished,2026-12-13T13:00:00Z,Atlét
 mt_511597168,comp_8814,LaLiga,sn_8407970,16,finished,2026-12-13T15:15:00Z,Deportivo La Coruña,Athletic Club,tm_98394,tm_46224,1,1,1
 mt_200219055,comp_8814,LaLiga,sn_8407970,16,finished,2026-12-13T17:30:00Z,Real Sociedad,Getafe,tm_02555,tm_73740,2,0,1
 mt_899874948,comp_8814,LaLiga,sn_8407970,16,finished,2026-12-13T20:00:00Z,Real Madrid,Osasuna,tm_73673,tm_15885,5,0,1
-mt_733762317,comp_8814,LaLiga,sn_8407970,16,scheduled,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,tm_02599,tm_20116,,,0
+mt_733762317,comp_8814,LaLiga,sn_8407970,16,finished,2026-12-14T20:00:00Z,Espanyol,Celta Vigo,tm_02599,tm_20116,1,1,1
 mt_155183560,comp_8814,LaLiga,sn_8407970,17,scheduled,2026-12-19T13:00:00Z,Sevilla,Racing de Santander,tm_51959,tm_46499,,,0
 mt_511597149,comp_8814,LaLiga,sn_8407970,17,scheduled,2026-12-19T15:15:00Z,Valencia,Espanyol,tm_89783,tm_02599,,,0
 mt_466425674,comp_8814,LaLiga,sn_8407970,17,scheduled,2026-12-19T17:30:00Z,Osasuna,Villarreal,tm_15885,tm_73664,,,0
@@ -48813,7 +48813,7 @@ mt_206390863,comp_9235,Trendyol Süper Lig,sn_1361088,15,finished,2026-12-13T10:
 mt_643814543,comp_9235,Trendyol Süper Lig,sn_1361088,15,finished,2026-12-13T13:00:00Z,Çaykur Rizespor,Başakşehir FK,tm_04854,tm_63286,2,0,1
 mt_739123036,comp_9235,Trendyol Süper Lig,sn_1361088,15,finished,2026-12-13T13:00:00Z,Göztepe,Konyaspor,tm_04892,tm_47092,3,1,1
 mt_895249696,comp_9235,Trendyol Süper Lig,sn_1361088,15,finished,2026-12-13T16:00:00Z,Fenerbahçe,Trabzonspor,tm_91646,tm_26983,3,1,1
-mt_467956166,comp_9235,Trendyol Süper Lig,sn_1361088,15,scheduled,2026-12-14T17:00:00Z,Gaziantep FK,Beşiktaş,tm_87298,tm_10361,,,0
+mt_467956166,comp_9235,Trendyol Süper Lig,sn_1361088,15,finished,2026-12-14T17:00:00Z,Gaziantep FK,Beşiktaş,tm_87298,tm_10361,1,3,1
 mt_378507172,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-18T17:00:00Z,Kasımpaşa,Fenerbahçe,tm_55893,tm_91646,,,0
 mt_512671421,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-18T17:00:00Z,Amed Sportif Faaliyetler,Göztepe,tm_2066285,tm_04892,,,0
 mt_206390775,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-19T10:30:00Z,Konyaspor,Eyüpspor,tm_47092,tm_134619,,,0
@@ -51374,7 +51374,7 @@ mt_511922192,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Nante
 mt_466277621,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Red Star FC,Grenoble Foot 38,tm_007490,tm_25578,1,0,0
 mt_644033400,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Pau FC,Saint-Étienne,tm_40020,tm_83365,3,3,0
 mt_022544253,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T19:00:00Z,Metz,Stade de Reims,tm_25506,tm_97749,1,2,0
-mt_644033359,comp_9777,Ligue 2,sn_7255696,15,scheduled,2026-12-14T19:45:00Z,Sochaux,Montpellier,tm_36680,tm_97771,,,0
+mt_644033359,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-14T19:45:00Z,Sochaux,Montpellier,tm_36680,tm_97771,0,0,0
 mt_988311137,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T13:00:00Z,Metz,Nancy,tm_25506,tm_40015,,,0
 mt_377488822,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Clermont Foot,Pau FC,tm_19977,tm_40020,,,0
 mt_733699907,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Dijon,Nantes,tm_62204,tm_36675,,,0
