@@ -6965,6 +6965,24 @@ mt_899832609,comp_0406,2. Bundesliga,sn_6190936,16,scheduled,2026-12-19T19:30:00
 mt_466409189,comp_0406,2. Bundesliga,sn_6190936,16,scheduled,2026-12-20T12:30:00Z,1. FC Heidenheim,Eintracht Braunschweig,tm_44984,tm_37810,,,0
 mt_644628591,comp_0406,2. Bundesliga,sn_6190936,16,scheduled,2026-12-20T12:30:00Z,Darmstadt 98,SpVgg Greuther Fürth,tm_64302,tm_20666,,,0
 mt_733741059,comp_0406,2. Bundesliga,sn_6190936,16,scheduled,2026-12-20T12:30:00Z,Hannover 96,1. FC Kaiserslautern,tm_20600,tm_46190,,,0
+mt_644628552,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-15T17:30:00Z,SpVgg Greuther Fürth,Karlsruher SC,tm_20666,tm_51223,,,0
+mt_988970378,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-15T17:30:00Z,Arminia Bielefeld,Hannover 96,tm_15059,tm_20600,,,0
+mt_511586345,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-16T12:00:00Z,Eintracht Braunschweig,FC St. Pauli,tm_37810,tm_64315,,,0
+mt_377365404,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-16T12:00:00Z,1. FC Magdeburg,1. FC Heidenheim,tm_20622,tm_44984,,,0
+mt_899832748,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-16T12:00:00Z,Holstein Kiel,VfL Bochum 1848,tm_51235,tm_98181,,,0
+mt_644628015,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-16T19:30:00Z,Hertha BSC,1. FC Nürnberg,tm_89548,tm_51271,,,0
+mt_022017997,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-17T12:30:00Z,VfL Osnabrück,Darmstadt 98,tm_20611,tm_64302,,,0
+mt_466409258,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-17T12:30:00Z,1. FC Kaiserslautern,Energie Cottbus,tm_46190,tm_98178,,,0
+mt_155194893,comp_0406,2. Bundesliga,sn_6190936,17,scheduled,2027-01-17T12:30:00Z,SG Dynamo Dresden,VfL Wolfsburg,tm_46896,tm_02484,,,0
+mt_155194777,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-22T17:30:00Z,SG Dynamo Dresden,1. FC Nürnberg,tm_46896,tm_51271,,,0
+mt_466409120,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-22T17:30:00Z,Eintracht Braunschweig,1. FC Magdeburg,tm_37810,tm_20622,,,0
+mt_200253878,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-23T12:00:00Z,VfL Osnabrück,1. FC Heidenheim,tm_20611,tm_44984,,,0
+mt_377365227,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-23T12:00:00Z,Hannover 96,Energie Cottbus,tm_20600,tm_98178,,,0
+mt_899832665,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-23T12:00:00Z,Hertha BSC,VfL Bochum 1848,tm_89548,tm_98181,,,0
+mt_988970423,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-23T19:30:00Z,1. FC Kaiserslautern,VfL Wolfsburg,tm_46190,tm_02484,,,0
+mt_155194766,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-24T12:30:00Z,SpVgg Greuther Fürth,FC St. Pauli,tm_20666,tm_64315,,,0
+mt_200253881,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-24T12:30:00Z,Holstein Kiel,Darmstadt 98,tm_51235,tm_64302,,,0
+mt_988970449,comp_0406,2. Bundesliga,sn_6190936,18,scheduled,2027-01-24T12:30:00Z,Arminia Bielefeld,Karlsruher SC,tm_15059,tm_51223,,,0
 mt_405746800,comp_0406,2. Bundesliga,sn_703765,1,finished,2022-07-15T18:30:00Z,1. FC Kaiserslautern,Hannover 96,tm_46190,tm_20600,2,1,0
 mt_018402318,comp_0406,2. Bundesliga,sn_703765,1,finished,2022-07-16T11:00:00Z,SpVgg Greuther Fürth,Holstein Kiel,tm_20666,tm_51235,2,2,0
 mt_742973536,comp_0406,2. Bundesliga,sn_703765,1,finished,2022-07-16T11:00:00Z,SSV Jahn Regensburg,Darmstadt 98,tm_37826,tm_64302,2,0,0
@@ -8098,17 +8116,17 @@ mt_899829453,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-20T17:30:00Z,Spo
 mt_022072801,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-20T17:30:00Z,FC Andorra,Cádiz,tm_2766781,tm_86496,,,0
 mt_733713234,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-20T20:00:00Z,CD Castellón,Granada,tm_32315,tm_752314,,,0
 mt_466496564,comp_0976,LaLiga 2,sn_1368511,19,scheduled,2026-12-21T19:30:00Z,Celta Vigo B,CD Eldense,tm_645438,tm_219292,,,0
-mt_200230906,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Córdoba,FC Andorra,tm_15137,tm_2766781,,,0
-mt_988908682,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Girona FC,CE Sabadell,tm_029137,tm_461664,,,0
-mt_511561713,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,CD Eldense,AD Ceuta,tm_219292,tm_73736,,,0
-mt_644684138,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Eibar,Real Sociedad B,tm_73719,tm_157577,,,0
-mt_733713293,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Cádiz,Albacete Balompié,tm_86496,tm_89845,,,0
-mt_200230967,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Granada,Almería,tm_752314,tm_89830,,,0
-mt_511561729,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Leganés,Celta Vigo B,tm_46455,tm_645438,,,0
-mt_899829327,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Mallorca,Sporting Gijón,tm_64068,tm_98969,,,0
-mt_155145934,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Las Palmas,CD Tenerife,tm_305504,tm_98332,,,0
-mt_200230599,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Real Valladolid,Burgos Club de Fútbol,tm_20127,tm_02018,,,0
-mt_988908767,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T19:00:00Z,Real Oviedo,CD Castellón,tm_20291,tm_32315,,,0
+mt_644684138,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-02T13:00:00Z,Eibar,Real Sociedad B,tm_73719,tm_157577,,,0
+mt_988908682,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-02T15:15:00Z,Girona FC,CE Sabadell,tm_029137,tm_461664,,,0
+mt_200230599,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-02T17:30:00Z,Real Valladolid,Burgos Club de Fútbol,tm_20127,tm_02018,,,0
+mt_200230967,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-02T20:00:00Z,Granada,Almería,tm_752314,tm_89830,,,0
+mt_200230906,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T13:00:00Z,Córdoba,FC Andorra,tm_15137,tm_2766781,,,0
+mt_733713293,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T15:15:00Z,Cádiz,Albacete Balompié,tm_86496,tm_89845,,,0
+mt_155145934,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T17:30:00Z,Las Palmas,CD Tenerife,tm_305504,tm_98332,,,0
+mt_988908767,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T17:30:00Z,Real Oviedo,CD Castellón,tm_20291,tm_32315,,,0
+mt_899829327,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-03T20:00:00Z,Mallorca,Sporting Gijón,tm_64068,tm_98969,,,0
+mt_511561729,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-04T18:00:00Z,Leganés,Celta Vigo B,tm_46455,tm_645438,,,0
+mt_511561713,comp_0976,LaLiga 2,sn_1368511,20,scheduled,2027-01-04T20:00:00Z,CD Eldense,AD Ceuta,tm_219292,tm_73736,,,0
 mt_988908614,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,Leganés,Eibar,tm_46455,tm_73719,,,0
 mt_988908623,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,AD Ceuta,Girona FC,tm_73736,tm_029137,,,0
 mt_733713417,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,Almería,Las Palmas,tm_89830,tm_305504,,,0
@@ -8120,6 +8138,28 @@ mt_377357604,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,Cel
 mt_899829348,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,CE Sabadell,Real Valladolid,tm_461664,tm_20127,,,0
 mt_733713441,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,CD Tenerife,Burgos Club de Fútbol,tm_98332,tm_02018,,,0
 mt_155145993,comp_0976,LaLiga 2,sn_1368511,21,scheduled,2027-01-10T19:00:00Z,Sporting Gijón,Córdoba,tm_98969,tm_15137,,,0
+mt_466496589,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,CD Castellón,Leganés,tm_32315,tm_46455,,,0
+mt_644684191,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Burgos Club de Fútbol,Sporting Gijón,tm_02018,tm_98969,,,0
+mt_377357016,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Cádiz,Mallorca,tm_86496,tm_64068,,,0
+mt_899829409,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Real Oviedo,Almería,tm_20291,tm_89830,,,0
+mt_733713259,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Córdoba,CE Sabadell,tm_15137,tm_461664,,,0
+mt_200230978,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Real Valladolid,AD Ceuta,tm_20127,tm_73736,,,0
+mt_022072897,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,CD Eldense,Albacete Balompié,tm_219292,tm_89845,,,0
+mt_466496515,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Eibar,Celta Vigo B,tm_73719,tm_645438,,,0
+mt_644684152,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Las Palmas,Girona FC,tm_305504,tm_029137,,,0
+mt_377357027,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,Granada,Real Sociedad B,tm_752314,tm_157577,,,0
+mt_644684220,comp_0976,LaLiga 2,sn_1368511,22,scheduled,2027-01-17T19:00:00Z,FC Andorra,CD Tenerife,tm_2766781,tm_98332,,,0
+mt_022072840,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Albacete Balompié,Granada,tm_89845,tm_752314,,,0
+mt_155145366,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Almería,Córdoba,tm_89830,tm_15137,,,0
+mt_511561745,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Cádiz,CD Eldense,tm_86496,tm_219292,,,0
+mt_899829465,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Girona FC,Real Oviedo,tm_029137,tm_20291,,,0
+mt_733713205,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Celta Vigo B,Burgos Club de Fútbol,tm_645438,tm_02018,,,0
+mt_155145377,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Leganés,Real Valladolid,tm_46455,tm_20127,,,0
+mt_200230981,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Real Sociedad B,Las Palmas,tm_157577,tm_305504,,,0
+mt_988908649,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Mallorca,FC Andorra,tm_64068,tm_2766781,,,0
+mt_511561796,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,Sporting Gijón,CD Castellón,tm_98969,tm_32315,,,0
+mt_022072858,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,CE Sabadell,AD Ceuta,tm_461664,tm_73736,,,0
+mt_466496520,comp_0976,LaLiga 2,sn_1368511,23,scheduled,2027-01-24T19:00:00Z,CD Tenerife,Eibar,tm_98332,tm_73719,,,0
 mt_193690058,comp_0976,LaLiga 2,sn_170369,1,finished,2022-08-12T19:00:00Z,Levante UD,Huesca,tm_73725,tm_461085,0,0,0
 mt_259756651,comp_0976,LaLiga 2,sn_170369,1,finished,2022-08-13T15:00:00Z,Eibar,CD Tenerife,tm_73719,tm_98332,2,1,0
 mt_360168867,comp_0976,LaLiga 2,sn_170369,1,finished,2022-08-13T17:00:00Z,Mirandés,Sporting Gijón,tm_928676,tm_98969,1,1,0
@@ -28761,6 +28801,27 @@ mt_467000749,comp_5450,Serie B,sn_3025358,20,scheduled,2027-01-09T16:15:00Z,Pale
 mt_895333573,comp_5450,Serie B,sn_3025358,20,scheduled,2027-01-09T18:30:00Z,Arezzo,Hellas Verona,tm_20886,tm_20809,,,0
 mt_739444963,comp_5450,Serie B,sn_3025358,20,scheduled,2027-01-10T14:00:00Z,Ascoli,Catanzaro,tm_37274,tm_64035,,,0
 mt_643222361,comp_5450,Serie B,sn_3025358,20,scheduled,2027-01-10T16:15:00Z,Pisa,Avellino,tm_37240,tm_15775,,,0
+mt_378666157,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-15T19:30:00Z,Sampdoria,Mantova,tm_20865,tm_15838,,,0
+mt_895333589,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T14:00:00Z,Ascoli,Südtirol,tm_37274,tm_15847,,,0
+mt_739444979,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T14:00:00Z,Avellino,Virtus Entella,tm_15775,tm_176195,,,0
+mt_150999016,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T14:00:00Z,Benevento,Arezzo,tm_73615,tm_20886,,,0
+mt_206555628,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T14:00:00Z,Carrarese,Padova,tm_46149,tm_20817,,,0
+mt_024111377,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T14:00:00Z,Empoli,Modena,tm_46168,tm_64545,,,0
+mt_981777193,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T16:15:00Z,Catanzaro,Cesena,tm_64035,tm_98434,,,0
+mt_643222982,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-16T18:30:00Z,Palermo,Pisa,tm_46171,tm_37240,,,0
+mt_467000895,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-17T14:00:00Z,Hellas Verona,Juve Stabia,tm_20809,tm_05193,,,0
+mt_512888255,comp_5450,Serie B,sn_3025358,21,scheduled,2027-01-17T16:15:00Z,Cremonese,L.R. Vicenza,tm_20131,tm_98421,,,0
+mt_739444515,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-22T19:30:00Z,Cesena,Benevento,tm_98434,tm_73615,,,0
+mt_150999647,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T14:00:00Z,Juve Stabia,Cremonese,tm_05193,tm_20131,,,0
+mt_981777209,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T14:00:00Z,Mantova,Avellino,tm_15838,tm_15775,,,0
+mt_512888476,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T14:00:00Z,Modena,Carrarese,tm_64545,tm_46149,,,0
+mt_024111388,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T14:00:00Z,Padova,Catanzaro,tm_20817,tm_64035,,,0
+mt_643222914,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T14:00:00Z,Südtirol,Palermo,tm_15847,tm_46171,,,0
+mt_467000850,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T16:15:00Z,Pisa,Hellas Verona,tm_37240,tm_20809,,,0
+mt_378666108,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-23T18:30:00Z,Virtus Entella,Sampdoria,tm_176195,tm_20865,,,0
+mt_206555731,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-24T14:00:00Z,L.R. Vicenza,Ascoli,tm_98421,tm_37274,,,0
+mt_895333025,comp_5450,Serie B,sn_3025358,22,scheduled,2027-01-24T16:15:00Z,Arezzo,Empoli,tm_20886,tm_46168,,,0
+mt_467000806,comp_5450,Serie B,sn_3025358,23,scheduled,2027-01-29T19:30:00Z,Hellas Verona,Modena,tm_20809,tm_64545,,,0
 mt_978111868,comp_5450,Serie B,sn_335125,1,finished,2023-08-18T18:30:00Z,Bari,Palermo,tm_98418,tm_46171,0,0,0
 mt_406777698,comp_5450,Serie B,sn_335125,1,finished,2023-08-19T18:30:00Z,Ternana,Sampdoria,tm_89698,tm_20865,1,2,0
 mt_743999321,comp_5450,Serie B,sn_335125,1,finished,2023-08-19T18:30:00Z,Cremonese,Catanzaro,tm_20131,tm_64035,0,0,0
@@ -42658,17 +42719,17 @@ mt_988928174,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-21T
 mt_155165090,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-21T20:45:00Z,Famalicão,FC Porto,tm_216266,tm_91602,,,0
 mt_733753943,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-22T18:45:00Z,Sporting Braga,Académico Viseu FC,tm_79214,tm_91673,,,0
 mt_022032410,comp_8385,Liga Portugal Betclic,sn_6190962,15,scheduled,2026-12-22T20:45:00Z,Sporting,Estoril Praia,tm_26936,tm_17364,,,0
-mt_466486769,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-27T11:00:00Z,Casa Pia,Famalicão,tm_487248,tm_216266,,,0
-mt_644694341,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-27T11:00:00Z,Estoril Praia,FC Alverca,tm_17364,tm_8932260,,,0
-mt_733753939,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-27T11:00:00Z,Moreirense,Académico Viseu FC,tm_04880,tm_91673,,,0
 mt_200270608,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-27T15:30:00Z,Santa Clara,CF Estrela Amadora,tm_26997,tm_47570,,,0
 mt_899809599,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-28T18:00:00Z,Marítimo,Sporting Braga,tm_38000,tm_79214,,,0
 mt_377317876,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-28T18:45:00Z,Gil Vicente,FC Arouca,tm_10330,tm_373760,,,0
 mt_155165056,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-28T20:45:00Z,FC Porto,CD Nacional,tm_91602,tm_52779,,,0
+mt_466486769,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-29T18:45:00Z,Casa Pia,Famalicão,tm_487248,tm_216266,,,0
 mt_988971132,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-29T20:45:00Z,Benfica,Sporting,tm_63118,tm_26936,,,0
+mt_644694341,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca,tm_17364,tm_8932260,,,0
+mt_155190079,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-02T20:30:00Z,Sporting,Santa Clara,tm_26936,tm_26997,,,0
+mt_733753939,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2027-01-03T15:30:00Z,Moreirense,Académico Viseu FC,tm_04880,tm_91673,,,0
 mt_377368156,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2027-01-03T20:30:00Z,Vitória SC,Rio Ave,tm_79223,tm_63134,,,0
 mt_513795583,comp_8385,Liga Portugal Betclic,sn_6190962,11,scheduled,2027-01-04T20:15:00Z,Estoril Praia,Marítimo,tm_17364,tm_38000,,,0
-mt_155190079,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-10T11:00:00Z,Sporting,Santa Clara,tm_26936,tm_26997,,,0
 mt_466407712,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-10T15:30:00Z,FC Alverca,Marítimo,tm_8932260,tm_38000,,,0
 mt_644623981,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-10T15:30:00Z,CD Nacional,Gil Vicente,tm_52779,tm_10330,,,0
 mt_644623356,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-10T18:00:00Z,Académico Viseu FC,Casa Pia,tm_91673,tm_487248,,,0
@@ -42677,6 +42738,24 @@ mt_511541215,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-10T
 mt_200256680,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-10T20:30:00Z,Sporting Braga,FC Porto,tm_79214,tm_91602,,,0
 mt_511582234,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-11T18:45:00Z,Famalicão,Vitória SC,tm_216266,tm_79223,,,0
 mt_899835583,comp_8385,Liga Portugal Betclic,sn_6190962,17,scheduled,2027-01-11T20:15:00Z,CF Estrela Amadora,Estoril Praia,tm_47570,tm_17364,,,0
+mt_733749519,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-15T20:15:00Z,FC Alverca,FC Porto,tm_8932260,tm_91602,,,0
+mt_155190010,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-16T15:30:00Z,CD Nacional,Santa Clara,tm_52779,tm_26997,,,0
+mt_022032447,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-16T18:00:00Z,Sporting Braga,Moreirense,tm_79214,tm_04880,,,0
+mt_899809555,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-16T20:30:00Z,Sporting,CF Estrela Amadora,tm_26936,tm_47570,,,0
+mt_466486775,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-17T15:30:00Z,Casa Pia,Marítimo,tm_487248,tm_38000,,,0
+mt_377368830,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-17T18:00:00Z,Académico Viseu FC,Benfica,tm_91673,tm_63118,,,0
+mt_644694332,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-17T20:30:00Z,Rio Ave,Gil Vicente,tm_63134,tm_10330,,,0
+mt_377317887,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-18T18:45:00Z,Famalicão,Estoril Praia,tm_216266,tm_17364,,,0
+mt_200256627,comp_8385,Liga Portugal Betclic,sn_6190962,18,scheduled,2027-01-18T20:45:00Z,FC Arouca,Vitória SC,tm_373760,tm_79223,,,0
+mt_733753995,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Vitória SC,Sporting,tm_79223,tm_26936,,,0
+mt_155165007,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,FC Porto,Rio Ave,tm_91602,tm_63134,,,0
+mt_200270661,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Estoril Praia,CD Nacional,tm_17364,tm_52779,,,0
+mt_988928119,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Marítimo,Famalicão,tm_38000,tm_216266,,,0
+mt_511541246,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Benfica,Casa Pia,tm_63118,tm_487248,,,0
+mt_022032438,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Gil Vicente,Sporting Braga,tm_10330,tm_79214,,,0
+mt_466486780,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Moreirense,FC Arouca,tm_04880,tm_373760,,,0
+mt_644694394,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,CF Estrela Amadora,FC Alverca,tm_47570,tm_8932260,,,0
+mt_377317818,comp_8385,Liga Portugal Betclic,sn_6190962,19,scheduled,2027-01-24T11:00:00Z,Santa Clara,Académico Viseu FC,tm_26997,tm_91673,,,0
 mt_138867747,comp_8385,Liga Portugal Betclic,sn_636352,1,finished,2020-09-18T18:00:00Z,Famalicão,Benfica,tm_216266,tm_63118,1,5,0
 mt_452281020,comp_8385,Liga Portugal Betclic,sn_636352,1,finished,2020-09-18T20:15:00Z,Vitória SC,B-SAD,tm_79223,tm_04875,0,1,0
 mt_291178732,comp_8385,Liga Portugal Betclic,sn_636352,1,finished,2020-09-19T15:00:00Z,CD Nacional,Boavista,tm_52779,tm_47942,3,3,0
@@ -45046,6 +45125,25 @@ mt_022591371,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T12:30:00Z,R
 mt_377426151,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T15:00:00Z,KRC Genk,Lommel SK,tm_15173,tm_65625,,,0
 mt_155879641,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T17:30:00Z,KAA Gent,Royal Antwerp FC,tm_51594,tm_73701,,,0
 mt_466210896,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T18:15:00Z,KV Mechelen,SV Zulte Waregem,tm_09014,tm_52675,,,0
+mt_644052919,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-15T19:45:00Z,SK Beveren,Club Brugge KV,tm_70577,tm_89808,,,0
+mt_200185793,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-16T15:00:00Z,Lommel SK,RSC Anderlecht,tm_65625,tm_15189,,,0
+mt_733604527,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-16T17:15:00Z,Royale Union Saint-Gilloise,RAAL La Louvière,tm_17744,tm_6521331,,,0
+mt_988347266,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-16T19:45:00Z,Royal Antwerp FC,KV Mechelen,tm_73701,tm_09014,,,0
+mt_466210857,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-16T19:45:00Z,KVC Westerlo,KV Kortrijk,tm_51532,tm_86087,,,0
+mt_511938478,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-17T12:30:00Z,Sint-Truidense VV,Standard Liège,tm_46411,tm_20210,,,0
+mt_022591382,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-17T15:00:00Z,Cercle Brugge,KRC Genk,tm_79129,tm_15173,,,0
+mt_377426102,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-17T17:30:00Z,RC Sporting Charleroi,KAA Gent,tm_89872,tm_51594,,,0
+mt_899763047,comp_8531,Pro League,sn_6195301,17,scheduled,2027-01-17T18:15:00Z,SV Zulte Waregem,Oud-Heverlee Leuven,tm_52675,tm_85223,,,0
+mt_511938481,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-22T19:45:00Z,KV Mechelen,Lommel SK,tm_09014,tm_65625,,,0
+mt_899760748,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-23T15:00:00Z,Oud-Heverlee Leuven,Sint-Truidense VV,tm_85223,tm_46411,,,0
+mt_644052925,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-23T16:00:00Z,Club Brugge KV,RAAL La Louvière,tm_89808,tm_6521331,,,0
+mt_466210808,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-23T17:15:00Z,RC Sporting Charleroi,Royal Antwerp FC,tm_89872,tm_73701,,,0
+mt_155879694,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-23T19:45:00Z,KAA Gent,Cercle Brugge,tm_51594,tm_79129,,,0
+mt_200185759,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-24T12:30:00Z,Standard Liège,KVC Westerlo,tm_20210,tm_51532,,,0
+mt_022591314,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-24T15:00:00Z,Royale Union Saint-Gilloise,SK Beveren,tm_17744,tm_70577,,,0
+mt_988347277,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-24T17:30:00Z,KV Kortrijk,RSC Anderlecht,tm_86087,tm_15189,,,0
+mt_466218262,comp_8531,Pro League,sn_6195301,18,scheduled,2027-01-24T18:15:00Z,KRC Genk,SV Zulte Waregem,tm_15173,tm_52675,,,0
+mt_200187155,comp_8531,Pro League,sn_6195301,19,scheduled,2027-01-29T19:45:00Z,Cercle Brugge,Standard Liège,tm_79129,tm_20210,,,0
 mt_579159462,comp_8531,Pro League,sn_632541,1,finished,2020-08-08T14:30:00Z,Club Brugge KV,RC Sporting Charleroi,tm_89808,tm_89872,0,1,0
 mt_726376522,comp_8531,Pro League,sn_632541,1,finished,2020-08-08T17:00:00Z,Standard Liège,Cercle Brugge,tm_20210,tm_79129,1,0,0
 mt_847987653,comp_8531,Pro League,sn_632541,1,finished,2020-08-08T17:00:00Z,Royal Antwerp FC,Royal Excel Mouscron,tm_73701,tm_700391,1,1,0
@@ -49055,6 +49153,24 @@ mt_467956878,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-20T10
 mt_512671442,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-20T13:00:00Z,Samsunspor,Gaziantep FK,tm_52738,tm_87298,,,0
 mt_895249058,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-20T16:00:00Z,Beşiktaş,Çaykur Rizespor,tm_10361,tm_04854,,,0
 mt_895249097,comp_9235,Trendyol Süper Lig,sn_1361088,16,scheduled,2026-12-21T17:00:00Z,Trabzonspor,Kocaelispor,tm_26983,tm_47528,,,0
+mt_739123551,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-16T10:30:00Z,Çaykur Rizespor,Gençlerbirliği,tm_04854,tm_966479,,,0
+mt_024782333,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-16T13:00:00Z,Çorum FK,Konyaspor,tm_7246939,tm_47092,,,0
+mt_378507113,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-16T16:00:00Z,Fenerbahçe,Amed Sportif Faaliyetler,tm_91646,tm_2066285,,,0
+mt_643814990,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-17T10:30:00Z,Kocaelispor,Kasımpaşa,tm_47528,tm_55893,,,0
+mt_150435663,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-17T13:00:00Z,Alanyaspor,Başakşehir FK,tm_99419,tm_63286,,,0
+mt_739123502,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-17T13:00:00Z,Erzurumspor FK,Trabzonspor,tm_552827,tm_26983,,,0
+mt_643814935,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-17T15:00:00Z,Gaziantep FK,Galatasaray,tm_87298,tm_26919,,,0
+mt_467956881,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-17T16:00:00Z,Göztepe,Beşiktaş,tm_04892,tm_10361,,,0
+mt_378507184,comp_9235,Trendyol Süper Lig,sn_1361088,17,scheduled,2027-01-18T17:00:00Z,Eyüpspor,Samsunspor,tm_134619,tm_52738,,,0
+mt_981068241,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-23T10:30:00Z,Kocaelispor,Başakşehir FK,tm_47528,tm_63286,,,0
+mt_024782399,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-23T13:00:00Z,Çorum FK,Galatasaray,tm_7246939,tm_26919,,,0
+mt_512671434,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-23T16:00:00Z,Fenerbahçe,Gençlerbirliği,tm_91646,tm_966479,,,0
+mt_150435679,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-24T10:30:00Z,Erzurumspor FK,Amed Sportif Faaliyetler,tm_552827,tm_2066285,,,0
+mt_206390780,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-24T13:00:00Z,Alanyaspor,Gaziantep FK,tm_99419,tm_87298,,,0
+mt_378507145,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-24T13:00:00Z,Çaykur Rizespor,Konyaspor,tm_04854,tm_47092,,,0
+mt_895249062,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-24T15:00:00Z,Trabzonspor,Kasımpaşa,tm_26983,tm_55893,,,0
+mt_895249074,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-24T16:00:00Z,Eyüpspor,Beşiktaş,tm_134619,tm_10361,,,0
+mt_467956812,comp_9235,Trendyol Süper Lig,sn_1361088,18,scheduled,2027-01-25T17:00:00Z,Göztepe,Samsunspor,tm_04892,tm_52738,,,0
 mt_404747184,comp_9235,Trendyol Süper Lig,sn_4502189,1,finished,2025-08-08T18:30:00Z,Gaziantep FK,Galatasaray,tm_87298,tm_26919,0,3,1
 mt_585252343,comp_9235,Trendyol Süper Lig,sn_4502189,1,finished,2025-08-09T16:00:00Z,Samsunspor,Gençlerbirliği,tm_52738,tm_966479,2,1,1
 mt_252626876,comp_9235,Trendyol Süper Lig,sn_4502189,1,finished,2025-08-09T18:30:00Z,Antalyaspor,Kasımpaşa,tm_63159,tm_55893,2,1,1
@@ -51616,6 +51732,30 @@ mt_511922291,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Mont
 mt_466277728,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,USL Dunkerque,US Boulogne Côte-d'Opale,tm_842596,tm_25099,,,0
 mt_899755578,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Grenoble Foot 38,Sochaux,tm_25578,tm_36680,,,0
 mt_899755567,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-04T19:45:00Z,Annecy FC,Saint-Étienne,tm_0238139,tm_83365,,,0
+mt_022544454,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Nancy,Grenoble Foot 38,tm_40015,tm_25578,,,0
+mt_644033305,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Sochaux,Rodez AF,tm_36680,tm_459777,,,0
+mt_377488844,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Stade Lavallois,Guingamp,tm_58845,tm_01125,,,0
+mt_733699971,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Dijon,USL Dunkerque,tm_62204,tm_842596,,,0
+mt_022544403,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Montpellier,Clermont Foot,tm_97771,tm_19977,,,0
+mt_988311198,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-16T13:00:00Z,Nantes,Metz,tm_36675,tm_25506,,,0
+mt_733699512,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-16T13:00:00Z,Red Star FC,Annecy FC,tm_007490,tm_0238139,,,0
+mt_155800649,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-16T19:00:00Z,Saint-Étienne,US Boulogne Côte-d'Opale,tm_83365,tm_25099,,,0
+mt_200166625,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-18T19:45:00Z,Pau FC,Stade de Reims,tm_40020,tm_97749,,,0
+mt_899755595,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-22T19:00:00Z,Rodez AF,Annecy FC,tm_459777,tm_0238139,,,0
+mt_155800013,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-22T19:00:00Z,US Boulogne Côte-d'Opale,Sochaux,tm_25099,tm_36680,,,0
+mt_466277741,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-22T19:00:00Z,USL Dunkerque,Nantes,tm_842596,tm_36675,,,0
+mt_644033360,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-22T19:00:00Z,Grenoble Foot 38,Montpellier,tm_25578,tm_97771,,,0
+mt_899755022,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-22T19:00:00Z,Stade Lavallois,Pau FC,tm_58845,tm_40020,,,0
+mt_466277770,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-23T13:00:00Z,Stade de Reims,Red Star FC,tm_97749,tm_007490,,,0
+mt_200166730,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-23T13:00:00Z,Metz,Dijon,tm_25506,tm_62204,,,0
+mt_511922252,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-23T19:00:00Z,Clermont Foot,Saint-Étienne,tm_19977,tm_83365,,,0
+mt_377488833,comp_9777,Ligue 2,sn_7255696,18,scheduled,2027-01-25T19:45:00Z,Guingamp,Nancy,tm_01125,tm_40015,,,0
+mt_511922263,comp_9777,Ligue 2,sn_7255696,19,scheduled,2027-01-29T19:00:00Z,Pau FC,Metz,tm_40020,tm_25506,,,0
+mt_155800030,comp_9777,Ligue 2,sn_7255696,19,scheduled,2027-01-29T19:00:00Z,Red Star FC,Stade Lavallois,tm_007490,tm_58845,,,0
+mt_200166697,comp_9777,Ligue 2,sn_7255696,19,scheduled,2027-01-29T19:00:00Z,Sochaux,Stade de Reims,tm_36680,tm_97749,,,0
+mt_988311201,comp_9777,Ligue 2,sn_7255696,19,scheduled,2027-01-29T19:00:00Z,Montpellier,Rodez AF,tm_97771,tm_459777,,,0
+mt_511922464,comp_9777,Ligue 2,sn_7255696,19,scheduled,2027-01-29T19:00:00Z,Annecy FC,Grenoble Foot 38,tm_0238139,tm_25578,,,0
+mt_022544379,comp_9777,Ligue 2,sn_7255696,19,scheduled,2027-01-29T19:00:00Z,Dijon,Clermont Foot,tm_62204,tm_19977,,,0
 mt_970011806,comp_9777,Ligue 2,sn_755767,1,finished,2021-07-24T13:00:00Z,Bastia,Nîmes Olympique,tm_40064,tm_58829,1,1,0
 mt_586622896,comp_9777,Ligue 2,sn_755767,1,finished,2021-07-24T17:00:00Z,Valenciennes,Chamois Niortais,tm_28260,tm_40089,0,0,0
 mt_409977020,comp_9777,Ligue 2,sn_755767,1,finished,2021-07-24T17:00:00Z,Amiens SC,Auxerre,tm_62252,tm_62226,1,2,0

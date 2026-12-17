@@ -1,52 +1,141 @@
 {
- "gerado_em": "2026-12-16T06:25:59-03:00",
- "data_brasilia": "2026-12-16",
+ "gerado_em": "2026-12-17T06:25:56-03:00",
+ "data_brasilia": "2026-12-17",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
- "observacoes": [
-  "agenda sem jogos com data de hoje (Brasília)"
- ],
- "jogos_hoje": [],
- "resultados_ontem": [
+ "observacoes": [],
+ "jogos_hoje": [
   {
-   "hora_brasilia": "16:45",
-   "competicao": "League One",
-   "mandante": "Doncaster Rovers",
-   "gols_mandante": 1,
-   "gols_visitante": 0,
-   "visitante": "Oxford United",
-   "placar": "1 x 0",
-   "match_id": "mt_207537623"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "League One",
-   "mandante": "Barnsley",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Milton Keynes Dons",
-   "placar": "1 x 1",
-   "match_id": "mt_207155682"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "League One",
-   "mandante": "Peterborough United",
-   "gols_mandante": 1,
-   "gols_visitante": 4,
-   "visitante": "Notts County",
-   "placar": "1 x 4",
-   "match_id": "mt_156801745"
-  },
-  {
-   "hora_brasilia": "16:45",
+   "hora_brasilia": "17:00",
    "competicao": "League Two",
-   "mandante": "Colchester United",
-   "gols_mandante": 2,
-   "gols_visitante": 1,
-   "visitante": "Port Vale",
-   "placar": "2 x 1",
-   "match_id": "mt_982192841"
+   "mandante": "Crewe Alexandra",
+   "visitante": "Salford City",
+   "status": "scheduled",
+   "rodada": 20,
+   "match_id": "mt_377425604",
+   "data_hora_utc": "2026-12-17T20:00:00Z",
+   "ultimos_jogos_mandante": [
+    {
+     "data": "2026-12-12",
+     "competicao": "League Two",
+     "local": "fora",
+     "adversario": "Cheltenham Town",
+     "placar": "4 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-12-01",
+     "competicao": "League Two",
+     "local": "fora",
+     "adversario": "Accrington Stanley",
+     "placar": "0 x 2",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "League Two",
+     "local": "casa",
+     "adversario": "Grimsby Town",
+     "placar": "2 x 3",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "League Two",
+     "local": "fora",
+     "adversario": "Gillingham",
+     "placar": "3 x 3",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-14",
+     "competicao": "League Two",
+     "local": "casa",
+     "adversario": "Newport County",
+     "placar": "2 x 2",
+     "resultado": "E"
+    }
+   ],
+   "ultimos_jogos_visitante": [
+    {
+     "data": "2026-12-12",
+     "competicao": "League Two",
+     "local": "casa",
+     "adversario": "Colchester United",
+     "placar": "1 x 0",
+     "resultado": "V"
+    },
+    {
+     "data": "2026-12-05",
+     "competicao": "League Two",
+     "local": "fora",
+     "adversario": "Tranmere Rovers",
+     "placar": "2 x 1",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-28",
+     "competicao": "League Two",
+     "local": "casa",
+     "adversario": "Gillingham",
+     "placar": "1 x 2",
+     "resultado": "D"
+    },
+    {
+     "data": "2026-11-21",
+     "competicao": "League Two",
+     "local": "fora",
+     "adversario": "Accrington Stanley",
+     "placar": "1 x 1",
+     "resultado": "E"
+    },
+    {
+     "data": "2026-11-14",
+     "competicao": "League Two",
+     "local": "casa",
+     "adversario": "Northampton Town",
+     "placar": "1 x 1",
+     "resultado": "E"
+    }
+   ],
+   "confronto_direto": [
+    {
+     "data": "2026-04-06",
+     "liga": "League Two",
+     "mandante": "Crewe Alexandra",
+     "visitante": "Salford City",
+     "placar": "1 x 0"
+    },
+    {
+     "data": "2025-08-02",
+     "liga": "League Two",
+     "mandante": "Salford City",
+     "visitante": "Crewe Alexandra",
+     "placar": "1 x 3"
+    },
+    {
+     "data": "2025-03-08",
+     "liga": "League Two",
+     "mandante": "Salford City",
+     "visitante": "Crewe Alexandra",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2024-10-19",
+     "liga": "League Two",
+     "mandante": "Crewe Alexandra",
+     "visitante": "Salford City",
+     "placar": "1 x 1"
+    },
+    {
+     "data": "2024-01-27",
+     "liga": "League Two",
+     "mandante": "Crewe Alexandra",
+     "visitante": "Salford City",
+     "placar": "2 x 3"
+    }
+   ]
   }
- ]
+ ],
+ "resultados_ontem": []
 }
