@@ -1,42 +1,11 @@
 {
- "gerado_em": "2026-12-23T06:26:06-03:00",
- "data_brasilia": "2026-12-23",
+ "gerado_em": "2026-12-24T06:26:13-03:00",
+ "data_brasilia": "2026-12-24",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
  "observacoes": [
   "agenda sem jogos com data de hoje (Brasília)"
  ],
  "jogos_hoje": [],
- "resultados_ontem": [
-  {
-   "hora_brasilia": "15:45",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "Sporting Braga",
-   "gols_mandante": 3,
-   "gols_visitante": 2,
-   "visitante": "Académico Viseu FC",
-   "placar": "3 x 2",
-   "match_id": "mt_733753943"
-  },
-  {
-   "hora_brasilia": "16:45",
-   "competicao": "League One",
-   "mandante": "Mansfield Town",
-   "gols_mandante": 1,
-   "gols_visitante": 1,
-   "visitante": "Leyton Orient",
-   "placar": "1 x 1",
-   "match_id": "mt_208055339"
-  },
-  {
-   "hora_brasilia": "17:45",
-   "competicao": "Liga Portugal Betclic",
-   "mandante": "Sporting",
-   "gols_mandante": 3,
-   "gols_visitante": 1,
-   "visitante": "Estoril Praia",
-   "placar": "3 x 1",
-   "match_id": "mt_022032410"
-  }
- ]
+ "resultados_ontem": []
 }

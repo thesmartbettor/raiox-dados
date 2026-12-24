@@ -8080,16 +8080,16 @@ mt_511561341,comp_0976,LaLiga 2,sn_1368511,16,finished,2026-11-29T15:15:00Z,Mall
 mt_377357282,comp_0976,LaLiga 2,sn_1368511,16,finished,2026-11-29T17:30:00Z,Cádiz,Córdoba,tm_86496,tm_15137,1,3,1
 mt_466496177,comp_0976,LaLiga 2,sn_1368511,16,finished,2026-11-29T20:00:00Z,Almería,Sporting Gijón,tm_89830,tm_98969,1,0,1
 mt_733713097,comp_0976,LaLiga 2,sn_1368511,16,finished,2026-11-30T19:30:00Z,Real Oviedo,Celta Vigo B,tm_20291,tm_645438,2,2,1
-mt_733716306,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T13:00:00Z,Real Sociedad B,Leganés,tm_157577,tm_46455,2,0,0
-mt_466496188,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T15:15:00Z,CE Sabadell,Eibar,tm_461664,tm_73719,0,0,0
-mt_155145897,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T17:30:00Z,FC Andorra,Real Oviedo,tm_2766781,tm_20291,1,0,0
-mt_899829608,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T20:00:00Z,CD Tenerife,CD Eldense,tm_98332,tm_219292,1,1,0
-mt_511561916,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T13:00:00Z,Celta Vigo B,Mallorca,tm_645438,tm_64068,0,1,0
-mt_988908379,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T15:15:00Z,CD Castellón,Almería,tm_32315,tm_89830,2,0,0
-mt_988908427,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,Sporting Gijón,Granada,tm_98969,tm_752314,0,0,0
-mt_466492616,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,AD Ceuta,Albacete Balompié,tm_73736,tm_89845,0,0,0
-mt_377354721,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T20:00:00Z,Girona FC,Real Valladolid,tm_029137,tm_20127,2,0,0
-mt_733713645,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-07T15:15:00Z,Burgos Club de Fútbol,Cádiz,tm_02018,tm_86496,4,3,0
+mt_733716306,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T13:00:00Z,Real Sociedad B,Leganés,tm_157577,tm_46455,2,0,1
+mt_466496188,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T15:15:00Z,CE Sabadell,Eibar,tm_461664,tm_73719,0,0,1
+mt_155145897,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T17:30:00Z,FC Andorra,Real Oviedo,tm_2766781,tm_20291,1,0,1
+mt_899829608,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-05T20:00:00Z,CD Tenerife,CD Eldense,tm_98332,tm_219292,1,1,1
+mt_511561916,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T13:00:00Z,Celta Vigo B,Mallorca,tm_645438,tm_64068,0,1,1
+mt_988908379,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T15:15:00Z,CD Castellón,Almería,tm_32315,tm_89830,2,0,1
+mt_988908427,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,Sporting Gijón,Granada,tm_98969,tm_752314,0,0,1
+mt_466492616,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T17:30:00Z,AD Ceuta,Albacete Balompié,tm_73736,tm_89845,0,0,1
+mt_377354721,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-06T20:00:00Z,Girona FC,Real Valladolid,tm_029137,tm_20127,2,0,1
+mt_733713645,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-07T15:15:00Z,Burgos Club de Fútbol,Cádiz,tm_02018,tm_86496,4,3,1
 mt_899827966,comp_0976,LaLiga 2,sn_1368511,17,finished,2026-12-07T17:30:00Z,Córdoba,Las Palmas,tm_15137,tm_305504,4,1,1
 mt_730145536,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,CD Castellón,Eibar,tm_32315,tm_73719,2,0,1
 mt_896230084,comp_0976,LaLiga 2,sn_1368511,13,finished,2026-12-09T20:00:00Z,FC Andorra,Mallorca,tm_2766781,tm_64068,1,0,1
@@ -20627,7 +20627,7 @@ mt_466284217,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Exe
 mt_899708767,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Cheltenham Town,Grimsby Town,tm_7608,tm_8321,2,2,1
 mt_733657607,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Crewe Alexandra,York City,tm_7428,tm_5570,1,1,1
 mt_155861884,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Chesterfield,Barnet,tm_8701,tm_3319,3,3,1
-mt_466284228,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Northampton Town,Newport County,tm_3279,tm_7768,1,0,1
+mt_466284228,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Northampton Town,Newport County,tm_3279,tm_7768,1,0,0
 mt_644096005,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Rochdale,Gillingham,tm_5782,tm_1992,1,4,1
 mt_155861813,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Tranmere Rovers,Oldham Athletic,tm_2784,tm_4203,2,0,1
 mt_022530503,comp_4023,League Two,sn_8407455,5,finished,2026-09-05T14:00:00Z,Swindon Town,Colchester United,tm_5450,tm_6047,3,1,1
@@ -20721,7 +20721,7 @@ mt_155874333,comp_4023,League Two,sn_8407455,13,finished,2026-10-24T14:00:00Z,Ro
 mt_511936772,comp_4023,League Two,sn_8407455,13,finished,2026-10-24T14:00:00Z,Rotherham United,Shrewsbury Town,tm_5720,tm_9606,3,3,1
 mt_022597883,comp_4023,League Two,sn_8407455,13,finished,2026-10-24T14:00:00Z,York City,Port Vale,tm_5570,tm_4153,2,0,1
 mt_024237597,comp_4023,League Two,sn_8407455,13,finished,2026-10-26T20:00:00Z,Walsall,Salford City,tm_6267,tm_807442,2,4,1
-mt_514189273,comp_4023,League Two,sn_8407455,9,finished,2026-10-27T19:45:00Z,Barnet,York City,tm_3319,tm_5570,3,1,0
+mt_514189273,comp_4023,League Two,sn_8407455,9,finished,2026-10-27T19:45:00Z,Barnet,York City,tm_3319,tm_5570,3,1,1
 mt_644058126,comp_4023,League Two,sn_8407455,14,finished,2026-10-30T19:45:00Z,Newport County,Chesterfield,tm_7768,tm_8701,4,1,1
 mt_022597819,comp_4023,League Two,sn_8407455,14,finished,2026-10-31T12:30:00Z,Grimsby Town,York City,tm_8321,tm_5570,5,2,1
 mt_733601234,comp_4023,League Two,sn_8407455,14,finished,2026-10-31T12:30:00Z,Port Vale,Rochdale,tm_4153,tm_5782,4,2,1
@@ -20734,7 +20734,7 @@ mt_988340682,comp_4023,League Two,sn_8407455,14,finished,2026-10-31T15:00:00Z,Sa
 mt_511936713,comp_4023,League Two,sn_8407455,14,finished,2026-10-31T15:00:00Z,Swindon Town,Rotherham United,tm_5450,tm_5720,2,1,1
 mt_022597825,comp_4023,League Two,sn_8407455,14,finished,2026-10-31T15:00:00Z,Tranmere Rovers,Cheltenham Town,tm_2784,tm_7608,3,1,1
 mt_377425080,comp_4023,League Two,sn_8407455,14,finished,2026-10-31T15:00:00Z,Shrewsbury Town,Gillingham,tm_9606,tm_1992,1,2,1
-mt_207707607,comp_4023,League Two,sn_8407455,9,finished,2026-11-03T19:45:00Z,Northampton Town,Oldham Athletic,tm_3279,tm_4203,0,1,0
+mt_207707607,comp_4023,League Two,sn_8407455,9,finished,2026-11-03T19:45:00Z,Northampton Town,Oldham Athletic,tm_3279,tm_4203,0,1,1
 mt_644058138,comp_4023,League Two,sn_8407455,15,finished,2026-11-14T12:30:00Z,Exeter City,Cheltenham Town,tm_6189,tm_7608,1,0,1
 mt_155874355,comp_4023,League Two,sn_8407455,15,finished,2026-11-14T15:00:00Z,Colchester United,Gillingham,tm_6047,tm_1992,2,0,1
 mt_466219564,comp_4023,League Two,sn_8407455,15,finished,2026-11-14T15:00:00Z,Crewe Alexandra,Newport County,tm_7428,tm_7768,2,2,1
@@ -20759,7 +20759,7 @@ mt_644058152,comp_4023,League Two,sn_8407455,16,finished,2026-11-21T15:00:00Z,No
 mt_377425027,comp_4023,League Two,sn_8407455,16,finished,2026-11-21T15:00:00Z,Oldham Athletic,Exeter City,tm_4203,tm_6189,1,1,1
 mt_733601205,comp_4023,League Two,sn_8407455,16,finished,2026-11-21T15:00:00Z,Tranmere Rovers,Colchester United,tm_2784,tm_6047,2,1,1
 mt_988340649,comp_4023,League Two,sn_8407455,16,finished,2026-11-21T15:00:00Z,York City,Walsall,tm_5570,tm_6267,0,0,1
-mt_023234135,comp_4023,League Two,sn_8407455,8,finished,2026-11-24T19:45:00Z,Crawley Town,Barnet,tm_41151,tm_3319,0,0,0
+mt_023234135,comp_4023,League Two,sn_8407455,8,finished,2026-11-24T19:45:00Z,Crawley Town,Barnet,tm_41151,tm_3319,0,0,1
 mt_023403233,comp_4023,League Two,sn_8407455,8,finished,2026-11-24T19:45:00Z,Port Vale,Northampton Town,tm_4153,tm_3279,1,1,1
 mt_155874377,comp_4023,League Two,sn_8407455,17,finished,2026-11-28T12:30:00Z,Bristol Rovers,Tranmere Rovers,tm_6637,tm_2784,1,3,1
 mt_511936796,comp_4023,League Two,sn_8407455,17,finished,2026-11-28T12:30:00Z,Exeter City,Crawley Town,tm_6189,tm_41151,0,0,1
@@ -20798,7 +20798,7 @@ mt_988340767,comp_4023,League Two,sn_8407455,19,finished,2026-12-12T15:00:00Z,Sh
 mt_511936871,comp_4023,League Two,sn_8407455,19,finished,2026-12-12T15:00:00Z,Salford City,Colchester United,tm_807442,tm_6047,1,0,1
 mt_022597184,comp_4023,League Two,sn_8407455,19,finished,2026-12-12T15:00:00Z,Oldham Athletic,Gillingham,tm_4203,tm_1992,3,1,1
 mt_644058215,comp_4023,League Two,sn_8407455,19,finished,2026-12-12T15:00:00Z,Rotherham United,Walsall,tm_5720,tm_6267,0,2,1
-mt_982192841,comp_4023,League Two,sn_8407455,9,finished,2026-12-15T19:45:00Z,Colchester United,Port Vale,tm_6047,tm_4153,2,1,0
+mt_982192841,comp_4023,League Two,sn_8407455,9,finished,2026-12-15T19:45:00Z,Colchester United,Port Vale,tm_6047,tm_4153,2,1,1
 mt_377425604,comp_4023,League Two,sn_8407455,20,finished,2026-12-17T20:00:00Z,Crewe Alexandra,Salford City,tm_7428,tm_807442,1,1,1
 mt_466219001,comp_4023,League Two,sn_8407455,20,finished,2026-12-19T12:30:00Z,Northampton Town,Exeter City,tm_3279,tm_6189,2,2,1
 mt_733601441,comp_4023,League Two,sn_8407455,20,finished,2026-12-19T15:00:00Z,Accrington Stanley,Chesterfield,tm_3664,tm_8701,3,1,1
@@ -22533,246 +22533,246 @@ mt_199617885,comp_4540,Liga Profesional de Fútbol,sn_346760,27,finished,2023-07
 mt_744570673,comp_4540,Liga Profesional de Fútbol,sn_346760,27,finished,2023-07-30T20:30:00Z,Huracán,Vélez Sarsfield,tm_722920,tm_85905,1,0,1
 mt_400841488,comp_4540,Liga Profesional de Fútbol,sn_346760,27,finished,2023-07-30T20:30:00Z,Gimnasia y Esgrima,Platense,tm_47685,tm_311845,1,1,1
 mt_011309087,comp_4540,Liga Profesional de Fútbol,sn_346760,27,finished,2023-07-30T23:00:00Z,Godoy Cruz,Instituto De Córdoba,tm_00100,tm_32231,4,2,1
-mt_986428873,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-22T20:00:00Z,Aldosivi,Defensa y Justicia,tm_699356,tm_755964,0,0,0
-mt_517341126,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-22T23:00:00Z,Club Atlético Unión de Santa Fe,Platense,tm_04237,tm_311845,0,0,0
-mt_209870707,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-22T23:00:00Z,Banfield,Huracán,tm_79300,tm_722920,1,1,0
-mt_153765557,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T01:15:00Z,Instituto De Córdoba,Vélez Sarsfield,tm_32231,tm_85905,0,1,0
-mt_370217788,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T01:15:00Z,Central Córdoba,Gimnasia y Esgrima Mendoza,tm_6118804,tm_2098602,0,1,0
-mt_465186670,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T22:00:00Z,San Lorenzo,Lanús,tm_26068,tm_85960,2,3,0
-mt_641594442,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T23:00:00Z,CA Independiente,Estudiantes de La Plata,tm_79355,tm_63492,1,1,0
-mt_894609995,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T01:15:00Z,Talleres,Newell's Old Boys,tm_10567,tm_91829,2,1,0
-mt_986428284,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T01:15:00Z,Independiente Rivadavia,Atlético Tucumán,tm_922132,tm_544234,2,1,0
-mt_894609950,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T20:00:00Z,Barracas Central,River Plate,tm_8442265,tm_26071,0,1,0
-mt_370217170,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T22:30:00Z,Gimnasia y Esgrima,Racing Club,tm_47685,tm_47610,2,1,0
-mt_894609093,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-25T01:00:00Z,Rosario Central,Belgrano,tm_38728,tm_52125,1,2,0
-mt_028932227,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-25T21:30:00Z,Boca Juniors,Deportivo Riestra,tm_91813,tm_5175881,1,0,0
-mt_732053533,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-26T00:00:00Z,Tigre,Estudiantes de Río Cuarto,tm_844540,tm_0443549,2,0,0
-mt_153765650,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-26T00:00:00Z,Argentinos Juniors,Sarmiento,tm_63454,tm_865263,1,0,0
-mt_732053335,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-26T20:00:00Z,Platense,Instituto De Córdoba,tm_311845,tm_32231,2,1,0
-mt_209870001,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-27T20:45:00Z,Vélez Sarsfield,Talleres,tm_85905,tm_10567,2,1,0
-mt_465186665,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-27T23:00:00Z,Gimnasia y Esgrima Mendoza,San Lorenzo,tm_2098602,tm_26068,0,1,0
-mt_732053390,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-27T23:00:00Z,Huracán,Independiente Rivadavia,tm_722920,tm_922132,1,2,0
-mt_517341185,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T01:15:00Z,Atlético Tucumán,Central Córdoba,tm_544234,tm_6118804,0,0,0
-mt_986428889,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T01:15:00Z,Newell's Old Boys,CA Independiente,tm_91829,tm_79355,1,1,0
-mt_465186686,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T20:00:00Z,Aldosivi,Barracas Central,tm_699356,tm_8442265,0,0,0
-mt_517341147,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T22:00:00Z,Racing Club,Rosario Central,tm_47610,tm_38728,1,2,0
-mt_028932231,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T23:00:00Z,River Plate,Gimnasia y Esgrima,tm_26071,tm_47685,2,0,0
-mt_028932248,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T01:15:00Z,Estudiantes de La Plata,Boca Juniors,tm_63492,tm_91813,2,1,0
-mt_641594434,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T20:00:00Z,Deportivo Riestra,Defensa y Justicia,tm_5175881,tm_755964,0,1,0
-mt_370217777,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T22:15:00Z,Lanús,Club Atlético Unión de Santa Fe,tm_85960,tm_04237,2,1,0
-mt_986428820,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T22:15:00Z,Belgrano,Tigre,tm_52125,tm_844540,1,1,0
-mt_153765508,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-30T00:30:00Z,Sarmiento,Banfield,tm_865263,tm_79300,1,0,0
-mt_209870062,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-30T00:30:00Z,Estudiantes de Río Cuarto,Argentinos Juniors,tm_0443549,tm_63454,0,0,0
-mt_153765606,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-01-31T20:30:00Z,San Lorenzo,Central Córdoba,tm_26068,tm_6118804,1,0,0
-mt_641594931,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-01-31T22:45:00Z,CA Independiente,Vélez Sarsfield,tm_79355,tm_85905,1,1,0
-mt_370217186,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T01:00:00Z,Talleres,Platense,tm_10567,tm_311845,1,2,0
-mt_370217117,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T01:00:00Z,Atlético Tucumán,Huracán,tm_544234,tm_722920,1,1,0
-mt_517341419,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T20:00:00Z,Barracas Central,Deportivo Riestra,tm_8442265,tm_5175881,1,1,0
-mt_465186879,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T22:15:00Z,Boca Juniors,Newell's Old Boys,tm_91813,tm_91829,2,0,0
-mt_986428213,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T00:30:00Z,Rosario Central,River Plate,tm_38728,tm_26071,0,0,0
-mt_209870768,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T20:30:00Z,Gimnasia y Esgrima,Aldosivi,tm_47685,tm_699356,3,1,0
-mt_028932320,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T22:45:00Z,Defensa y Justicia,Estudiantes de La Plata,tm_755964,tm_63492,0,0,0
-mt_517341425,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T22:45:00Z,Tigre,Racing Club,tm_844540,tm_47610,3,1,0
-mt_732053599,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-03T01:00:00Z,Club Atlético Unión de Santa Fe,Gimnasia y Esgrima Mendoza,tm_04237,tm_2098602,4,0,0
-mt_028932337,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-03T01:00:00Z,Argentinos Juniors,Belgrano,tm_63454,tm_52125,0,0,0
-mt_465186885,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-03T22:00:00Z,Banfield,Estudiantes de Río Cuarto,tm_79300,tm_0443549,2,1,0
-mt_894609059,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-04T00:15:00Z,Instituto De Córdoba,Lanús,tm_32231,tm_85960,2,2,0
-mt_641594992,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-04T00:15:00Z,Independiente Rivadavia,Sarmiento,tm_922132,tm_865263,2,1,0
-mt_732053555,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T00:00:00Z,Central Córdoba,Club Atlético Unión de Santa Fe,tm_6118804,tm_04237,1,0,0
-mt_209870782,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T20:00:00Z,Aldosivi,Rosario Central,tm_699356,tm_38728,1,1,0
-mt_732053500,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T21:00:00Z,Racing Club,Argentinos Juniors,tm_47610,tm_63454,2,1,0
-mt_986311402,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T23:00:00Z,River Plate,Tigre,tm_26071,tm_844540,1,4,0
-mt_028932398,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T01:15:00Z,Newell's Old Boys,Defensa y Justicia,tm_91829,tm_755964,2,3,0
-mt_894609060,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T01:15:00Z,Belgrano,Banfield,tm_52125,tm_79300,1,0,0
-mt_986428229,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T20:00:00Z,Platense,CA Independiente,tm_311845,tm_79355,0,1,0
-mt_641594954,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T20:00:00Z,Sarmiento,Atlético Tucumán,tm_865263,tm_544234,2,1,0
-mt_894609005,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T22:15:00Z,Huracán,San Lorenzo,tm_722920,tm_26068,1,0,0
-mt_153765667,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T01:15:00Z,Gimnasia y Esgrima Mendoza,Instituto De Córdoba,tm_2098602,tm_32231,1,0,0
-mt_517341436,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T01:15:00Z,Vélez Sarsfield,Boca Juniors,tm_85905,tm_91813,2,1,0
-mt_986428230,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T20:00:00Z,Barracas Central,Gimnasia y Esgrima,tm_8442265,tm_47685,2,0,0
-mt_209870771,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T22:15:00Z,Lanús,Talleres,tm_85960,tm_10567,1,1,0
-mt_465186810,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T22:15:00Z,Estudiantes de La Plata,Deportivo Riestra,tm_63492,tm_5175881,1,0,0
-mt_370217128,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-10T00:30:00Z,Estudiantes de Río Cuarto,Independiente Rivadavia,tm_0443549,tm_922132,0,1,0
-mt_986428296,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-12T22:00:00Z,Tigre,Aldosivi,tm_844540,tm_699356,1,0,0
-mt_517341458,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-13T00:15:00Z,Argentinos Juniors,River Plate,tm_63454,tm_26071,1,0,0
-mt_370217141,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-13T23:00:00Z,CA Independiente,Lanús,tm_79355,tm_85960,2,0,0
-mt_465186826,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T01:15:00Z,Defensa y Justicia,Vélez Sarsfield,tm_755964,tm_85905,1,1,0
-mt_153765681,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T01:15:00Z,Club Atlético Unión de Santa Fe,San Lorenzo,tm_04237,tm_26068,0,0,0
-mt_028932302,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T20:30:00Z,Banfield,Racing Club,tm_79300,tm_47610,0,2,0
-mt_894609076,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T22:45:00Z,Talleres,Gimnasia y Esgrima Mendoza,tm_10567,tm_2098602,2,1,0
-mt_370217132,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T22:45:00Z,Huracán,Sarmiento,tm_722920,tm_865263,1,0,0
-mt_465186847,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T01:00:00Z,Independiente Rivadavia,Belgrano,tm_922132,tm_52125,0,1,0
-mt_641594969,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T01:00:00Z,Atlético Tucumán,Estudiantes de Río Cuarto,tm_544234,tm_0443549,4,0,0
-mt_517341497,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T20:00:00Z,Gimnasia y Esgrima,Estudiantes de La Plata,tm_47685,tm_63492,0,0,0
-mt_641594903,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T22:30:00Z,Boca Juniors,Platense,tm_91813,tm_311845,0,0,0
-mt_732053566,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-16T01:00:00Z,Instituto De Córdoba,Central Córdoba,tm_32231,tm_6118804,2,0,0
-mt_209870723,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-16T01:00:00Z,Rosario Central,Barracas Central,tm_38728,tm_8442265,2,0,0
-mt_028932351,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-16T22:00:00Z,Deportivo Riestra,Newell's Old Boys,tm_5175881,tm_91829,1,1,0
-mt_986428407,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T20:15:00Z,Defensa y Justicia,Belgrano,tm_755964,tm_52125,1,1,0
-mt_209870839,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T20:45:00Z,Estudiantes de La Plata,Sarmiento,tm_63492,tm_865263,1,0,0
-mt_028932974,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T23:00:00Z,Boca Juniors,Racing Club,tm_91813,tm_47610,0,0,0
-mt_370217254,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T23:00:00Z,Instituto De Córdoba,Atlético Tucumán,tm_32231,tm_544234,2,1,0
-mt_153765744,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T01:15:00Z,Rosario Central,Talleres,tm_38728,tm_10567,0,1,0
-mt_732053021,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T01:15:00Z,Gimnasia y Esgrima Mendoza,Gimnasia y Esgrima,tm_2098602,tm_47685,0,1,0
-mt_732053577,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T20:00:00Z,Platense,Barracas Central,tm_311845,tm_8442265,1,0,0
-mt_465186198,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T20:00:00Z,Independiente Rivadavia,CA Independiente,tm_922132,tm_79355,3,2,0
-mt_209870895,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T22:15:00Z,Deportivo Riestra,Huracán,tm_5175881,tm_722920,0,0,0
-mt_986428468,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T22:15:00Z,Banfield,Newell's Old Boys,tm_79300,tm_91829,3,0,0
-mt_153765733,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-22T00:30:00Z,Central Córdoba,Tigre,tm_6118804,tm_844540,0,0,0
-mt_893369352,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-22T20:00:00Z,San Lorenzo,Estudiantes de Río Cuarto,tm_26068,tm_0443549,2,0,0
-mt_894609087,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-22T22:15:00Z,Vélez Sarsfield,River Plate,tm_85905,tm_26071,1,0,0
-mt_641594585,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-23T00:30:00Z,Club Atlético Unión de Santa Fe,Aldosivi,tm_04237,tm_699356,1,0,0
-mt_894609632,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-24T20:00:00Z,Platense,Defensa y Justicia,tm_311845,tm_755964,0,0,0
-mt_028932983,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-24T22:15:00Z,San Lorenzo,Instituto De Córdoba,tm_26068,tm_32231,1,1,0
-mt_465186151,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-24T22:45:00Z,Central Córdoba,Talleres,tm_6118804,tm_10567,2,0,0
-mt_986428471,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T00:30:00Z,Belgrano,Atlético Tucumán,tm_52125,tm_544234,3,1,0
-mt_641594510,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T01:00:00Z,Gimnasia y Esgrima Mendoza,CA Independiente,tm_2098602,tm_79355,1,1,0
-mt_153765561,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T20:00:00Z,Barracas Central,Tigre,tm_8442265,tm_844540,2,1,0
-mt_209870083,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T20:00:00Z,Gimnasia y Esgrima,Rosario Central,tm_47685,tm_38728,1,2,0
-mt_732053042,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T22:30:00Z,Vélez Sarsfield,Deportivo Riestra,tm_85905,tm_5175881,0,0,0
-mt_153765799,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T22:30:00Z,Newell's Old Boys,Estudiantes de La Plata,tm_91829,tm_63492,0,2,0
-mt_641594493,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T20:15:00Z,Racing Club,Independiente Rivadavia,tm_47610,tm_922132,1,1,0
-mt_517341372,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T20:15:00Z,Sarmiento,Club Atlético Unión de Santa Fe,tm_865263,tm_04237,1,3,0
-mt_370217711,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T22:30:00Z,River Plate,Banfield,tm_26071,tm_79300,3,1,0
-mt_209870850,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T22:30:00Z,Estudiantes de Río Cuarto,Huracán,tm_0443549,tm_722920,2,0,0
-mt_153765584,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-02-28T20:45:00Z,Boca Juniors,Gimnasia y Esgrima Mendoza,tm_91813,tm_2098602,1,1,0
-mt_986428837,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-02-28T23:00:00Z,CA Independiente,Central Córdoba,tm_79355,tm_6118804,2,0,0
-mt_028932254,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T01:15:00Z,Talleres,San Lorenzo,tm_10567,tm_26068,0,0,0
-mt_986428846,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T20:00:00Z,Newell's Old Boys,Rosario Central,tm_91829,tm_38728,0,2,0
-mt_641594405,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T22:15:00Z,Instituto De Córdoba,Club Atlético Unión de Santa Fe,tm_32231,tm_04237,1,2,0
-mt_153765513,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T22:15:00Z,Argentinos Juniors,Barracas Central,tm_63454,tm_8442265,1,1,0
-mt_894609967,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T00:30:00Z,Defensa y Justicia,Lanús,tm_755964,tm_85960,1,1,0
-mt_894609978,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T00:30:00Z,Tigre,Gimnasia y Esgrima,tm_844540,tm_47685,2,2,0
-mt_517341138,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T22:15:00Z,Estudiantes de La Plata,Vélez Sarsfield,tm_63492,tm_85905,0,1,0
-mt_641594459,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T22:15:00Z,Deportivo Riestra,Platense,tm_5175881,tm_311845,0,0,0
-mt_986428898,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T00:30:00Z,Banfield,Aldosivi,tm_79300,tm_699356,2,0,0
-mt_028932203,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T00:30:00Z,Independiente Rivadavia,River Plate,tm_922132,tm_26071,1,1,0
-mt_153765049,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T22:00:00Z,Sarmiento,Estudiantes de Río Cuarto,tm_865263,tm_0443549,1,0,0
-mt_894609522,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T22:15:00Z,Huracán,Belgrano,tm_722920,tm_52125,3,1,0
-mt_641594460,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-04T00:15:00Z,Atlético Tucumán,Racing Club,tm_544234,tm_47610,0,3,0
-mt_370217203,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-03-05T00:00:00Z,Lanús,Boca Juniors,tm_85960,tm_91813,0,3,0
-mt_986428183,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-10T22:45:00Z,Tigre,Vélez Sarsfield,tm_844540,tm_85905,1,1,0
-mt_465186780,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-10T22:45:00Z,CA Independiente,Club Atlético Unión de Santa Fe,tm_79355,tm_04237,4,4,0
-mt_028932447,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T01:00:00Z,Newell's Old Boys,Platense,tm_91829,tm_311845,1,1,0
-mt_028932491,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T01:00:00Z,Sarmiento,Racing Club,tm_865263,tm_47610,0,0,0
-mt_732053950,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T20:30:00Z,Argentinos Juniors,Rosario Central,tm_63454,tm_38728,0,0,0
-mt_153765068,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T20:30:00Z,Banfield,Gimnasia y Esgrima,tm_79300,tm_47685,1,2,0
-mt_517341246,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T22:45:00Z,Boca Juniors,San Lorenzo,tm_91813,tm_26068,1,1,0
-mt_209870672,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T01:00:00Z,Independiente Rivadavia,Barracas Central,tm_922132,tm_8442265,1,2,0
-mt_986428140,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T01:00:00Z,Atlético Tucumán,Aldosivi,tm_544234,tm_699356,1,1,0
-mt_732053995,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T20:00:00Z,Deportivo Riestra,Gimnasia y Esgrima Mendoza,tm_5175881,tm_2098602,0,0,0
-mt_209870661,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T20:00:00Z,Defensa y Justicia,Central Córdoba,tm_755964,tm_6118804,1,1,0
-mt_370217818,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T22:15:00Z,Talleres,Instituto De Córdoba,tm_10567,tm_32231,2,0,0
-mt_465186716,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T22:15:00Z,Estudiantes de Río Cuarto,Belgrano,tm_0443549,tm_52125,0,1,0
-mt_517341237,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-13T00:30:00Z,Huracán,River Plate,tm_722920,tm_26071,1,2,0
-mt_370217887,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-13T23:00:00Z,Estudiantes de La Plata,Lanús,tm_63492,tm_85960,0,1,0
-mt_517341298,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-14T22:00:00Z,Platense,Vélez Sarsfield,tm_311845,tm_85905,0,2,0
-mt_732053967,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T00:00:00Z,Rosario Central,Banfield,tm_38728,tm_79300,2,1,0
-mt_894609577,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T18:15:00Z,Gimnasia y Esgrima,Independiente Rivadavia,tm_47685,tm_922132,2,3,0
-mt_641594353,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T20:30:00Z,Belgrano,Talleres,tm_52125,tm_10567,0,0,0
-mt_465186727,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T22:45:00Z,River Plate,Sarmiento,tm_26071,tm_865263,2,0,0
-mt_894609566,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T01:00:00Z,Club Atlético Unión de Santa Fe,Boca Juniors,tm_04237,tm_91813,1,1,0
-mt_153765014,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T01:00:00Z,Tigre,Argentinos Juniors,tm_844540,tm_63454,1,1,0
-mt_641594309,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T18:30:00Z,Aldosivi,Huracán,tm_699356,tm_722920,0,0,0
-mt_370217842,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T18:30:00Z,Barracas Central,Atlético Tucumán,tm_8442265,tm_544234,2,1,0
-mt_732053906,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T21:30:00Z,San Lorenzo,Defensa y Justicia,tm_26068,tm_755964,2,5,0
-mt_028932452,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T23:00:00Z,Racing Club,Estudiantes de Río Cuarto,tm_47610,tm_0443549,2,0,0
-mt_370217821,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-17T01:15:00Z,Instituto De Córdoba,CA Independiente,tm_32231,tm_79355,2,1,0
-mt_986428136,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-17T22:00:00Z,Lanús,Newell's Old Boys,tm_85960,tm_91829,5,0,0
-mt_153765071,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-18T00:15:00Z,Central Córdoba,Deportivo Riestra,tm_6118804,tm_5175881,1,0,0
-mt_209870613,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-18T00:15:00Z,Gimnasia y Esgrima Mendoza,Estudiantes de La Plata,tm_2098602,tm_63492,1,2,0
-mt_732053511,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T00:00:00Z,Banfield,Tigre,tm_79300,tm_844540,1,0,0
-mt_209870735,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T00:00:00Z,Atlético Tucumán,Gimnasia y Esgrima,tm_544234,tm_47685,1,0,0
-mt_986428197,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T18:30:00Z,Vélez Sarsfield,Lanús,tm_85905,tm_85960,0,1,0
-mt_517341251,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T20:45:00Z,Newell's Old Boys,Gimnasia y Esgrima Mendoza,tm_91829,tm_2098602,1,0,0
-mt_641594365,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T20:45:00Z,Defensa y Justicia,Club Atlético Unión de Santa Fe,tm_755964,tm_04237,2,0,0
-mt_894609588,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T23:00:00Z,CA Independiente,Talleres,tm_79355,tm_10567,1,2,0
-mt_465186891,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T01:15:00Z,Belgrano,Racing Club,tm_52125,tm_47610,1,2,0
-mt_517341462,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T18:30:00Z,Sarmiento,Aldosivi,tm_865263,tm_699356,2,0,0
-mt_028932373,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T20:45:00Z,Estudiantes de Río Cuarto,River Plate,tm_0443549,tm_26071,0,2,0
-mt_370217834,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T23:00:00Z,Boca Juniors,Instituto De Córdoba,tm_91813,tm_32231,2,0,0
-mt_209870629,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-23T01:15:00Z,Argentinos Juniors,Platense,tm_63454,tm_311845,1,0,0
-mt_153765643,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-23T01:15:00Z,Independiente Rivadavia,Rosario Central,tm_922132,tm_38728,2,0,0
-mt_028932404,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-23T22:00:00Z,Estudiantes de La Plata,Central Córdoba,tm_63492,tm_6118804,5,0,0
-mt_986428208,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-24T00:15:00Z,Huracán,Barracas Central,tm_722920,tm_8442265,0,0,0
-mt_465186748,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-25T22:00:00Z,Deportivo Riestra,San Lorenzo,tm_5175881,tm_26068,1,1,0
-mt_734646725,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-03-27T00:00:00Z,Argentinos Juniors,Lanús,tm_63454,tm_85960,2,1,0
-mt_205103902,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-03-31T17:00:00Z,Aldosivi,Argentinos Juniors,tm_699356,tm_63454,0,2,0
-mt_517341474,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-01T23:00:00Z,Lanús,Platense,tm_85960,tm_311845,0,0,0
-mt_641594916,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-02T18:00:00Z,Barracas Central,Sarmiento,tm_8442265,tm_865263,1,2,0
-mt_732053544,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-02T20:30:00Z,Tigre,Independiente Rivadavia,tm_844540,tm_922132,0,2,0
-mt_370217153,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-02T23:30:00Z,Talleres,Boca Juniors,tm_10567,tm_91813,0,1,0
-mt_986428261,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-03T18:00:00Z,Gimnasia y Esgrima Mendoza,Vélez Sarsfield,tm_2098602,tm_85905,3,2,0
-mt_732053522,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-03T20:15:00Z,Club Atlético Unión de Santa Fe,Deportivo Riestra,tm_04237,tm_5175881,2,0,0
-mt_153765639,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-03T22:30:00Z,San Lorenzo,Estudiantes de La Plata,tm_26068,tm_63492,1,0,0
-mt_465186852,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-04T16:30:00Z,Aldosivi,Estudiantes de Río Cuarto,tm_699356,tm_0443549,0,0,0
-mt_641594980,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-04T20:30:00Z,CA Independiente,Racing Club,tm_79355,tm_47610,1,0,0
-mt_894609034,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T00:00:00Z,Rosario Central,Atlético Tucumán,tm_38728,tm_544234,2,1,0
-mt_370217165,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T18:30:00Z,Gimnasia y Esgrima,Huracán,tm_47685,tm_722920,0,3,0
-mt_028932389,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T21:00:00Z,River Plate,Belgrano,tm_26071,tm_52125,3,0,0
-mt_209870790,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T23:30:00Z,Central Córdoba,Newell's Old Boys,tm_6118804,tm_91829,1,3,0
-mt_153765695,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-06T22:00:00Z,Argentinos Juniors,Banfield,tm_63454,tm_79300,3,2,0
-mt_894609042,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-07T00:15:00Z,Instituto De Córdoba,Defensa y Justicia,tm_32231,tm_755964,2,0,0
-mt_370217744,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T00:00:00Z,Belgrano,Aldosivi,tm_52125,tm_699356,1,0,0
-mt_732053356,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T18:00:00Z,Deportivo Riestra,Instituto De Córdoba,tm_5175881,tm_32231,0,1,0
-mt_370217722,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T18:30:00Z,Independiente Rivadavia,Argentinos Juniors,tm_922132,tm_63454,3,1,0
-mt_465186804,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T20:15:00Z,Estudiantes de La Plata,Club Atlético Unión de Santa Fe,tm_63492,tm_04237,2,1,0
-mt_465186617,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T22:30:00Z,Boca Juniors,CA Independiente,tm_91813,tm_79355,1,1,0
-mt_465186628,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T00:45:00Z,Estudiantes de Río Cuarto,Barracas Central,tm_0443549,tm_8442265,1,2,0
-mt_986428272,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T18:00:00Z,Platense,Gimnasia y Esgrima Mendoza,tm_311845,tm_2098602,1,1,0
-mt_028932315,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T18:00:00Z,Newell's Old Boys,San Lorenzo,tm_91829,tm_26068,0,0,0
-mt_732053307,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T20:30:00Z,Atlético Tucumán,Tigre,tm_544234,tm_844540,0,0,0
-mt_209870019,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T20:30:00Z,Huracán,Rosario Central,tm_722920,tm_38728,3,1,0
-mt_732053371,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T23:00:00Z,Racing Club,River Plate,tm_47610,tm_26071,0,2,0
-mt_028932292,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-13T19:30:00Z,Defensa y Justicia,Talleres,tm_755964,tm_10567,1,2,0
-mt_517341191,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-13T19:30:00Z,Sarmiento,Gimnasia y Esgrima,tm_865263,tm_47685,1,2,0
-mt_209870756,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-13T22:00:00Z,Lanús,Banfield,tm_85960,tm_79300,1,0,0
-mt_517341483,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-14T00:30:00Z,Vélez Sarsfield,Central Córdoba,tm_85905,tm_6118804,1,0,0
-mt_732053912,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-17T23:30:00Z,Club Atlético Unión de Santa Fe,Newell's Old Boys,tm_04237,tm_91829,2,3,0
-mt_209870696,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-18T18:00:00Z,Gimnasia y Esgrima,Estudiantes de Río Cuarto,tm_47685,tm_0443549,1,0,0
-mt_370217733,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-18T20:15:00Z,Instituto De Córdoba,Estudiantes de La Plata,tm_32231,tm_63492,0,1,0
-mt_517341152,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-18T22:30:00Z,CA Independiente,Defensa y Justicia,tm_79355,tm_755964,3,1,0
-mt_370217860,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T00:45:00Z,Argentinos Juniors,Atlético Tucumán,tm_63454,tm_544234,1,0,0
-mt_370217805,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T16:30:00Z,Aldosivi,Racing Club,tm_699356,tm_47610,1,1,0
-mt_209870025,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T20:00:00Z,River Plate,Boca Juniors,tm_26071,tm_91813,0,1,0
-mt_465186641,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T23:30:00Z,Talleres,Deportivo Riestra,tm_10567,tm_5175881,2,0,0
-mt_517341273,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T23:30:00Z,Rosario Central,Sarmiento,tm_38728,tm_865263,2,1,0
-mt_732053924,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T18:00:00Z,Barracas Central,Belgrano,tm_8442265,tm_52125,0,0,0
-mt_517341264,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T20:15:00Z,Central Córdoba,Platense,tm_6118804,tm_311845,4,3,0
-mt_732053943,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T20:15:00Z,Banfield,Independiente Rivadavia,tm_79300,tm_922132,0,0,0
-mt_209870630,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T22:30:00Z,San Lorenzo,Vélez Sarsfield,tm_26068,tm_85905,0,0,0
-mt_465186792,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-21T00:45:00Z,Gimnasia y Esgrima Mendoza,Lanús,tm_2098602,tm_85960,1,0,0
-mt_465186754,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-21T00:45:00Z,Tigre,Huracán,tm_844540,tm_722920,1,1,0
-mt_465186775,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-23T23:00:00Z,Defensa y Justicia,Boca Juniors,tm_755964,tm_91813,0,4,0
-mt_517341215,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-24T20:00:00Z,Deportivo Riestra,CA Independiente,tm_5175881,tm_79355,2,0,0
-mt_517341289,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-24T22:15:00Z,Lanús,Central Córdoba,tm_85960,tm_6118804,0,0,0
-mt_986428119,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-24T22:15:00Z,Estudiantes de Río Cuarto,Rosario Central,tm_0443549,tm_38728,1,2,0
-mt_465186769,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T00:30:00Z,Platense,San Lorenzo,tm_311845,tm_26068,0,1,0
-mt_641594394,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T00:30:00Z,Racing Club,Barracas Central,tm_47610,tm_8442265,1,1,0
-mt_209870608,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T20:00:00Z,Estudiantes de La Plata,Talleres,tm_63492,tm_10567,0,0,0
-mt_153765007,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T22:15:00Z,Sarmiento,Tigre,tm_865263,tm_844540,1,0,0
-mt_894609500,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T00:30:00Z,River Plate,Aldosivi,tm_26071,tm_699356,3,1,0
-mt_209870657,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T18:00:00Z,Independiente Rivadavia,Gimnasia y Esgrima Mendoza,tm_922132,tm_2098602,5,1,0
-mt_732053939,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T20:30:00Z,Newell's Old Boys,Instituto De Córdoba,tm_91829,tm_32231,1,1,0
-mt_028932438,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T20:30:00Z,Belgrano,Gimnasia y Esgrima,tm_52125,tm_47685,0,1,0
-mt_641594332,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T23:00:00Z,Atlético Tucumán,Banfield,tm_544234,tm_79300,1,1,0
-mt_370217876,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-27T21:45:00Z,Vélez Sarsfield,Club Atlético Unión de Santa Fe,tm_85905,tm_04237,2,2,0
-mt_894609555,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-28T00:00:00Z,Huracán,Argentinos Juniors,tm_722920,tm_63454,1,2,0
-mt_642920055,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T17:00:00Z,Barracas Central,Banfield,tm_8442265,tm_79300,1,2,0
-mt_376164424,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T17:30:00Z,Lanús,Deportivo Riestra,tm_85960,tm_5175881,0,0,0
-mt_893037768,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T19:15:00Z,Central Córdoba,Boca Juniors,tm_6118804,tm_91813,1,2,0
-mt_376102388,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T21:45:00Z,Club Atlético Unión de Santa Fe,Talleres,tm_04237,tm_10567,1,1,0
-mt_021389003,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T21:45:00Z,San Lorenzo,CA Independiente,tm_26068,tm_79355,1,2,0
-mt_642915660,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T00:15:00Z,Platense,Estudiantes de La Plata,tm_311845,tm_63492,0,2,0
-mt_460851441,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T16:30:00Z,Aldosivi,Independiente Rivadavia,tm_699356,tm_922132,1,1,0
-mt_894609533,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Belgrano,Sarmiento,tm_52125,tm_865263,4,0,0
-mt_205798262,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Racing Club,Huracán,tm_47610,tm_722920,0,0,0
-mt_987264920,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Gimnasia y Esgrima,Argentinos Juniors,tm_47685,tm_63454,2,0,0
-mt_376102333,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Rosario Central,Tigre,tm_38728,tm_844540,1,1,0
-mt_734546661,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T21:30:00Z,River Plate,Atlético Tucumán,tm_26071,tm_544234,0,1,0
-mt_518473552,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-04T20:00:00Z,Gimnasia y Esgrima Mendoza,Defensa y Justicia,tm_2098602,tm_755964,2,1,0
-mt_642915634,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-04T22:15:00Z,Vélez Sarsfield,Newell's Old Boys,tm_85905,tm_91829,1,1,0
-mt_518473547,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-05T00:30:00Z,Estudiantes de Río Cuarto,Instituto De Córdoba,tm_0443549,tm_32231,0,2,0
+mt_986428873,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-22T20:00:00Z,Aldosivi,Defensa y Justicia,tm_699356,tm_755964,0,0,1
+mt_517341126,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-22T23:00:00Z,Club Atlético Unión de Santa Fe,Platense,tm_04237,tm_311845,0,0,1
+mt_209870707,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-22T23:00:00Z,Banfield,Huracán,tm_79300,tm_722920,1,1,1
+mt_153765557,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T01:15:00Z,Instituto De Córdoba,Vélez Sarsfield,tm_32231,tm_85905,0,1,1
+mt_370217788,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T01:15:00Z,Central Córdoba,Gimnasia y Esgrima Mendoza,tm_6118804,tm_2098602,0,1,1
+mt_465186670,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T22:00:00Z,San Lorenzo,Lanús,tm_26068,tm_85960,2,3,1
+mt_641594442,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-23T23:00:00Z,CA Independiente,Estudiantes de La Plata,tm_79355,tm_63492,1,1,1
+mt_894609995,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T01:15:00Z,Talleres,Newell's Old Boys,tm_10567,tm_91829,2,1,1
+mt_986428284,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T01:15:00Z,Independiente Rivadavia,Atlético Tucumán,tm_922132,tm_544234,2,1,1
+mt_894609950,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T20:00:00Z,Barracas Central,River Plate,tm_8442265,tm_26071,0,1,1
+mt_370217170,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-24T22:30:00Z,Gimnasia y Esgrima,Racing Club,tm_47685,tm_47610,2,1,1
+mt_894609093,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-25T01:00:00Z,Rosario Central,Belgrano,tm_38728,tm_52125,1,2,1
+mt_028932227,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-25T21:30:00Z,Boca Juniors,Deportivo Riestra,tm_91813,tm_5175881,1,0,1
+mt_732053533,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-26T00:00:00Z,Tigre,Estudiantes de Río Cuarto,tm_844540,tm_0443549,2,0,1
+mt_153765650,comp_4540,Liga Profesional de Fútbol,sn_5721417,1,finished,2026-01-26T00:00:00Z,Argentinos Juniors,Sarmiento,tm_63454,tm_865263,1,0,1
+mt_732053335,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-26T20:00:00Z,Platense,Instituto De Córdoba,tm_311845,tm_32231,2,1,1
+mt_209870001,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-27T20:45:00Z,Vélez Sarsfield,Talleres,tm_85905,tm_10567,2,1,1
+mt_465186665,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-27T23:00:00Z,Gimnasia y Esgrima Mendoza,San Lorenzo,tm_2098602,tm_26068,0,1,1
+mt_732053390,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-27T23:00:00Z,Huracán,Independiente Rivadavia,tm_722920,tm_922132,1,2,1
+mt_517341185,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T01:15:00Z,Atlético Tucumán,Central Córdoba,tm_544234,tm_6118804,0,0,1
+mt_986428889,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T01:15:00Z,Newell's Old Boys,CA Independiente,tm_91829,tm_79355,1,1,1
+mt_465186686,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T20:00:00Z,Aldosivi,Barracas Central,tm_699356,tm_8442265,0,0,1
+mt_517341147,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T22:00:00Z,Racing Club,Rosario Central,tm_47610,tm_38728,1,2,1
+mt_028932231,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-28T23:00:00Z,River Plate,Gimnasia y Esgrima,tm_26071,tm_47685,2,0,1
+mt_028932248,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T01:15:00Z,Estudiantes de La Plata,Boca Juniors,tm_63492,tm_91813,2,1,1
+mt_641594434,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T20:00:00Z,Deportivo Riestra,Defensa y Justicia,tm_5175881,tm_755964,0,1,1
+mt_370217777,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T22:15:00Z,Lanús,Club Atlético Unión de Santa Fe,tm_85960,tm_04237,2,1,1
+mt_986428820,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-29T22:15:00Z,Belgrano,Tigre,tm_52125,tm_844540,1,1,1
+mt_153765508,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-30T00:30:00Z,Sarmiento,Banfield,tm_865263,tm_79300,1,0,1
+mt_209870062,comp_4540,Liga Profesional de Fútbol,sn_5721417,2,finished,2026-01-30T00:30:00Z,Estudiantes de Río Cuarto,Argentinos Juniors,tm_0443549,tm_63454,0,0,1
+mt_153765606,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-01-31T20:30:00Z,San Lorenzo,Central Córdoba,tm_26068,tm_6118804,1,0,1
+mt_641594931,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-01-31T22:45:00Z,CA Independiente,Vélez Sarsfield,tm_79355,tm_85905,1,1,1
+mt_370217186,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T01:00:00Z,Talleres,Platense,tm_10567,tm_311845,1,2,1
+mt_370217117,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T01:00:00Z,Atlético Tucumán,Huracán,tm_544234,tm_722920,1,1,1
+mt_517341419,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T20:00:00Z,Barracas Central,Deportivo Riestra,tm_8442265,tm_5175881,1,1,1
+mt_465186879,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-01T22:15:00Z,Boca Juniors,Newell's Old Boys,tm_91813,tm_91829,2,0,1
+mt_986428213,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T00:30:00Z,Rosario Central,River Plate,tm_38728,tm_26071,0,0,1
+mt_209870768,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T20:30:00Z,Gimnasia y Esgrima,Aldosivi,tm_47685,tm_699356,3,1,1
+mt_028932320,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T22:45:00Z,Defensa y Justicia,Estudiantes de La Plata,tm_755964,tm_63492,0,0,1
+mt_517341425,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-02T22:45:00Z,Tigre,Racing Club,tm_844540,tm_47610,3,1,1
+mt_732053599,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-03T01:00:00Z,Club Atlético Unión de Santa Fe,Gimnasia y Esgrima Mendoza,tm_04237,tm_2098602,4,0,1
+mt_028932337,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-03T01:00:00Z,Argentinos Juniors,Belgrano,tm_63454,tm_52125,0,0,1
+mt_465186885,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-03T22:00:00Z,Banfield,Estudiantes de Río Cuarto,tm_79300,tm_0443549,2,1,1
+mt_894609059,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-04T00:15:00Z,Instituto De Córdoba,Lanús,tm_32231,tm_85960,2,2,1
+mt_641594992,comp_4540,Liga Profesional de Fútbol,sn_5721417,3,finished,2026-02-04T00:15:00Z,Independiente Rivadavia,Sarmiento,tm_922132,tm_865263,2,1,1
+mt_732053555,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T00:00:00Z,Central Córdoba,Club Atlético Unión de Santa Fe,tm_6118804,tm_04237,1,0,1
+mt_209870782,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T20:00:00Z,Aldosivi,Rosario Central,tm_699356,tm_38728,1,1,1
+mt_732053500,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T21:00:00Z,Racing Club,Argentinos Juniors,tm_47610,tm_63454,2,1,1
+mt_986311402,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-07T23:00:00Z,River Plate,Tigre,tm_26071,tm_844540,1,4,1
+mt_028932398,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T01:15:00Z,Newell's Old Boys,Defensa y Justicia,tm_91829,tm_755964,2,3,1
+mt_894609060,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T01:15:00Z,Belgrano,Banfield,tm_52125,tm_79300,1,0,1
+mt_986428229,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T20:00:00Z,Platense,CA Independiente,tm_311845,tm_79355,0,1,1
+mt_641594954,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T20:00:00Z,Sarmiento,Atlético Tucumán,tm_865263,tm_544234,2,1,1
+mt_894609005,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-08T22:15:00Z,Huracán,San Lorenzo,tm_722920,tm_26068,1,0,1
+mt_153765667,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T01:15:00Z,Gimnasia y Esgrima Mendoza,Instituto De Córdoba,tm_2098602,tm_32231,1,0,1
+mt_517341436,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T01:15:00Z,Vélez Sarsfield,Boca Juniors,tm_85905,tm_91813,2,1,1
+mt_986428230,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T20:00:00Z,Barracas Central,Gimnasia y Esgrima,tm_8442265,tm_47685,2,0,1
+mt_209870771,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T22:15:00Z,Lanús,Talleres,tm_85960,tm_10567,1,1,1
+mt_465186810,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-09T22:15:00Z,Estudiantes de La Plata,Deportivo Riestra,tm_63492,tm_5175881,1,0,1
+mt_370217128,comp_4540,Liga Profesional de Fútbol,sn_5721417,4,finished,2026-02-10T00:30:00Z,Estudiantes de Río Cuarto,Independiente Rivadavia,tm_0443549,tm_922132,0,1,1
+mt_986428296,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-12T22:00:00Z,Tigre,Aldosivi,tm_844540,tm_699356,1,0,1
+mt_517341458,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-13T00:15:00Z,Argentinos Juniors,River Plate,tm_63454,tm_26071,1,0,1
+mt_370217141,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-13T23:00:00Z,CA Independiente,Lanús,tm_79355,tm_85960,2,0,1
+mt_465186826,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T01:15:00Z,Defensa y Justicia,Vélez Sarsfield,tm_755964,tm_85905,1,1,1
+mt_153765681,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T01:15:00Z,Club Atlético Unión de Santa Fe,San Lorenzo,tm_04237,tm_26068,0,0,1
+mt_028932302,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T20:30:00Z,Banfield,Racing Club,tm_79300,tm_47610,0,2,1
+mt_894609076,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T22:45:00Z,Talleres,Gimnasia y Esgrima Mendoza,tm_10567,tm_2098602,2,1,1
+mt_370217132,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-14T22:45:00Z,Huracán,Sarmiento,tm_722920,tm_865263,1,0,1
+mt_465186847,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T01:00:00Z,Independiente Rivadavia,Belgrano,tm_922132,tm_52125,0,1,1
+mt_641594969,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T01:00:00Z,Atlético Tucumán,Estudiantes de Río Cuarto,tm_544234,tm_0443549,4,0,1
+mt_517341497,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T20:00:00Z,Gimnasia y Esgrima,Estudiantes de La Plata,tm_47685,tm_63492,0,0,1
+mt_641594903,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-15T22:30:00Z,Boca Juniors,Platense,tm_91813,tm_311845,0,0,1
+mt_732053566,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-16T01:00:00Z,Instituto De Córdoba,Central Córdoba,tm_32231,tm_6118804,2,0,1
+mt_209870723,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-16T01:00:00Z,Rosario Central,Barracas Central,tm_38728,tm_8442265,2,0,1
+mt_028932351,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-02-16T22:00:00Z,Deportivo Riestra,Newell's Old Boys,tm_5175881,tm_91829,1,1,1
+mt_986428407,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T20:15:00Z,Defensa y Justicia,Belgrano,tm_755964,tm_52125,1,1,1
+mt_209870839,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T20:45:00Z,Estudiantes de La Plata,Sarmiento,tm_63492,tm_865263,1,0,1
+mt_028932974,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T23:00:00Z,Boca Juniors,Racing Club,tm_91813,tm_47610,0,0,1
+mt_370217254,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-20T23:00:00Z,Instituto De Córdoba,Atlético Tucumán,tm_32231,tm_544234,2,1,1
+mt_153765744,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T01:15:00Z,Rosario Central,Talleres,tm_38728,tm_10567,0,1,1
+mt_732053021,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T01:15:00Z,Gimnasia y Esgrima Mendoza,Gimnasia y Esgrima,tm_2098602,tm_47685,0,1,1
+mt_732053577,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T20:00:00Z,Platense,Barracas Central,tm_311845,tm_8442265,1,0,1
+mt_465186198,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T20:00:00Z,Independiente Rivadavia,CA Independiente,tm_922132,tm_79355,3,2,1
+mt_209870895,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T22:15:00Z,Deportivo Riestra,Huracán,tm_5175881,tm_722920,0,0,1
+mt_986428468,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-21T22:15:00Z,Banfield,Newell's Old Boys,tm_79300,tm_91829,3,0,1
+mt_153765733,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-22T00:30:00Z,Central Córdoba,Tigre,tm_6118804,tm_844540,0,0,1
+mt_893369352,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-22T20:00:00Z,San Lorenzo,Estudiantes de Río Cuarto,tm_26068,tm_0443549,2,0,1
+mt_894609087,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-22T22:15:00Z,Vélez Sarsfield,River Plate,tm_85905,tm_26071,1,0,1
+mt_641594585,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-02-23T00:30:00Z,Club Atlético Unión de Santa Fe,Aldosivi,tm_04237,tm_699356,1,0,1
+mt_894609632,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-24T20:00:00Z,Platense,Defensa y Justicia,tm_311845,tm_755964,0,0,1
+mt_028932983,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-24T22:15:00Z,San Lorenzo,Instituto De Córdoba,tm_26068,tm_32231,1,1,1
+mt_465186151,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-24T22:45:00Z,Central Córdoba,Talleres,tm_6118804,tm_10567,2,0,1
+mt_986428471,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T00:30:00Z,Belgrano,Atlético Tucumán,tm_52125,tm_544234,3,1,1
+mt_641594510,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T01:00:00Z,Gimnasia y Esgrima Mendoza,CA Independiente,tm_2098602,tm_79355,1,1,1
+mt_153765561,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T20:00:00Z,Barracas Central,Tigre,tm_8442265,tm_844540,2,1,1
+mt_209870083,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T20:00:00Z,Gimnasia y Esgrima,Rosario Central,tm_47685,tm_38728,1,2,1
+mt_732053042,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T22:30:00Z,Vélez Sarsfield,Deportivo Riestra,tm_85905,tm_5175881,0,0,1
+mt_153765799,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-25T22:30:00Z,Newell's Old Boys,Estudiantes de La Plata,tm_91829,tm_63492,0,2,1
+mt_641594493,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T20:15:00Z,Racing Club,Independiente Rivadavia,tm_47610,tm_922132,1,1,1
+mt_517341372,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T20:15:00Z,Sarmiento,Club Atlético Unión de Santa Fe,tm_865263,tm_04237,1,3,1
+mt_370217711,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T22:30:00Z,River Plate,Banfield,tm_26071,tm_79300,3,1,1
+mt_209870850,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-02-26T22:30:00Z,Estudiantes de Río Cuarto,Huracán,tm_0443549,tm_722920,2,0,1
+mt_153765584,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-02-28T20:45:00Z,Boca Juniors,Gimnasia y Esgrima Mendoza,tm_91813,tm_2098602,1,1,1
+mt_986428837,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-02-28T23:00:00Z,CA Independiente,Central Córdoba,tm_79355,tm_6118804,2,0,1
+mt_028932254,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T01:15:00Z,Talleres,San Lorenzo,tm_10567,tm_26068,0,0,1
+mt_986428846,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T20:00:00Z,Newell's Old Boys,Rosario Central,tm_91829,tm_38728,0,2,1
+mt_641594405,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T22:15:00Z,Instituto De Córdoba,Club Atlético Unión de Santa Fe,tm_32231,tm_04237,1,2,1
+mt_153765513,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-01T22:15:00Z,Argentinos Juniors,Barracas Central,tm_63454,tm_8442265,1,1,1
+mt_894609967,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T00:30:00Z,Defensa y Justicia,Lanús,tm_755964,tm_85960,1,1,1
+mt_894609978,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T00:30:00Z,Tigre,Gimnasia y Esgrima,tm_844540,tm_47685,2,2,1
+mt_517341138,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T22:15:00Z,Estudiantes de La Plata,Vélez Sarsfield,tm_63492,tm_85905,0,1,1
+mt_641594459,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-02T22:15:00Z,Deportivo Riestra,Platense,tm_5175881,tm_311845,0,0,1
+mt_986428898,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T00:30:00Z,Banfield,Aldosivi,tm_79300,tm_699356,2,0,1
+mt_028932203,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T00:30:00Z,Independiente Rivadavia,River Plate,tm_922132,tm_26071,1,1,1
+mt_153765049,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T22:00:00Z,Sarmiento,Estudiantes de Río Cuarto,tm_865263,tm_0443549,1,0,1
+mt_894609522,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-03T22:15:00Z,Huracán,Belgrano,tm_722920,tm_52125,3,1,1
+mt_641594460,comp_4540,Liga Profesional de Fútbol,sn_5721417,8,finished,2026-03-04T00:15:00Z,Atlético Tucumán,Racing Club,tm_544234,tm_47610,0,3,1
+mt_370217203,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-03-05T00:00:00Z,Lanús,Boca Juniors,tm_85960,tm_91813,0,3,1
+mt_986428183,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-10T22:45:00Z,Tigre,Vélez Sarsfield,tm_844540,tm_85905,1,1,1
+mt_465186780,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-10T22:45:00Z,CA Independiente,Club Atlético Unión de Santa Fe,tm_79355,tm_04237,4,4,1
+mt_028932447,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T01:00:00Z,Newell's Old Boys,Platense,tm_91829,tm_311845,1,1,1
+mt_028932491,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T01:00:00Z,Sarmiento,Racing Club,tm_865263,tm_47610,0,0,1
+mt_732053950,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T20:30:00Z,Argentinos Juniors,Rosario Central,tm_63454,tm_38728,0,0,1
+mt_153765068,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T20:30:00Z,Banfield,Gimnasia y Esgrima,tm_79300,tm_47685,1,2,1
+mt_517341246,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-11T22:45:00Z,Boca Juniors,San Lorenzo,tm_91813,tm_26068,1,1,1
+mt_209870672,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T01:00:00Z,Independiente Rivadavia,Barracas Central,tm_922132,tm_8442265,1,2,1
+mt_986428140,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T01:00:00Z,Atlético Tucumán,Aldosivi,tm_544234,tm_699356,1,1,1
+mt_732053995,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T20:00:00Z,Deportivo Riestra,Gimnasia y Esgrima Mendoza,tm_5175881,tm_2098602,0,0,1
+mt_209870661,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T20:00:00Z,Defensa y Justicia,Central Córdoba,tm_755964,tm_6118804,1,1,1
+mt_370217818,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T22:15:00Z,Talleres,Instituto De Córdoba,tm_10567,tm_32231,2,0,1
+mt_465186716,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-12T22:15:00Z,Estudiantes de Río Cuarto,Belgrano,tm_0443549,tm_52125,0,1,1
+mt_517341237,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-13T00:30:00Z,Huracán,River Plate,tm_722920,tm_26071,1,2,1
+mt_370217887,comp_4540,Liga Profesional de Fútbol,sn_5721417,10,finished,2026-03-13T23:00:00Z,Estudiantes de La Plata,Lanús,tm_63492,tm_85960,0,1,1
+mt_517341298,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-14T22:00:00Z,Platense,Vélez Sarsfield,tm_311845,tm_85905,0,2,1
+mt_732053967,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T00:00:00Z,Rosario Central,Banfield,tm_38728,tm_79300,2,1,1
+mt_894609577,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T18:15:00Z,Gimnasia y Esgrima,Independiente Rivadavia,tm_47685,tm_922132,2,3,1
+mt_641594353,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T20:30:00Z,Belgrano,Talleres,tm_52125,tm_10567,0,0,1
+mt_465186727,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-15T22:45:00Z,River Plate,Sarmiento,tm_26071,tm_865263,2,0,1
+mt_894609566,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T01:00:00Z,Club Atlético Unión de Santa Fe,Boca Juniors,tm_04237,tm_91813,1,1,1
+mt_153765014,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T01:00:00Z,Tigre,Argentinos Juniors,tm_844540,tm_63454,1,1,1
+mt_641594309,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T18:30:00Z,Aldosivi,Huracán,tm_699356,tm_722920,0,0,1
+mt_370217842,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T18:30:00Z,Barracas Central,Atlético Tucumán,tm_8442265,tm_544234,2,1,1
+mt_732053906,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T21:30:00Z,San Lorenzo,Defensa y Justicia,tm_26068,tm_755964,2,5,1
+mt_028932452,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-16T23:00:00Z,Racing Club,Estudiantes de Río Cuarto,tm_47610,tm_0443549,2,0,1
+mt_370217821,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-17T01:15:00Z,Instituto De Córdoba,CA Independiente,tm_32231,tm_79355,2,1,1
+mt_986428136,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-17T22:00:00Z,Lanús,Newell's Old Boys,tm_85960,tm_91829,5,0,1
+mt_153765071,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-18T00:15:00Z,Central Córdoba,Deportivo Riestra,tm_6118804,tm_5175881,1,0,1
+mt_209870613,comp_4540,Liga Profesional de Fútbol,sn_5721417,11,finished,2026-03-18T00:15:00Z,Gimnasia y Esgrima Mendoza,Estudiantes de La Plata,tm_2098602,tm_63492,1,2,1
+mt_732053511,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T00:00:00Z,Banfield,Tigre,tm_79300,tm_844540,1,0,1
+mt_209870735,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T00:00:00Z,Atlético Tucumán,Gimnasia y Esgrima,tm_544234,tm_47685,1,0,1
+mt_986428197,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T18:30:00Z,Vélez Sarsfield,Lanús,tm_85905,tm_85960,0,1,1
+mt_517341251,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T20:45:00Z,Newell's Old Boys,Gimnasia y Esgrima Mendoza,tm_91829,tm_2098602,1,0,1
+mt_641594365,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T20:45:00Z,Defensa y Justicia,Club Atlético Unión de Santa Fe,tm_755964,tm_04237,2,0,1
+mt_894609588,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-21T23:00:00Z,CA Independiente,Talleres,tm_79355,tm_10567,1,2,1
+mt_465186891,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T01:15:00Z,Belgrano,Racing Club,tm_52125,tm_47610,1,2,1
+mt_517341462,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T18:30:00Z,Sarmiento,Aldosivi,tm_865263,tm_699356,2,0,1
+mt_028932373,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T20:45:00Z,Estudiantes de Río Cuarto,River Plate,tm_0443549,tm_26071,0,2,1
+mt_370217834,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-22T23:00:00Z,Boca Juniors,Instituto De Córdoba,tm_91813,tm_32231,2,0,1
+mt_209870629,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-23T01:15:00Z,Argentinos Juniors,Platense,tm_63454,tm_311845,1,0,1
+mt_153765643,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-23T01:15:00Z,Independiente Rivadavia,Rosario Central,tm_922132,tm_38728,2,0,1
+mt_028932404,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-23T22:00:00Z,Estudiantes de La Plata,Central Córdoba,tm_63492,tm_6118804,5,0,1
+mt_986428208,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-24T00:15:00Z,Huracán,Barracas Central,tm_722920,tm_8442265,0,0,1
+mt_465186748,comp_4540,Liga Profesional de Fútbol,sn_5721417,12,finished,2026-03-25T22:00:00Z,Deportivo Riestra,San Lorenzo,tm_5175881,tm_26068,1,1,1
+mt_734646725,comp_4540,Liga Profesional de Fútbol,sn_5721417,6,finished,2026-03-27T00:00:00Z,Argentinos Juniors,Lanús,tm_63454,tm_85960,2,1,1
+mt_205103902,comp_4540,Liga Profesional de Fútbol,sn_5721417,7,finished,2026-03-31T17:00:00Z,Aldosivi,Argentinos Juniors,tm_699356,tm_63454,0,2,1
+mt_517341474,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-01T23:00:00Z,Lanús,Platense,tm_85960,tm_311845,0,0,1
+mt_641594916,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-02T18:00:00Z,Barracas Central,Sarmiento,tm_8442265,tm_865263,1,2,1
+mt_732053544,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-02T20:30:00Z,Tigre,Independiente Rivadavia,tm_844540,tm_922132,0,2,1
+mt_370217153,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-02T23:30:00Z,Talleres,Boca Juniors,tm_10567,tm_91813,0,1,1
+mt_986428261,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-03T18:00:00Z,Gimnasia y Esgrima Mendoza,Vélez Sarsfield,tm_2098602,tm_85905,3,2,1
+mt_732053522,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-03T20:15:00Z,Club Atlético Unión de Santa Fe,Deportivo Riestra,tm_04237,tm_5175881,2,0,1
+mt_153765639,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-03T22:30:00Z,San Lorenzo,Estudiantes de La Plata,tm_26068,tm_63492,1,0,1
+mt_465186852,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-04T16:30:00Z,Aldosivi,Estudiantes de Río Cuarto,tm_699356,tm_0443549,0,0,1
+mt_641594980,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-04T20:30:00Z,CA Independiente,Racing Club,tm_79355,tm_47610,1,0,1
+mt_894609034,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T00:00:00Z,Rosario Central,Atlético Tucumán,tm_38728,tm_544234,2,1,1
+mt_370217165,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T18:30:00Z,Gimnasia y Esgrima,Huracán,tm_47685,tm_722920,0,3,1
+mt_028932389,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T21:00:00Z,River Plate,Belgrano,tm_26071,tm_52125,3,0,1
+mt_209870790,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-05T23:30:00Z,Central Córdoba,Newell's Old Boys,tm_6118804,tm_91829,1,3,1
+mt_153765695,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-06T22:00:00Z,Argentinos Juniors,Banfield,tm_63454,tm_79300,3,2,1
+mt_894609042,comp_4540,Liga Profesional de Fútbol,sn_5721417,13,finished,2026-04-07T00:15:00Z,Instituto De Córdoba,Defensa y Justicia,tm_32231,tm_755964,2,0,1
+mt_370217744,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T00:00:00Z,Belgrano,Aldosivi,tm_52125,tm_699356,1,0,1
+mt_732053356,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T18:00:00Z,Deportivo Riestra,Instituto De Córdoba,tm_5175881,tm_32231,0,1,1
+mt_370217722,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T18:30:00Z,Independiente Rivadavia,Argentinos Juniors,tm_922132,tm_63454,3,1,1
+mt_465186804,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T20:15:00Z,Estudiantes de La Plata,Club Atlético Unión de Santa Fe,tm_63492,tm_04237,2,1,1
+mt_465186617,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-11T22:30:00Z,Boca Juniors,CA Independiente,tm_91813,tm_79355,1,1,1
+mt_465186628,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T00:45:00Z,Estudiantes de Río Cuarto,Barracas Central,tm_0443549,tm_8442265,1,2,1
+mt_986428272,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T18:00:00Z,Platense,Gimnasia y Esgrima Mendoza,tm_311845,tm_2098602,1,1,1
+mt_028932315,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T18:00:00Z,Newell's Old Boys,San Lorenzo,tm_91829,tm_26068,0,0,1
+mt_732053307,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T20:30:00Z,Atlético Tucumán,Tigre,tm_544234,tm_844540,0,0,1
+mt_209870019,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T20:30:00Z,Huracán,Rosario Central,tm_722920,tm_38728,3,1,1
+mt_732053371,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-12T23:00:00Z,Racing Club,River Plate,tm_47610,tm_26071,0,2,1
+mt_028932292,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-13T19:30:00Z,Defensa y Justicia,Talleres,tm_755964,tm_10567,1,2,1
+mt_517341191,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-13T19:30:00Z,Sarmiento,Gimnasia y Esgrima,tm_865263,tm_47685,1,2,1
+mt_209870756,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-13T22:00:00Z,Lanús,Banfield,tm_85960,tm_79300,1,0,1
+mt_517341483,comp_4540,Liga Profesional de Fútbol,sn_5721417,14,finished,2026-04-14T00:30:00Z,Vélez Sarsfield,Central Córdoba,tm_85905,tm_6118804,1,0,1
+mt_732053912,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-17T23:30:00Z,Club Atlético Unión de Santa Fe,Newell's Old Boys,tm_04237,tm_91829,2,3,1
+mt_209870696,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-18T18:00:00Z,Gimnasia y Esgrima,Estudiantes de Río Cuarto,tm_47685,tm_0443549,1,0,1
+mt_370217733,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-18T20:15:00Z,Instituto De Córdoba,Estudiantes de La Plata,tm_32231,tm_63492,0,1,1
+mt_517341152,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-18T22:30:00Z,CA Independiente,Defensa y Justicia,tm_79355,tm_755964,3,1,1
+mt_370217860,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T00:45:00Z,Argentinos Juniors,Atlético Tucumán,tm_63454,tm_544234,1,0,1
+mt_370217805,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T16:30:00Z,Aldosivi,Racing Club,tm_699356,tm_47610,1,1,1
+mt_209870025,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T20:00:00Z,River Plate,Boca Juniors,tm_26071,tm_91813,0,1,1
+mt_465186641,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T23:30:00Z,Talleres,Deportivo Riestra,tm_10567,tm_5175881,2,0,1
+mt_517341273,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-19T23:30:00Z,Rosario Central,Sarmiento,tm_38728,tm_865263,2,1,1
+mt_732053924,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T18:00:00Z,Barracas Central,Belgrano,tm_8442265,tm_52125,0,0,1
+mt_517341264,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T20:15:00Z,Central Córdoba,Platense,tm_6118804,tm_311845,4,3,1
+mt_732053943,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T20:15:00Z,Banfield,Independiente Rivadavia,tm_79300,tm_922132,0,0,1
+mt_209870630,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-20T22:30:00Z,San Lorenzo,Vélez Sarsfield,tm_26068,tm_85905,0,0,1
+mt_465186792,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-21T00:45:00Z,Gimnasia y Esgrima Mendoza,Lanús,tm_2098602,tm_85960,1,0,1
+mt_465186754,comp_4540,Liga Profesional de Fútbol,sn_5721417,15,finished,2026-04-21T00:45:00Z,Tigre,Huracán,tm_844540,tm_722920,1,1,1
+mt_465186775,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-23T23:00:00Z,Defensa y Justicia,Boca Juniors,tm_755964,tm_91813,0,4,1
+mt_517341215,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-24T20:00:00Z,Deportivo Riestra,CA Independiente,tm_5175881,tm_79355,2,0,1
+mt_517341289,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-24T22:15:00Z,Lanús,Central Córdoba,tm_85960,tm_6118804,0,0,1
+mt_986428119,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-24T22:15:00Z,Estudiantes de Río Cuarto,Rosario Central,tm_0443549,tm_38728,1,2,1
+mt_465186769,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T00:30:00Z,Platense,San Lorenzo,tm_311845,tm_26068,0,1,1
+mt_641594394,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T00:30:00Z,Racing Club,Barracas Central,tm_47610,tm_8442265,1,1,1
+mt_209870608,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T20:00:00Z,Estudiantes de La Plata,Talleres,tm_63492,tm_10567,0,0,1
+mt_153765007,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-25T22:15:00Z,Sarmiento,Tigre,tm_865263,tm_844540,1,0,1
+mt_894609500,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T00:30:00Z,River Plate,Aldosivi,tm_26071,tm_699356,3,1,1
+mt_209870657,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T18:00:00Z,Independiente Rivadavia,Gimnasia y Esgrima Mendoza,tm_922132,tm_2098602,5,1,1
+mt_732053939,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T20:30:00Z,Newell's Old Boys,Instituto De Córdoba,tm_91829,tm_32231,1,1,1
+mt_028932438,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T20:30:00Z,Belgrano,Gimnasia y Esgrima,tm_52125,tm_47685,0,1,1
+mt_641594332,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-26T23:00:00Z,Atlético Tucumán,Banfield,tm_544234,tm_79300,1,1,1
+mt_370217876,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-27T21:45:00Z,Vélez Sarsfield,Club Atlético Unión de Santa Fe,tm_85905,tm_04237,2,2,1
+mt_894609555,comp_4540,Liga Profesional de Fútbol,sn_5721417,16,finished,2026-04-28T00:00:00Z,Huracán,Argentinos Juniors,tm_722920,tm_63454,1,2,1
+mt_642920055,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T17:00:00Z,Barracas Central,Banfield,tm_8442265,tm_79300,1,2,1
+mt_376164424,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T17:30:00Z,Lanús,Deportivo Riestra,tm_85960,tm_5175881,0,0,1
+mt_893037768,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T19:15:00Z,Central Córdoba,Boca Juniors,tm_6118804,tm_91813,1,2,1
+mt_376102388,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T21:45:00Z,Club Atlético Unión de Santa Fe,Talleres,tm_04237,tm_10567,1,1,1
+mt_021389003,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-02T21:45:00Z,San Lorenzo,CA Independiente,tm_26068,tm_79355,1,2,1
+mt_642915660,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T00:15:00Z,Platense,Estudiantes de La Plata,tm_311845,tm_63492,0,2,1
+mt_460851441,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T16:30:00Z,Aldosivi,Independiente Rivadavia,tm_699356,tm_922132,1,1,1
+mt_894609533,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Belgrano,Sarmiento,tm_52125,tm_865263,4,0,1
+mt_205798262,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Racing Club,Huracán,tm_47610,tm_722920,0,0,1
+mt_987264920,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Gimnasia y Esgrima,Argentinos Juniors,tm_47685,tm_63454,2,0,1
+mt_376102333,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T19:00:00Z,Rosario Central,Tigre,tm_38728,tm_844540,1,1,1
+mt_734546661,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-03T21:30:00Z,River Plate,Atlético Tucumán,tm_26071,tm_544234,0,1,1
+mt_518473552,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-04T20:00:00Z,Gimnasia y Esgrima Mendoza,Defensa y Justicia,tm_2098602,tm_755964,2,1,1
+mt_642915634,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-04T22:15:00Z,Vélez Sarsfield,Newell's Old Boys,tm_85905,tm_91829,1,1,1
+mt_518473547,comp_4540,Liga Profesional de Fútbol,sn_5721417,9,finished,2026-05-05T00:30:00Z,Estudiantes de Río Cuarto,Instituto De Córdoba,tm_0443549,tm_32231,0,2,1
 mt_466658110,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-05-09T19:30:00Z,Talleres,Belgrano,tm_10567,tm_52125,0,1,1
 mt_022283998,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-05-09T22:00:00Z,Boca Juniors,Huracán,tm_91813,tm_722920,1,1,1
 mt_200097167,comp_4540,Liga Profesional de Fútbol,sn_5721417,5,finished,2026-05-10T00:30:00Z,Independiente Rivadavia,Club Atlético Unión de Santa Fe,tm_922132,tm_04237,1,2,1
@@ -51588,141 +51588,141 @@ mt_304855551,comp_9777,Ligue 2,sn_528315,38,finished,2021-05-15T18:00:00Z,Le Hav
 mt_138044453,comp_9777,Ligue 2,sn_528315,38,finished,2021-05-15T18:00:00Z,Grenoble Foot 38,Rodez AF,tm_25578,tm_459777,1,0,0
 mt_303362204,comp_9777,Ligue 2,sn_528315,14,finished,2021-05-19T17:00:00Z,FC Villefranche Beaujolais,Chamois Niortais,tm_037832,tm_40089,3,1,0
 mt_848836648,comp_9777,Ligue 2,sn_528315,14,finished,2021-05-22T18:45:00Z,Chamois Niortais,FC Villefranche Beaujolais,tm_40089,tm_037832,2,0,0
-mt_377488176,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Nantes,Red Star FC,tm_36675,tm_007490,0,1,0
-mt_899755099,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,US Boulogne Côte-d'Opale,Nancy,tm_25099,tm_40015,0,0,0
-mt_200166708,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Montpellier,Dijon,tm_97771,tm_62204,1,1,0
-mt_022544347,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Metz,Guingamp,tm_25506,tm_01125,2,1,0
-mt_466277875,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Clermont Foot,Stade de Reims,tm_19977,tm_97749,0,0,0
-mt_377488187,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,USL Dunkerque,Grenoble Foot 38,tm_842596,tm_25578,4,2,0
-mt_644033516,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Sochaux,Saint-Étienne,tm_36680,tm_83365,0,3,0
-mt_377488265,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Pau FC,Annecy FC,tm_40020,tm_0238139,0,1,0
-mt_899755634,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Rodez AF,Stade Lavallois,tm_459777,tm_58845,3,1,0
-mt_733699539,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Dijon,Pau FC,tm_62204,tm_40020,0,1,0
-mt_899755055,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Grenoble Foot 38,Metz,tm_25578,tm_25506,0,0,0
-mt_733699044,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Nancy,Montpellier,tm_40015,tm_97771,0,1,0
-mt_155800795,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Red Star FC,Sochaux,tm_007490,tm_36680,0,0,0
-mt_988311472,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Stade de Reims,USL Dunkerque,tm_97749,tm_842596,3,3,0
-mt_511922383,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Annecy FC,Rodez AF,tm_0238139,tm_459777,2,0,0
-mt_466277104,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Saint-Étienne,Clermont Foot,tm_83365,tm_19977,3,1,0
-mt_377488270,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Stade Lavallois,Nantes,tm_58845,tm_36675,2,1,0
-mt_733699033,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Guingamp,US Boulogne Côte-d'Opale,tm_01125,tm_25099,1,0,0
-mt_022544915,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,US Boulogne Côte-d'Opale,Red Star FC,tm_25099,tm_007490,1,1,0
-mt_644033548,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,USL Dunkerque,Montpellier,tm_842596,tm_97771,0,1,0
-mt_899755693,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,Clermont Foot,Dijon,tm_19977,tm_62204,1,1,0
-mt_511922319,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,Pau FC,Nancy,tm_40020,tm_40015,0,1,0
-mt_466277179,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,Sochaux,Guingamp,tm_36680,tm_01125,1,0,0
-mt_155800750,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-22T12:00:00Z,Metz,Stade Lavallois,tm_25506,tm_58845,1,1,0
-mt_988311484,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-22T12:00:00Z,Nantes,Rodez AF,tm_36675,tm_459777,2,5,0
-mt_200166807,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-22T18:00:00Z,Saint-Étienne,Grenoble Foot 38,tm_83365,tm_25578,4,0,0
-mt_200173907,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-24T18:45:00Z,Stade de Reims,Annecy FC,tm_97749,tm_0238139,3,1,0
-mt_377488286,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Stade Lavallois,Grenoble Foot 38,tm_58845,tm_25578,0,3,0
-mt_899755659,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Nancy,USL Dunkerque,tm_40015,tm_842596,2,0,0
-mt_155800706,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Montpellier,US Boulogne Côte-d'Opale,tm_97771,tm_25099,0,0,0
-mt_200166868,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Rodez AF,Pau FC,tm_459777,tm_40020,2,2,0
-mt_511922325,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Clermont Foot,Sochaux,tm_19977,tm_36680,0,0,0
-mt_022544920,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-29T12:00:00Z,Annecy FC,Metz,tm_0238139,tm_25506,1,1,0
-mt_988311413,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-29T12:00:00Z,Red Star FC,Stade de Reims,tm_007490,tm_97749,1,4,0
-mt_733699099,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-29T18:00:00Z,Guingamp,Nantes,tm_01125,tm_36675,3,3,0
-mt_988984811,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-31T18:45:00Z,Dijon,Saint-Étienne,tm_62204,tm_83365,2,3,0
-mt_155800656,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,Grenoble Foot 38,Annecy FC,tm_25578,tm_0238139,1,2,0
-mt_022544338,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,Stade Lavallois,Red Star FC,tm_58845,tm_007490,1,2,0
-mt_466277880,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,Pau FC,Sochaux,tm_40020,tm_36680,1,1,0
-mt_022544937,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,US Boulogne Côte-d'Opale,Dijon,tm_25099,tm_62204,1,1,0
-mt_466277185,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,USL Dunkerque,Clermont Foot,tm_842596,tm_19977,1,1,0
-mt_511922415,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-05T12:00:00Z,Stade de Reims,Guingamp,tm_97749,tm_01125,2,2,0
-mt_644033932,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-05T12:00:00Z,Metz,Rodez AF,tm_25506,tm_459777,4,1,0
-mt_200166772,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-05T18:00:00Z,Saint-Étienne,Montpellier,tm_83365,tm_97771,3,1,0
-mt_988993219,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-07T18:45:00Z,Nantes,Nancy,tm_36675,tm_40015,1,0,0
-mt_733699595,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Dijon,Stade Lavallois,tm_62204,tm_58845,3,2,0
-mt_155800607,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Montpellier,Pau FC,tm_97771,tm_40020,1,0,0
-mt_200166761,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Clermont Foot,US Boulogne Côte-d'Opale,tm_19977,tm_25099,0,0,0
-mt_644033994,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Nancy,Stade de Reims,tm_40015,tm_97749,1,2,0
-mt_733699550,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Rodez AF,Grenoble Foot 38,tm_459777,tm_25578,0,1,0
-mt_511922446,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-12T12:00:00Z,Guingamp,Annecy FC,tm_01125,tm_0238139,2,1,0
-mt_899755000,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-12T12:00:00Z,Sochaux,Nantes,tm_36680,tm_36675,1,0,0
-mt_988311219,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-12T18:00:00Z,USL Dunkerque,Saint-Étienne,tm_842596,tm_83365,2,1,0
-mt_467215771,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-14T18:45:00Z,Red Star FC,Metz,tm_007490,tm_25506,1,0,0
-mt_155800668,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Annecy FC,Dijon,tm_0238139,tm_62204,1,2,0
-mt_511922437,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Grenoble Foot 38,Clermont Foot,tm_25578,tm_19977,1,1,0
-mt_466277816,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Stade Lavallois,Sochaux,tm_58845,tm_36680,1,1,0
-mt_377488121,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Pau FC,USL Dunkerque,tm_40020,tm_842596,2,0,0
-mt_899755066,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Rodez AF,Nancy,tm_459777,tm_40015,3,4,0
-mt_733699506,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Stade de Reims,Montpellier,tm_97749,tm_97771,1,1,0
-mt_988311240,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-19T12:00:00Z,US Boulogne Côte-d'Opale,Nantes,tm_25099,tm_36675,1,2,0
-mt_022544391,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-19T12:00:00Z,Guingamp,Red Star FC,tm_01125,tm_007490,1,3,0
-mt_644033953,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-19T18:00:00Z,Metz,Saint-Étienne,tm_25506,tm_83365,2,2,0
-mt_466277660,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Sochaux,US Boulogne Côte-d'Opale,tm_36680,tm_25099,1,1,0
-mt_200166713,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,USL Dunkerque,Annecy FC,tm_842596,tm_0238139,0,1,0
-mt_511922498,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Montpellier,Grenoble Foot 38,tm_97771,tm_25578,2,0,0
-mt_022544352,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Nancy,Guingamp,tm_40015,tm_01125,1,0,0
-mt_644033909,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Pau FC,Stade Lavallois,tm_40020,tm_58845,3,2,0
-mt_155800671,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-10T12:00:00Z,Clermont Foot,Red Star FC,tm_19977,tm_007490,2,3,0
-mt_466277827,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-10T12:00:00Z,Nantes,Stade de Reims,tm_36675,tm_97749,0,0,0
-mt_022544228,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-10T18:00:00Z,Saint-Étienne,Rodez AF,tm_83365,tm_459777,2,0,0
-mt_988311236,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-12T18:45:00Z,Dijon,Metz,tm_62204,tm_25506,4,2,0
-mt_988311879,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Annecy FC,Nancy,tm_0238139,tm_40015,1,2,0
-mt_511922116,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Grenoble Foot 38,US Boulogne Côte-d'Opale,tm_25578,tm_25099,0,2,0
-mt_644033444,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Stade de Reims,Dijon,tm_97749,tm_62204,4,2,0
-mt_377488778,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Stade Lavallois,Clermont Foot,tm_58845,tm_19977,3,3,0
-mt_200166002,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Guingamp,Pau FC,tm_01125,tm_40020,1,2,0
-mt_899755990,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-17T12:00:00Z,Metz,Sochaux,tm_25506,tm_36680,3,2,0
-mt_733699330,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-17T12:00:00Z,Nantes,USL Dunkerque,tm_36675,tm_842596,2,3,0
-mt_155800519,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-17T18:00:00Z,Red Star FC,Saint-Étienne,tm_007490,tm_83365,0,1,0
-mt_200166020,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-19T18:45:00Z,Rodez AF,Montpellier,tm_459777,tm_97771,0,3,0
-mt_155800558,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Clermont Foot,Guingamp,tm_19977,tm_01125,0,2,0
-mt_733699396,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,USL Dunkerque,Metz,tm_842596,tm_25506,1,1,0
-mt_988311891,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Pau FC,Grenoble Foot 38,tm_40020,tm_25578,2,1,0
-mt_466277642,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Sochaux,Annecy FC,tm_36680,tm_0238139,1,3,0
-mt_899755524,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Nancy,Stade Lavallois,tm_40015,tm_58845,1,0,0
-mt_644033433,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-24T12:00:00Z,Dijon,Rodez AF,tm_62204,tm_459777,1,2,0
-mt_511922154,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-24T18:45:00Z,Saint-Étienne,Nantes,tm_83365,tm_36675,1,0,0
-mt_466277794,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-26T19:45:00Z,US Boulogne Côte-d'Opale,Stade de Reims,tm_25099,tm_97749,1,1,0
-mt_982474462,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-26T19:45:00Z,Montpellier,Red Star FC,tm_97771,tm_007490,2,1,0
-mt_022544209,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Stade Lavallois,US Boulogne Côte-d'Opale,tm_58845,tm_25099,1,0,0
-mt_644033466,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Nantes,Clermont Foot,tm_36675,tm_19977,1,1,0
-mt_155800045,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Rodez AF,USL Dunkerque,tm_459777,tm_842596,1,0,0
-mt_022544475,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Grenoble Foot 38,Dijon,tm_25578,tm_62204,1,3,0
-mt_988311164,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Metz,Pau FC,tm_25506,tm_40020,1,3,0
-mt_377488855,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-31T13:00:00Z,Annecy FC,Montpellier,tm_0238139,tm_97771,0,3,0
-mt_733699923,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-31T19:00:00Z,Guingamp,Saint-Étienne,tm_01125,tm_83365,3,0,0
-mt_466277709,comp_9777,Ligue 2,sn_7255696,11,finished,2026-11-02T19:45:00Z,Red Star FC,Nancy,tm_007490,tm_40015,1,4,0
-mt_735610910,comp_9777,Ligue 2,sn_7255696,11,finished,2026-11-02T19:45:00Z,Stade de Reims,Sochaux,tm_97749,tm_36680,2,0,0
-mt_022544241,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Grenoble Foot 38,Stade de Reims,tm_25578,tm_97749,3,2,0
-mt_466277676,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,USL Dunkerque,Guingamp,tm_842596,tm_01125,3,0,0
-mt_377488781,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Nancy,Sochaux,tm_40015,tm_36680,1,0,0
-mt_377488712,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Montpellier,Metz,tm_97771,tm_25506,2,3,0
-mt_200166636,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Dijon,Red Star FC,tm_62204,tm_007490,1,0,0
-mt_377488800,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,US Boulogne Côte-d'Opale,Annecy FC,tm_25099,tm_0238139,3,0,0
-mt_644033318,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-07T13:00:00Z,Clermont Foot,Rodez AF,tm_19977,tm_459777,1,0,0
-mt_200166073,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-07T19:00:00Z,Saint-Étienne,Stade Lavallois,tm_83365,tm_58845,2,0,0
-mt_466277687,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-07T19:00:00Z,Pau FC,Nantes,tm_40020,tm_36675,0,2,0
-mt_511922127,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Annecy FC,Clermont Foot,tm_0238139,tm_19977,4,2,0
-mt_899755956,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Metz,US Boulogne Côte-d'Opale,tm_25506,tm_25099,2,1,0
-mt_155800501,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Guingamp,Rodez AF,tm_01125,tm_459777,1,3,0
-mt_022544232,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Nancy,Dijon,tm_40015,tm_62204,1,0,0
-mt_644033499,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Red Star FC,Pau FC,tm_007490,tm_40020,2,1,0
-mt_511922148,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-21T13:00:00Z,Stade Lavallois,Montpellier,tm_58845,tm_97771,1,0,0
-mt_899755907,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-21T19:00:00Z,Stade de Reims,Saint-Étienne,tm_97749,tm_83365,0,1,0
-mt_156986348,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-23T19:45:00Z,Sochaux,USL Dunkerque,tm_36680,tm_842596,2,3,0
-mt_645899156,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-23T19:45:00Z,Nantes,Grenoble Foot 38,tm_36675,tm_25578,1,0,0
-mt_155800574,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Annecy FC,Stade Lavallois,tm_0238139,tm_58845,3,3,0
-mt_200166089,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Clermont Foot,Metz,tm_19977,tm_25506,0,3,0
-mt_988311847,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Dijon,Sochaux,tm_62204,tm_36680,0,0,0
-mt_511922131,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,US Boulogne Côte-d'Opale,Pau FC,tm_25099,tm_40020,4,3,0
-mt_466277618,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Grenoble Foot 38,Guingamp,tm_25578,tm_01125,1,2,0
-mt_644033455,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Montpellier,Nantes,tm_97771,tm_36675,1,1,0
-mt_022544294,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-05T13:00:00Z,USL Dunkerque,Red Star FC,tm_842596,tm_007490,3,2,0
-mt_155800583,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-05T19:45:00Z,Saint-Étienne,Nancy,tm_83365,tm_40015,0,0,0
-mt_377488724,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-07T19:45:00Z,Rodez AF,Stade de Reims,tm_459777,tm_97749,0,1,0
-mt_899755968,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Guingamp,Dijon,tm_01125,tm_62204,0,1,0
-mt_733699361,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Nancy,Clermont Foot,tm_40015,tm_19977,1,1,0
-mt_200166015,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,US Boulogne Côte-d'Opale,Rodez AF,tm_25099,tm_459777,3,2,0
-mt_988311838,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Stade Lavallois,USL Dunkerque,tm_58845,tm_842596,2,4,0
-mt_511922192,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Nantes,Annecy FC,tm_36675,tm_0238139,2,2,0
-mt_466277621,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Red Star FC,Grenoble Foot 38,tm_007490,tm_25578,1,0,0
-mt_644033400,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Pau FC,Saint-Étienne,tm_40020,tm_83365,3,3,0
-mt_022544253,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T19:00:00Z,Metz,Stade de Reims,tm_25506,tm_97749,1,2,0
-mt_644033359,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-14T19:45:00Z,Sochaux,Montpellier,tm_36680,tm_97771,0,0,0
+mt_377488176,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Nantes,Red Star FC,tm_36675,tm_007490,0,1,1
+mt_899755099,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,US Boulogne Côte-d'Opale,Nancy,tm_25099,tm_40015,0,0,1
+mt_200166708,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Montpellier,Dijon,tm_97771,tm_62204,1,1,1
+mt_022544347,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Metz,Guingamp,tm_25506,tm_01125,2,1,1
+mt_466277875,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Clermont Foot,Stade de Reims,tm_19977,tm_97749,0,0,1
+mt_377488187,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,USL Dunkerque,Grenoble Foot 38,tm_842596,tm_25578,4,2,1
+mt_644033516,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Sochaux,Saint-Étienne,tm_36680,tm_83365,0,3,1
+mt_377488265,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Pau FC,Annecy FC,tm_40020,tm_0238139,0,1,1
+mt_899755634,comp_9777,Ligue 2,sn_7255696,1,finished,2026-08-08T18:45:00Z,Rodez AF,Stade Lavallois,tm_459777,tm_58845,3,1,1
+mt_733699539,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Dijon,Pau FC,tm_62204,tm_40020,0,1,1
+mt_899755055,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Grenoble Foot 38,Metz,tm_25578,tm_25506,0,0,1
+mt_733699044,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Nancy,Montpellier,tm_40015,tm_97771,0,1,1
+mt_155800795,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Red Star FC,Sochaux,tm_007490,tm_36680,0,0,1
+mt_988311472,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Stade de Reims,USL Dunkerque,tm_97749,tm_842596,3,3,1
+mt_511922383,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Annecy FC,Rodez AF,tm_0238139,tm_459777,2,0,1
+mt_466277104,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Saint-Étienne,Clermont Foot,tm_83365,tm_19977,3,1,1
+mt_377488270,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Stade Lavallois,Nantes,tm_58845,tm_36675,2,1,1
+mt_733699033,comp_9777,Ligue 2,sn_7255696,2,finished,2026-08-14T18:45:00Z,Guingamp,US Boulogne Côte-d'Opale,tm_01125,tm_25099,1,0,1
+mt_022544915,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,US Boulogne Côte-d'Opale,Red Star FC,tm_25099,tm_007490,1,1,1
+mt_644033548,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,USL Dunkerque,Montpellier,tm_842596,tm_97771,0,1,1
+mt_899755693,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,Clermont Foot,Dijon,tm_19977,tm_62204,1,1,1
+mt_511922319,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,Pau FC,Nancy,tm_40020,tm_40015,0,1,1
+mt_466277179,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-21T18:00:00Z,Sochaux,Guingamp,tm_36680,tm_01125,1,0,1
+mt_155800750,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-22T12:00:00Z,Metz,Stade Lavallois,tm_25506,tm_58845,1,1,1
+mt_988311484,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-22T12:00:00Z,Nantes,Rodez AF,tm_36675,tm_459777,2,5,1
+mt_200166807,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-22T18:00:00Z,Saint-Étienne,Grenoble Foot 38,tm_83365,tm_25578,4,0,1
+mt_200173907,comp_9777,Ligue 2,sn_7255696,3,finished,2026-08-24T18:45:00Z,Stade de Reims,Annecy FC,tm_97749,tm_0238139,3,1,1
+mt_377488286,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Stade Lavallois,Grenoble Foot 38,tm_58845,tm_25578,0,3,1
+mt_899755659,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Nancy,USL Dunkerque,tm_40015,tm_842596,2,0,1
+mt_155800706,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Montpellier,US Boulogne Côte-d'Opale,tm_97771,tm_25099,0,0,1
+mt_200166868,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Rodez AF,Pau FC,tm_459777,tm_40020,2,2,1
+mt_511922325,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-28T18:00:00Z,Clermont Foot,Sochaux,tm_19977,tm_36680,0,0,1
+mt_022544920,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-29T12:00:00Z,Annecy FC,Metz,tm_0238139,tm_25506,1,1,1
+mt_988311413,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-29T12:00:00Z,Red Star FC,Stade de Reims,tm_007490,tm_97749,1,4,1
+mt_733699099,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-29T18:00:00Z,Guingamp,Nantes,tm_01125,tm_36675,3,3,1
+mt_988984811,comp_9777,Ligue 2,sn_7255696,4,finished,2026-08-31T18:45:00Z,Dijon,Saint-Étienne,tm_62204,tm_83365,2,3,1
+mt_155800656,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,Grenoble Foot 38,Annecy FC,tm_25578,tm_0238139,1,2,1
+mt_022544338,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,Stade Lavallois,Red Star FC,tm_58845,tm_007490,1,2,1
+mt_466277880,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,Pau FC,Sochaux,tm_40020,tm_36680,1,1,1
+mt_022544937,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,US Boulogne Côte-d'Opale,Dijon,tm_25099,tm_62204,1,1,1
+mt_466277185,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-04T18:00:00Z,USL Dunkerque,Clermont Foot,tm_842596,tm_19977,1,1,1
+mt_511922415,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-05T12:00:00Z,Stade de Reims,Guingamp,tm_97749,tm_01125,2,2,1
+mt_644033932,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-05T12:00:00Z,Metz,Rodez AF,tm_25506,tm_459777,4,1,1
+mt_200166772,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-05T18:00:00Z,Saint-Étienne,Montpellier,tm_83365,tm_97771,3,1,1
+mt_988993219,comp_9777,Ligue 2,sn_7255696,5,finished,2026-09-07T18:45:00Z,Nantes,Nancy,tm_36675,tm_40015,1,0,1
+mt_733699595,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Dijon,Stade Lavallois,tm_62204,tm_58845,3,2,1
+mt_155800607,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Montpellier,Pau FC,tm_97771,tm_40020,1,0,1
+mt_200166761,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Clermont Foot,US Boulogne Côte-d'Opale,tm_19977,tm_25099,0,0,1
+mt_644033994,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Nancy,Stade de Reims,tm_40015,tm_97749,1,2,1
+mt_733699550,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-11T18:00:00Z,Rodez AF,Grenoble Foot 38,tm_459777,tm_25578,0,1,1
+mt_511922446,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-12T12:00:00Z,Guingamp,Annecy FC,tm_01125,tm_0238139,2,1,1
+mt_899755000,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-12T12:00:00Z,Sochaux,Nantes,tm_36680,tm_36675,1,0,1
+mt_988311219,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-12T18:00:00Z,USL Dunkerque,Saint-Étienne,tm_842596,tm_83365,2,1,1
+mt_467215771,comp_9777,Ligue 2,sn_7255696,6,finished,2026-09-14T18:45:00Z,Red Star FC,Metz,tm_007490,tm_25506,1,0,1
+mt_155800668,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Annecy FC,Dijon,tm_0238139,tm_62204,1,2,1
+mt_511922437,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Grenoble Foot 38,Clermont Foot,tm_25578,tm_19977,1,1,1
+mt_466277816,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Stade Lavallois,Sochaux,tm_58845,tm_36680,1,1,1
+mt_377488121,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Pau FC,USL Dunkerque,tm_40020,tm_842596,2,0,1
+mt_899755066,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Rodez AF,Nancy,tm_459777,tm_40015,3,4,1
+mt_733699506,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-18T18:00:00Z,Stade de Reims,Montpellier,tm_97749,tm_97771,1,1,1
+mt_988311240,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-19T12:00:00Z,US Boulogne Côte-d'Opale,Nantes,tm_25099,tm_36675,1,2,1
+mt_022544391,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-19T12:00:00Z,Guingamp,Red Star FC,tm_01125,tm_007490,1,3,1
+mt_644033953,comp_9777,Ligue 2,sn_7255696,7,finished,2026-09-19T18:00:00Z,Metz,Saint-Étienne,tm_25506,tm_83365,2,2,1
+mt_466277660,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Sochaux,US Boulogne Côte-d'Opale,tm_36680,tm_25099,1,1,1
+mt_200166713,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,USL Dunkerque,Annecy FC,tm_842596,tm_0238139,0,1,1
+mt_511922498,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Montpellier,Grenoble Foot 38,tm_97771,tm_25578,2,0,1
+mt_022544352,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Nancy,Guingamp,tm_40015,tm_01125,1,0,1
+mt_644033909,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-09T18:00:00Z,Pau FC,Stade Lavallois,tm_40020,tm_58845,3,2,1
+mt_155800671,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-10T12:00:00Z,Clermont Foot,Red Star FC,tm_19977,tm_007490,2,3,1
+mt_466277827,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-10T12:00:00Z,Nantes,Stade de Reims,tm_36675,tm_97749,0,0,1
+mt_022544228,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-10T18:00:00Z,Saint-Étienne,Rodez AF,tm_83365,tm_459777,2,0,1
+mt_988311236,comp_9777,Ligue 2,sn_7255696,8,finished,2026-10-12T18:45:00Z,Dijon,Metz,tm_62204,tm_25506,4,2,1
+mt_988311879,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Annecy FC,Nancy,tm_0238139,tm_40015,1,2,1
+mt_511922116,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Grenoble Foot 38,US Boulogne Côte-d'Opale,tm_25578,tm_25099,0,2,1
+mt_644033444,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Stade de Reims,Dijon,tm_97749,tm_62204,4,2,1
+mt_377488778,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Stade Lavallois,Clermont Foot,tm_58845,tm_19977,3,3,1
+mt_200166002,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-16T18:00:00Z,Guingamp,Pau FC,tm_01125,tm_40020,1,2,1
+mt_899755990,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-17T12:00:00Z,Metz,Sochaux,tm_25506,tm_36680,3,2,1
+mt_733699330,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-17T12:00:00Z,Nantes,USL Dunkerque,tm_36675,tm_842596,2,3,1
+mt_155800519,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-17T18:00:00Z,Red Star FC,Saint-Étienne,tm_007490,tm_83365,0,1,1
+mt_200166020,comp_9777,Ligue 2,sn_7255696,9,finished,2026-10-19T18:45:00Z,Rodez AF,Montpellier,tm_459777,tm_97771,0,3,1
+mt_155800558,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Clermont Foot,Guingamp,tm_19977,tm_01125,0,2,1
+mt_733699396,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,USL Dunkerque,Metz,tm_842596,tm_25506,1,1,1
+mt_988311891,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Pau FC,Grenoble Foot 38,tm_40020,tm_25578,2,1,1
+mt_466277642,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Sochaux,Annecy FC,tm_36680,tm_0238139,1,3,1
+mt_899755524,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-23T18:00:00Z,Nancy,Stade Lavallois,tm_40015,tm_58845,1,0,1
+mt_644033433,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-24T12:00:00Z,Dijon,Rodez AF,tm_62204,tm_459777,1,2,1
+mt_511922154,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-24T18:45:00Z,Saint-Étienne,Nantes,tm_83365,tm_36675,1,0,1
+mt_466277794,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-26T19:45:00Z,US Boulogne Côte-d'Opale,Stade de Reims,tm_25099,tm_97749,1,1,1
+mt_982474462,comp_9777,Ligue 2,sn_7255696,10,finished,2026-10-26T19:45:00Z,Montpellier,Red Star FC,tm_97771,tm_007490,2,1,1
+mt_022544209,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Stade Lavallois,US Boulogne Côte-d'Opale,tm_58845,tm_25099,1,0,1
+mt_644033466,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Nantes,Clermont Foot,tm_36675,tm_19977,1,1,1
+mt_155800045,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Rodez AF,USL Dunkerque,tm_459777,tm_842596,1,0,1
+mt_022544475,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Grenoble Foot 38,Dijon,tm_25578,tm_62204,1,3,1
+mt_988311164,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-30T19:00:00Z,Metz,Pau FC,tm_25506,tm_40020,1,3,1
+mt_377488855,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-31T13:00:00Z,Annecy FC,Montpellier,tm_0238139,tm_97771,0,3,1
+mt_733699923,comp_9777,Ligue 2,sn_7255696,11,finished,2026-10-31T19:00:00Z,Guingamp,Saint-Étienne,tm_01125,tm_83365,3,0,1
+mt_466277709,comp_9777,Ligue 2,sn_7255696,11,finished,2026-11-02T19:45:00Z,Red Star FC,Nancy,tm_007490,tm_40015,1,4,1
+mt_735610910,comp_9777,Ligue 2,sn_7255696,11,finished,2026-11-02T19:45:00Z,Stade de Reims,Sochaux,tm_97749,tm_36680,2,0,1
+mt_022544241,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Grenoble Foot 38,Stade de Reims,tm_25578,tm_97749,3,2,1
+mt_466277676,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,USL Dunkerque,Guingamp,tm_842596,tm_01125,3,0,1
+mt_377488781,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Nancy,Sochaux,tm_40015,tm_36680,1,0,1
+mt_377488712,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Montpellier,Metz,tm_97771,tm_25506,2,3,1
+mt_200166636,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,Dijon,Red Star FC,tm_62204,tm_007490,1,0,1
+mt_377488800,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-06T19:00:00Z,US Boulogne Côte-d'Opale,Annecy FC,tm_25099,tm_0238139,3,0,1
+mt_644033318,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-07T13:00:00Z,Clermont Foot,Rodez AF,tm_19977,tm_459777,1,0,1
+mt_200166073,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-07T19:00:00Z,Saint-Étienne,Stade Lavallois,tm_83365,tm_58845,2,0,1
+mt_466277687,comp_9777,Ligue 2,sn_7255696,12,finished,2026-11-07T19:00:00Z,Pau FC,Nantes,tm_40020,tm_36675,0,2,1
+mt_511922127,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Annecy FC,Clermont Foot,tm_0238139,tm_19977,4,2,1
+mt_899755956,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Metz,US Boulogne Côte-d'Opale,tm_25506,tm_25099,2,1,1
+mt_155800501,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Guingamp,Rodez AF,tm_01125,tm_459777,1,3,1
+mt_022544232,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Nancy,Dijon,tm_40015,tm_62204,1,0,1
+mt_644033499,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-20T19:00:00Z,Red Star FC,Pau FC,tm_007490,tm_40020,2,1,1
+mt_511922148,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-21T13:00:00Z,Stade Lavallois,Montpellier,tm_58845,tm_97771,1,0,1
+mt_899755907,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-21T19:00:00Z,Stade de Reims,Saint-Étienne,tm_97749,tm_83365,0,1,1
+mt_156986348,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-23T19:45:00Z,Sochaux,USL Dunkerque,tm_36680,tm_842596,2,3,1
+mt_645899156,comp_9777,Ligue 2,sn_7255696,13,finished,2026-11-23T19:45:00Z,Nantes,Grenoble Foot 38,tm_36675,tm_25578,1,0,1
+mt_155800574,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Annecy FC,Stade Lavallois,tm_0238139,tm_58845,3,3,1
+mt_200166089,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Clermont Foot,Metz,tm_19977,tm_25506,0,3,1
+mt_988311847,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Dijon,Sochaux,tm_62204,tm_36680,0,0,1
+mt_511922131,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,US Boulogne Côte-d'Opale,Pau FC,tm_25099,tm_40020,4,3,1
+mt_466277618,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Grenoble Foot 38,Guingamp,tm_25578,tm_01125,1,2,1
+mt_644033455,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-04T19:00:00Z,Montpellier,Nantes,tm_97771,tm_36675,1,1,1
+mt_022544294,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-05T13:00:00Z,USL Dunkerque,Red Star FC,tm_842596,tm_007490,3,2,1
+mt_155800583,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-05T19:45:00Z,Saint-Étienne,Nancy,tm_83365,tm_40015,0,0,1
+mt_377488724,comp_9777,Ligue 2,sn_7255696,14,finished,2026-12-07T19:45:00Z,Rodez AF,Stade de Reims,tm_459777,tm_97749,0,1,1
+mt_899755968,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Guingamp,Dijon,tm_01125,tm_62204,0,1,1
+mt_733699361,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Nancy,Clermont Foot,tm_40015,tm_19977,1,1,1
+mt_200166015,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,US Boulogne Côte-d'Opale,Rodez AF,tm_25099,tm_459777,3,2,1
+mt_988311838,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Stade Lavallois,USL Dunkerque,tm_58845,tm_842596,2,4,1
+mt_511922192,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-11T19:00:00Z,Nantes,Annecy FC,tm_36675,tm_0238139,2,2,1
+mt_466277621,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Red Star FC,Grenoble Foot 38,tm_007490,tm_25578,1,0,1
+mt_644033400,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Pau FC,Saint-Étienne,tm_40020,tm_83365,3,3,1
+mt_022544253,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T19:00:00Z,Metz,Stade de Reims,tm_25506,tm_97749,1,2,1
+mt_644033359,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-14T19:45:00Z,Sochaux,Montpellier,tm_36680,tm_97771,0,0,1
 mt_988311137,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T13:00:00Z,Metz,Nancy,tm_25506,tm_40015,,,0
 mt_377488822,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Clermont Foot,Pau FC,tm_19977,tm_40020,,,0
 mt_733699907,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Dijon,Nantes,tm_62204,tm_36675,,,0
