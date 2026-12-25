@@ -1,17 +1,17 @@
 {
- "gerado_em": "2026-12-24T06:26:13-03:00",
- "data_brasilia": "2026-12-24",
+ "gerado_em": "2026-12-25T06:26:14-03:00",
+ "data_brasilia": "2026-12-25",
  "fuso": "America/Sao_Paulo (UTC-3)",
  "fonte": "bases do projeto CÉREBRO; só estatística de futebol",
  "observacoes": [
   "agenda sem jogos com data de hoje (Brasília)"
  ],
- "pacote_origem": "2026-12-24T06:25:43-03:00",
+ "pacote_origem": "2026-12-25T06:25:42-03:00",
  "jogos_hoje": 0,
  "resultados_ontem": 0,
  "tabelas": {
   "partidas": {
-   "linhas": 305626,
+   "linhas": 305636,
    "arquivo": "dados/partidas.csv",
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/partidas.csv"
   },
@@ -31,7 +31,7 @@
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/apelidos_times.csv"
   },
   "atualizacao": {
-   "linhas": 31,
+   "linhas": 32,
    "arquivo": "dados/atualizacao.csv",
    "url": "https://raw.githubusercontent.com/thesmartbettor/raiox-dados/main/dados/atualizacao.csv"
   }
@@ -47,31 +47,31 @@
   },
   "dados/agenda.csv": {
    "bytes": 7225853,
-   "sha1": "04815ee27b9c78a2e135e3468d6a564d3364ca07"
+   "sha1": "5356abf075008c91d61c93b1ee73956c04f7400b"
   },
   "dados/apelidos_times.csv": {
    "bytes": 44050,
    "sha1": "638051301e9186656b0803e91f6e0c30e036bbb2"
   },
   "dados/atualizacao.csv": {
-   "bytes": 2828,
-   "sha1": "240d2cb78276b27f838c39fc0dc9bfcdabf667cf"
+   "bytes": 2958,
+   "sha1": "ad8c93e9c1ad6176aebd891b0e5e92e6a7f51212"
   },
   "dados/jogador_partida.csv": {
    "bytes": 10794546,
    "sha1": "013f472f11917ecdb1105b3b7c3196250f0ffad4"
   },
   "dados/partidas.csv": {
-   "bytes": 19162024,
-   "sha1": "83cc968bbb150321dda00822b8b075cc51bf4d59"
+   "bytes": 19162656,
+   "sha1": "f27266f5c519fa442a3472284c083334e338e5c8"
   },
   "hoje.json": {
    "bytes": 300,
-   "sha1": "922f3b0692b831704190f9083f1bce523445ffdd"
+   "sha1": "f5cb04c9796a9f9ac4c81988bcde9009b9a172f7"
   },
   "hoje.md": {
    "bytes": 468,
-   "sha1": "2a364e1b4751ef45451de7b07cafa0658a82c5d8"
+   "sha1": "88027bd3f833187389b3c83486e29bdbededdef0"
   },
   "requirements.txt": {
    "bytes": 131,

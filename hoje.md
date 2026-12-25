@@ -1,6 +1,6 @@
-# Futebol: jogos de 24/12/2026 e resultados de 23/12/2026
+# Futebol: jogos de 25/12/2026 e resultados de 24/12/2026
 
-Gerado em 24/12/2026 06:26 (Brasília). Horários de Brasília.
+Gerado em 25/12/2026 06:26 (Brasília). Horários de Brasília.
 
 ## Jogos de hoje (0)
 
