@@ -794,18 +794,18 @@ mt_022530455,comp_0196,League One,sn_3014087,20,finished,2026-12-19T15:00:00Z,St
 mt_200172791,comp_0196,League One,sn_3014087,20,finished,2026-12-19T15:00:00Z,Wycombe Wanderers,Doncaster Rovers,tm_9495,tm_0872,0,1,1
 mt_466284800,comp_0196,League One,sn_3014087,20,finished,2026-12-19T15:00:00Z,Wigan Athletic,Peterborough United,tm_7598,tm_0976,1,1,1
 mt_208055339,comp_0196,League One,sn_3014087,8,finished,2026-12-22T19:45:00Z,Mansfield Town,Leyton Orient,tm_1882,tm_5768,1,1,1
-mt_022530387,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Huddersfield Town,Blackpool,tm_7058,tm_3489,,,0
-mt_644096912,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Bradford City,Stockport County,tm_9715,tm_1332,,,0
-mt_377413107,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Burton Albion,Sheffield Wednesday,tm_0830,tm_9685,,,0
-mt_899708045,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Doncaster Rovers,Wigan Athletic,tm_0872,tm_7598,,,0
-mt_733657525,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Leicester City,AFC Wimbledon,tm_2064,tm_371423,,,0
-mt_155861637,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Luton Town,Bromley,tm_9905,tm_1994,,,0
-mt_988329269,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Milton Keynes Dons,Leyton Orient,tm_0469,tm_5768,,,0
-mt_511945486,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Mansfield Town,Barnsley,tm_1882,tm_5840,,,0
-mt_022530318,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Notts County,Cambridge United,tm_6527,tm_5960,,,0
-mt_644096924,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Oxford United,Plymouth Argyle,tm_4558,tm_2124,,,0
-mt_377413168,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Peterborough United,Wycombe Wanderers,tm_0976,tm_9495,,,0
-mt_899708030,comp_0196,League One,sn_3014087,21,scheduled,2026-12-26T15:00:00Z,Stevenage,Reading,tm_5749,tm_8941,,,0
+mt_022530387,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Huddersfield Town,Blackpool,tm_7058,tm_3489,1,1,1
+mt_644096912,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Bradford City,Stockport County,tm_9715,tm_1332,0,2,1
+mt_377413107,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Burton Albion,Sheffield Wednesday,tm_0830,tm_9685,1,1,1
+mt_899708045,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Doncaster Rovers,Wigan Athletic,tm_0872,tm_7598,2,0,1
+mt_733657525,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Leicester City,AFC Wimbledon,tm_2064,tm_371423,4,1,1
+mt_155861637,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Luton Town,Bromley,tm_9905,tm_1994,5,0,1
+mt_988329269,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Milton Keynes Dons,Leyton Orient,tm_0469,tm_5768,3,1,1
+mt_511945486,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Mansfield Town,Barnsley,tm_1882,tm_5840,1,3,1
+mt_022530318,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Notts County,Cambridge United,tm_6527,tm_5960,2,0,1
+mt_644096924,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Oxford United,Plymouth Argyle,tm_4558,tm_2124,0,2,1
+mt_377413168,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Peterborough United,Wycombe Wanderers,tm_0976,tm_9495,2,1,1
+mt_899708030,comp_0196,League One,sn_3014087,21,finished,2026-12-26T15:00:00Z,Stevenage,Reading,tm_5749,tm_8941,0,3,1
 mt_733657540,comp_0196,League One,sn_3014087,22,scheduled,2026-12-29T19:45:00Z,Bromley,Oxford United,tm_1994,tm_4558,,,0
 mt_155861698,comp_0196,League One,sn_3014087,22,scheduled,2026-12-29T19:45:00Z,AFC Wimbledon,Luton Town,tm_371423,tm_9905,,,0
 mt_200172752,comp_0196,League One,sn_3014087,22,scheduled,2026-12-29T19:45:00Z,Blackpool,Bradford City,tm_3489,tm_9715,,,0
@@ -15688,13 +15688,13 @@ mt_155834859,comp_3039,Premier League,sn_8406098,16,finished,2026-12-20T14:00:00
 mt_200193100,comp_3039,Premier League,sn_8406098,16,finished,2026-12-20T14:00:00Z,Sunderland,Crystal Palace,tm_2674,tm_3498,2,2,1
 mt_200193155,comp_3039,Premier League,sn_8406098,16,finished,2026-12-20T16:30:00Z,Arsenal,Manchester United,tm_9145,tm_4643,3,2,1
 mt_644018020,comp_3039,Premier League,sn_8406098,16,finished,2026-12-21T20:00:00Z,Chelsea,Aston Villa,tm_8531,tm_1002,0,2,1
-mt_511976914,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T12:30:00Z,Aston Villa,Leeds United,tm_1002,tm_0256,,,0
-mt_644018046,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T15:00:00Z,Everton,Sunderland,tm_8091,tm_2674,,,0
-mt_377405485,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T15:00:00Z,Fulham,Brighton & Hove Albion,tm_5290,tm_1552,,,0
-mt_155834805,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T15:00:00Z,Ipswich Town,Brentford,tm_9825,tm_1662,,,0
-mt_511976923,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,tm_5130,tm_1772,,,0
-mt_899742754,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T17:30:00Z,Hull City,Liverpool,tm_6115,tm_0406,,,0
-mt_988360312,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-26T20:00:00Z,Newcastle United,Manchester City,tm_7938,tm_3039,,,0
+mt_511976914,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T12:30:00Z,Aston Villa,Leeds United,tm_1002,tm_0256,2,0,1
+mt_644018046,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T15:00:00Z,Everton,Sunderland,tm_8091,tm_2674,0,2,1
+mt_377405485,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T15:00:00Z,Fulham,Brighton & Hove Albion,tm_5290,tm_1552,0,4,1
+mt_155834805,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T15:00:00Z,Ipswich Town,Brentford,tm_9825,tm_1662,0,0,1
+mt_511976923,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T15:00:00Z,Tottenham Hotspur,Bournemouth,tm_5130,tm_1772,1,0,1
+mt_899742754,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T17:30:00Z,Hull City,Liverpool,tm_6115,tm_0406,1,1,1
+mt_988360312,comp_3039,Premier League,sn_8406098,17,finished,2026-12-26T20:00:00Z,Newcastle United,Manchester City,tm_7938,tm_3039,1,2,1
 mt_022587529,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-27T14:00:00Z,Coventry City,Chelsea,tm_2954,tm_8531,,,0
 mt_200193166,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,tm_4643,tm_0836,,,0
 mt_466259262,comp_3039,Premier League,sn_8406098,17,scheduled,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,tm_3498,tm_9145,,,0
@@ -20811,18 +20811,18 @@ mt_377425663,comp_4023,League Two,sn_8407455,20,finished,2026-12-19T15:00:00Z,Sw
 mt_899762392,comp_4023,League Two,sn_8407455,20,finished,2026-12-19T15:00:00Z,York City,Crawley Town,tm_5570,tm_41151,4,1,1
 mt_155874959,comp_4023,League Two,sn_8407455,20,finished,2026-12-19T15:00:00Z,Walsall,Shrewsbury Town,tm_6267,tm_9606,1,2,1
 mt_899762348,comp_4023,League Two,sn_8407455,20,finished,2026-12-20T13:00:00Z,Colchester United,Fleetwood Town,tm_6047,tm_735662,0,1,1
-mt_733601432,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Barnet,Colchester United,tm_3319,tm_6047,,,0
-mt_200183500,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Chesterfield,Northampton Town,tm_8701,tm_3279,,,0
-mt_988340781,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Cheltenham Town,Port Vale,tm_7608,tm_4153,,,0
-mt_511936814,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Exeter City,Newport County,tm_6189,tm_7768,,,0
-mt_022597129,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Crawley Town,Gillingham,tm_41151,tm_1992,,,0
-mt_466219062,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Fleetwood Town,Crewe Alexandra,tm_735662,tm_7428,,,0
-mt_644058246,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Rotherham United,Rochdale,tm_5720,tm_5782,,,0
-mt_377425685,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Bristol Rovers,Walsall,tm_6637,tm_6267,,,0
-mt_899762354,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Oldham Athletic,York City,tm_4203,tm_5570,,,0
-mt_733601494,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Tranmere Rovers,Accrington Stanley,tm_2784,tm_3664,,,0
-mt_155874905,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Salford City,Grimsby Town,tm_807442,tm_8321,,,0
-mt_511936823,comp_4023,League Two,sn_8407455,21,scheduled,2026-12-26T15:00:00Z,Shrewsbury Town,Swindon Town,tm_9606,tm_5450,,,0
+mt_733601432,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Barnet,Colchester United,tm_3319,tm_6047,2,0,1
+mt_200183500,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Chesterfield,Northampton Town,tm_8701,tm_3279,3,0,1
+mt_988340781,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Cheltenham Town,Port Vale,tm_7608,tm_4153,1,1,1
+mt_511936814,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Exeter City,Newport County,tm_6189,tm_7768,0,2,1
+mt_022597129,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Crawley Town,Gillingham,tm_41151,tm_1992,2,2,1
+mt_644058246,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Rotherham United,Rochdale,tm_5720,tm_5782,2,3,1
+mt_377425685,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Bristol Rovers,Walsall,tm_6637,tm_6267,1,2,1
+mt_899762354,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Oldham Athletic,York City,tm_4203,tm_5570,5,1,1
+mt_733601494,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Tranmere Rovers,Accrington Stanley,tm_2784,tm_3664,3,0,1
+mt_155874905,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Salford City,Grimsby Town,tm_807442,tm_8321,1,1,1
+mt_511936823,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:00:00Z,Shrewsbury Town,Swindon Town,tm_9606,tm_5450,0,1,1
+mt_466219062,comp_4023,League Two,sn_8407455,21,finished,2026-12-26T15:30:00Z,Fleetwood Town,Crewe Alexandra,tm_735662,tm_7428,1,1,1
 mt_200183566,comp_4023,League Two,sn_8407455,22,scheduled,2026-12-29T19:45:00Z,Colchester United,Crawley Town,tm_6047,tm_41151,,,0
 mt_988340712,comp_4023,League Two,sn_8407455,22,scheduled,2026-12-29T19:45:00Z,Accrington Stanley,Rotherham United,tm_3664,tm_5720,,,0
 mt_022597145,comp_4023,League Two,sn_8407455,22,scheduled,2026-12-29T19:45:00Z,Crewe Alexandra,Tranmere Rovers,tm_7428,tm_2784,,,0
@@ -28781,7 +28781,7 @@ mt_981777121,comp_5450,Serie B,sn_3025358,18,finished,2026-12-19T16:15:00Z,Empol
 mt_895333502,comp_5450,Serie B,sn_3025358,18,finished,2026-12-19T18:30:00Z,Ascoli,Modena,tm_37274,tm_64545,0,2,1
 mt_206555670,comp_5450,Serie B,sn_3025358,18,finished,2026-12-20T14:00:00Z,Catanzaro,Arezzo,tm_64035,tm_20886,1,1,1
 mt_378666825,comp_5450,Serie B,sn_3025358,18,finished,2026-12-20T16:15:00Z,Palermo,Virtus Entella,tm_46171,tm_176195,5,0,1
-mt_739444904,comp_5450,Serie B,sn_3025358,19,scheduled,2026-12-26T16:15:00Z,Avellino,Juve Stabia,tm_15775,tm_05193,,,0
+mt_739444904,comp_5450,Serie B,sn_3025358,19,finished,2026-12-26T16:15:00Z,Avellino,Juve Stabia,tm_15775,tm_05193,6,0,1
 mt_024111495,comp_5450,Serie B,sn_3025358,19,scheduled,2026-12-27T11:30:00Z,Modena,Palermo,tm_64545,tm_46171,,,0
 mt_895333564,comp_5450,Serie B,sn_3025358,19,scheduled,2026-12-27T14:00:00Z,Arezzo,L.R. Vicenza,tm_20886,tm_98421,,,0
 mt_150999075,comp_5450,Serie B,sn_3025358,19,scheduled,2026-12-27T14:00:00Z,Catanzaro,Empoli,tm_64035,tm_46168,,,0
@@ -34229,11 +34229,11 @@ mt_155848693,comp_6387,Scottish Premiership,sn_8406037,19,finished,2026-12-19T15
 mt_200131755,comp_6387,Scottish Premiership,sn_8406037,19,finished,2026-12-19T15:00:00Z,St. Mirren,Falkirk FC,tm_73422,tm_51874,2,2,1
 mt_511969471,comp_6387,Scottish Premiership,sn_8406037,19,finished,2026-12-20T12:00:00Z,Aberdeen,Celtic,tm_46091,tm_98708,0,3,1
 mt_466292858,comp_6387,Scottish Premiership,sn_8406037,19,finished,2026-12-20T14:30:00Z,Rangers,Heart of Midlothian,tm_20535,tm_51862,4,1,1
-mt_022575384,comp_6387,Scottish Premiership,sn_8406037,20,scheduled,2026-12-26T15:00:00Z,Celtic,Motherwell,tm_98708,tm_64165,,,0
-mt_733616541,comp_6387,Scottish Premiership,sn_8406037,20,scheduled,2026-12-26T15:00:00Z,Dundee FC,St. Mirren,tm_37653,tm_73422,,,0
-mt_988303278,comp_6387,Scottish Premiership,sn_8406037,20,scheduled,2026-12-26T15:00:00Z,Falkirk FC,Dundee United,tm_51874,tm_73411,,,0
-mt_466292801,comp_6387,Scottish Premiership,sn_8406037,20,scheduled,2026-12-26T15:00:00Z,St. Johnstone,Aberdeen,tm_89488,tm_46091,,,0
-mt_511969482,comp_6387,Scottish Premiership,sn_8406037,20,scheduled,2026-12-26T17:45:00Z,Kilmarnock,Rangers,tm_37034,tm_20535,,,0
+mt_022575384,comp_6387,Scottish Premiership,sn_8406037,20,finished,2026-12-26T15:00:00Z,Celtic,Motherwell,tm_98708,tm_64165,1,1,1
+mt_733616541,comp_6387,Scottish Premiership,sn_8406037,20,finished,2026-12-26T15:00:00Z,Dundee FC,St. Mirren,tm_37653,tm_73422,3,2,1
+mt_988303278,comp_6387,Scottish Premiership,sn_8406037,20,finished,2026-12-26T15:00:00Z,Falkirk FC,Dundee United,tm_51874,tm_73411,0,1,1
+mt_466292801,comp_6387,Scottish Premiership,sn_8406037,20,finished,2026-12-26T15:00:00Z,St. Johnstone,Aberdeen,tm_89488,tm_46091,2,3,1
+mt_511969482,comp_6387,Scottish Premiership,sn_8406037,20,finished,2026-12-26T17:45:00Z,Kilmarnock,Rangers,tm_37034,tm_20535,1,4,1
 mt_022575313,comp_6387,Scottish Premiership,sn_8406037,20,scheduled,2026-12-27T12:00:00Z,Heart of Midlothian,Hibernian,tm_51862,tm_02173,,,0
 mt_644080920,comp_6387,Scottish Premiership,sn_8406037,21,scheduled,2026-12-30T19:45:00Z,Aberdeen,Motherwell,tm_46091,tm_64165,,,0
 mt_377454163,comp_6387,Scottish Premiership,sn_8406037,21,scheduled,2026-12-30T19:45:00Z,Dundee United,Celtic,tm_73411,tm_98708,,,0
@@ -37690,18 +37690,18 @@ mt_466280290,comp_8321,Championship,sn_3014533,22,finished,2026-12-19T15:00:00Z,
 mt_511948977,comp_8321,Championship,sn_3014533,22,finished,2026-12-19T15:00:00Z,Norwich City,Wolverhampton,tm_5188,tm_5104,3,1,1
 mt_644092013,comp_8321,Championship,sn_3014533,22,finished,2026-12-19T15:00:00Z,Southampton,Blackburn Rovers,tm_4893,tm_6917,3,2,1
 mt_733654647,comp_8321,Championship,sn_3014533,22,finished,2026-12-19T15:00:00Z,Wrexham,Queens Park Rangers,tm_0586,tm_2949,2,1,1
-mt_644092045,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T12:30:00Z,Bolton Wanderers,Burnley,tm_4830,tm_6573,,,0
-mt_155869875,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T12:30:00Z,Sheffield United,Middlesbrough,tm_4513,tm_6387,,,0
-mt_988327387,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Blackburn Rovers,Birmingham City,tm_6917,tm_7218,,,0
-mt_155869803,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Cardiff City,Millwall,tm_2814,tm_4023,,,0
-mt_511948922,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Charlton Athletic,Southampton,tm_3169,tm_4893,,,0
-mt_644092030,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Lincoln City,West Bromwich Albion,tm_9667,tm_8814,,,0
-mt_733654652,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Portsmouth,Watford,tm_9756,tm_0196,,,0
-mt_988327321,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Preston North End,Derby County,tm_2504,tm_3759,,,0
-mt_644092096,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Queens Park Rangers,Bristol City,tm_2949,tm_8651,,,0
-mt_988327342,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Stoke City,Wrexham,tm_7348,tm_0586,,,0
-mt_644092008,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,West Ham United,Norwich City,tm_3809,tm_5188,,,0
-mt_733654663,comp_8321,Championship,sn_3014533,23,scheduled,2026-12-26T15:00:00Z,Wolverhampton,Swansea City,tm_5104,tm_0016,,,0
+mt_644092045,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T12:30:00Z,Bolton Wanderers,Burnley,tm_4830,tm_6573,2,1,1
+mt_155869875,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T12:30:00Z,Sheffield United,Middlesbrough,tm_4513,tm_6387,1,0,1
+mt_988327387,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Blackburn Rovers,Birmingham City,tm_6917,tm_7218,0,2,1
+mt_155869803,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Cardiff City,Millwall,tm_2814,tm_4023,0,1,1
+mt_511948922,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Charlton Athletic,Southampton,tm_3169,tm_4893,2,1,1
+mt_644092030,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Lincoln City,West Bromwich Albion,tm_9667,tm_8814,0,0,1
+mt_733654652,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Portsmouth,Watford,tm_9756,tm_0196,4,4,1
+mt_988327321,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Preston North End,Derby County,tm_2504,tm_3759,1,1,1
+mt_644092096,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Queens Park Rangers,Bristol City,tm_2949,tm_8651,1,1,1
+mt_988327342,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Stoke City,Wrexham,tm_7348,tm_0586,1,2,1
+mt_644092008,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,West Ham United,Norwich City,tm_3809,tm_5188,1,1,1
+mt_733654663,comp_8321,Championship,sn_3014533,23,finished,2026-12-26T15:00:00Z,Wolverhampton,Swansea City,tm_5104,tm_0016,2,2,1
 mt_733654746,comp_8321,Championship,sn_3014533,24,scheduled,2026-12-29T18:00:00Z,Wrexham,Blackburn Rovers,tm_0586,tm_6917,,,0
 mt_377416436,comp_8321,Championship,sn_3014533,24,scheduled,2026-12-29T19:45:00Z,Bristol City,Stoke City,tm_8651,tm_7348,,,0
 mt_155869816,comp_8321,Championship,sn_3014533,24,scheduled,2026-12-29T19:45:00Z,Burnley,Lincoln City,tm_6573,tm_9667,,,0
@@ -45116,11 +45116,11 @@ mt_200185622,comp_8531,Pro League,sn_6195301,15,finished,2026-12-20T12:30:00Z,St
 mt_511938256,comp_8531,Pro League,sn_6195301,15,finished,2026-12-20T15:00:00Z,Sint-Truidense VV,KV Kortrijk,tm_46411,tm_86087,5,1,1
 mt_377426838,comp_8531,Pro League,sn_6195301,15,finished,2026-12-20T17:30:00Z,Royale Union Saint-Gilloise,Club Brugge KV,tm_17744,tm_89808,2,2,1
 mt_733604970,comp_8531,Pro League,sn_6195301,15,finished,2026-12-20T18:15:00Z,KVC Westerlo,KAA Gent,tm_51532,tm_51594,3,2,1
-mt_644052983,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-26T12:30:00Z,Club Brugge KV,RC Sporting Charleroi,tm_89808,tm_89872,,,0
-mt_733604516,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-26T15:00:00Z,KV Kortrijk,Cercle Brugge,tm_86087,tm_79129,,,0
-mt_988347200,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-26T17:15:00Z,Oud-Heverlee Leuven,KVC Westerlo,tm_85223,tm_51532,,,0
-mt_511938467,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-26T19:45:00Z,RAAL La Louvière,SK Beveren,tm_6521331,tm_70577,,,0
-mt_899763026,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-26T19:45:00Z,Standard Liège,Royale Union Saint-Gilloise,tm_20210,tm_17744,,,0
+mt_644052983,comp_8531,Pro League,sn_6195301,16,finished,2026-12-26T12:30:00Z,Club Brugge KV,RC Sporting Charleroi,tm_89808,tm_89872,2,2,1
+mt_733604516,comp_8531,Pro League,sn_6195301,16,finished,2026-12-26T15:00:00Z,KV Kortrijk,Cercle Brugge,tm_86087,tm_79129,0,1,1
+mt_988347200,comp_8531,Pro League,sn_6195301,16,finished,2026-12-26T17:15:00Z,Oud-Heverlee Leuven,KVC Westerlo,tm_85223,tm_51532,0,0,1
+mt_511938467,comp_8531,Pro League,sn_6195301,16,finished,2026-12-26T19:45:00Z,RAAL La Louvière,SK Beveren,tm_6521331,tm_70577,0,1,1
+mt_899763026,comp_8531,Pro League,sn_6195301,16,finished,2026-12-26T19:45:00Z,Standard Liège,Royale Union Saint-Gilloise,tm_20210,tm_17744,0,3,1
 mt_022591371,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T12:30:00Z,RSC Anderlecht,Sint-Truidense VV,tm_15189,tm_46411,,,0
 mt_377426151,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T15:00:00Z,KRC Genk,Lommel SK,tm_15173,tm_65625,,,0
 mt_155879641,comp_8531,Pro League,sn_6195301,16,scheduled,2026-12-27T17:30:00Z,KAA Gent,Royal Antwerp FC,tm_51594,tm_73701,,,0
@@ -51723,10 +51723,10 @@ mt_466277621,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Red S
 mt_644033400,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Pau FC,Saint-Étienne,tm_40020,tm_83365,3,3,1
 mt_022544253,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T19:00:00Z,Metz,Stade de Reims,tm_25506,tm_97749,1,2,1
 mt_644033359,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-14T19:45:00Z,Sochaux,Montpellier,tm_36680,tm_97771,0,0,1
-mt_988311137,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T13:00:00Z,Metz,Nancy,tm_25506,tm_40015,,,0
+mt_988311137,comp_9777,Ligue 2,sn_7255696,16,postponed,2027-01-02T13:00:00Z,Metz,Nancy,tm_25506,tm_40015,,,0
 mt_377488822,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Clermont Foot,Pau FC,tm_19977,tm_40020,,,0
 mt_733699907,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Dijon,Nantes,tm_62204,tm_36675,,,0
-mt_155800084,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Stade de Reims,Stade Lavallois,tm_97749,tm_58845,,,0
+mt_155800084,comp_9777,Ligue 2,sn_7255696,16,postponed,2027-01-02T18:00:00Z,Stade de Reims,Stade Lavallois,tm_97749,tm_58845,,,0
 mt_200166619,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Rodez AF,Red Star FC,tm_459777,tm_007490,,,0
 mt_511922291,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Montpellier,Guingamp,tm_97771,tm_01125,,,0
 mt_466277728,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,USL Dunkerque,US Boulogne Côte-d'Opale,tm_842596,tm_25099,,,0
