@@ -42720,9 +42720,9 @@ mt_155165090,comp_8385,Liga Portugal Betclic,sn_6190962,15,finished,2026-12-21T2
 mt_733753943,comp_8385,Liga Portugal Betclic,sn_6190962,15,finished,2026-12-22T18:45:00Z,Sporting Braga,Académico Viseu FC,tm_79214,tm_91673,3,2,1
 mt_022032410,comp_8385,Liga Portugal Betclic,sn_6190962,15,finished,2026-12-22T20:45:00Z,Sporting,Estoril Praia,tm_26936,tm_17364,3,1,1
 mt_200270608,comp_8385,Liga Portugal Betclic,sn_6190962,16,finished,2026-12-27T15:30:00Z,Santa Clara,CF Estrela Amadora,tm_26997,tm_47570,4,0,1
-mt_899809599,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-28T18:00:00Z,Marítimo,Sporting Braga,tm_38000,tm_79214,,,0
-mt_377317876,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-28T18:45:00Z,Gil Vicente,FC Arouca,tm_10330,tm_373760,,,0
-mt_155165056,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-28T20:45:00Z,FC Porto,CD Nacional,tm_91602,tm_52779,,,0
+mt_899809599,comp_8385,Liga Portugal Betclic,sn_6190962,16,finished,2026-12-28T18:00:00Z,Marítimo,Sporting Braga,tm_38000,tm_79214,0,2,1
+mt_377317876,comp_8385,Liga Portugal Betclic,sn_6190962,16,finished,2026-12-28T18:45:00Z,Gil Vicente,FC Arouca,tm_10330,tm_373760,1,1,1
+mt_155165056,comp_8385,Liga Portugal Betclic,sn_6190962,16,finished,2026-12-28T20:45:00Z,FC Porto,CD Nacional,tm_91602,tm_52779,3,1,1
 mt_466486769,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-29T18:45:00Z,Casa Pia,Famalicão,tm_487248,tm_216266,,,0
 mt_988971132,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-29T20:45:00Z,Benfica,Sporting,tm_63118,tm_26936,,,0
 mt_644694341,comp_8385,Liga Portugal Betclic,sn_6190962,16,scheduled,2026-12-30T20:15:00Z,Estoril Praia,FC Alverca,tm_17364,tm_8932260,,,0
@@ -51723,15 +51723,15 @@ mt_466277621,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Red S
 mt_644033400,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T13:00:00Z,Pau FC,Saint-Étienne,tm_40020,tm_83365,3,3,1
 mt_022544253,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-12T19:00:00Z,Metz,Stade de Reims,tm_25506,tm_97749,1,2,1
 mt_644033359,comp_9777,Ligue 2,sn_7255696,15,finished,2026-12-14T19:45:00Z,Sochaux,Montpellier,tm_36680,tm_97771,0,0,1
-mt_988311137,comp_9777,Ligue 2,sn_7255696,16,postponed,2027-01-02T13:00:00Z,Metz,Nancy,tm_25506,tm_40015,,,0
 mt_377488822,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Clermont Foot,Pau FC,tm_19977,tm_40020,,,0
 mt_733699907,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Dijon,Nantes,tm_62204,tm_36675,,,0
-mt_155800084,comp_9777,Ligue 2,sn_7255696,16,postponed,2027-01-02T18:00:00Z,Stade de Reims,Stade Lavallois,tm_97749,tm_58845,,,0
 mt_200166619,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Rodez AF,Red Star FC,tm_459777,tm_007490,,,0
 mt_511922291,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Montpellier,Guingamp,tm_97771,tm_01125,,,0
 mt_466277728,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,USL Dunkerque,US Boulogne Côte-d'Opale,tm_842596,tm_25099,,,0
 mt_899755578,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-02T18:00:00Z,Grenoble Foot 38,Sochaux,tm_25578,tm_36680,,,0
 mt_899755567,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-04T19:45:00Z,Annecy FC,Saint-Étienne,tm_0238139,tm_83365,,,0
+mt_645332603,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-04T19:45:00Z,Metz,Nancy,tm_25506,tm_40015,,,0
+mt_984118643,comp_9777,Ligue 2,sn_7255696,16,scheduled,2027-01-04T19:45:00Z,Stade de Reims,Stade Lavallois,tm_97749,tm_58845,,,0
 mt_022544454,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Nancy,Grenoble Foot 38,tm_40015,tm_25578,,,0
 mt_644033305,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Sochaux,Rodez AF,tm_36680,tm_459777,,,0
 mt_377488844,comp_9777,Ligue 2,sn_7255696,17,scheduled,2027-01-15T19:00:00Z,Stade Lavallois,Guingamp,tm_58845,tm_01125,,,0
