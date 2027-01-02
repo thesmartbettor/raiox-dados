@@ -1,47 +1,86 @@
-# Futebol: jogos de 01/01/2027 e resultados de 31/12/2026
+# Futebol: jogos de 02/01/2027 e resultados de 01/01/2027
 
-Gerado em 01/01/2027 06:26 (Brasília). Horários de Brasília.
+Gerado em 02/01/2027 06:26 (Brasília). Horários de Brasília.
 
-## Jogos de hoje (32)
+## Jogos de hoje (41)
 
 | Hora | Competição | Mandante | Visitante | Forma mandante | Forma visitante | Últimos confrontos |
 |---|---|---|---|---|---|---|
-| 09:30 | Championship | Millwall | Wolverhampton | VVEEE | EEDEV | 2026 Wolverhampton 1 x 1 Millwall; 2017 Millwall 2 x 2 Wolverhampton; 2017 Wolverhampton 1 x 0 Millwall |
-| 12:00 | Championship | Birmingham City | Portsmouth | DVDVE | DEDDV | 2026 Portsmouth 0 x 1 Birmingham City; 2026 Portsmouth 1 x 1 Birmingham City; 2025 Birmingham City 4 x 0 Portsmouth |
-| 12:00 | Championship | Bristol City | West Ham United | DEDDD | VEVVD | 2026 West Ham United 2 x 0 Bristol City; 2012 Bristol City 1 x 1 West Ham United; 2011 West Ham United 0 x 0 Bristol City |
-| 12:00 | Championship | Derby County | Blackburn Rovers | EEEVV | VDDDE | 2026 Blackburn Rovers 0 x 1 Derby County; 2026 Derby County 3 x 1 Blackburn Rovers; 2025 Blackburn Rovers 1 x 2 Derby County |
-| 12:00 | Championship | Middlesbrough | Preston North End | VDVVV | VEEDD | 2026 Preston North End 1 x 3 Middlesbrough; 2026 Middlesbrough 4 x 0 Preston North End; 2025 Preston North End 2 x 2 Middlesbrough |
-| 12:00 | Championship | Norwich City | Lincoln City | VEVEE | DEEEV | 2026 Lincoln City 2 x 2 Norwich City |
-| 12:00 | Championship | Southampton | Cardiff City | DDVDE | VDVVE | 2026 Cardiff City 4 x 1 Southampton; 2024 Cardiff City 2 x 1 Southampton; 2023 Southampton 2 x 0 Cardiff City |
-| 12:00 | Championship | Swansea City | Charlton Athletic | EEEED | DVEED | 2026 Charlton Athletic 1 x 1 Swansea City; 2026 Swansea City 3 x 1 Charlton Athletic; 2025 Charlton Athletic 1 x 1 Swansea City |
-| 12:00 | Championship | Watford | Queens Park Rangers | EEVDE | EEDVD | 2026 Queens Park Rangers 3 x 2 Watford; 2026 Queens Park Rangers 2 x 1 Watford; 2025 Watford 2 x 1 Queens Park Rangers |
-| 12:00 | Championship | West Bromwich Albion | Stoke City | DEVDE | VDEVD | 2026 Stoke City 1 x 0 West Bromwich Albion; 2026 West Bromwich Albion 0 x 0 Stoke City; 2025 Stoke City 0 x 1 West Bromwich Albion |
-| 12:00 | Championship | Wrexham | Bolton Wanderers | DVVDV | DVDVV | 2026 Bolton Wanderers 1 x 0 Wrexham; 2025 Wrexham 0 x 0 Bolton Wanderers; 2024 Bolton Wanderers 0 x 0 Wrexham |
-| 12:00 | League One | AFC Wimbledon | Peterborough United | DDDDE | VVEDE | 2026 AFC Wimbledon 1 x 1 Peterborough United; 2025 Peterborough United 5 x 0 AFC Wimbledon; 2021 Peterborough United 3 x 0 AFC Wimbledon |
-| 12:00 | League One | Blackpool | Doncaster Rovers | DEDDD | DVVVE | 2026 Doncaster Rovers 2 x 1 Blackpool; 2025 Blackpool 1 x 0 Doncaster Rovers; 2021 Blackpool 2 x 0 Doncaster Rovers |
-| 12:00 | League One | Barnsley | Notts County | VVDEE | EVVVV | 2015 Notts County 1 x 1 Barnsley; 2014 Barnsley 2 x 3 Notts County; 2004 Notts County 1 x 1 Barnsley |
-| 12:00 | League One | Bromley | Stevenage | VDDEE | DDDED | - |
-| 12:00 | League One | Leyton Orient | Oxford United | EDEDD | DDVDV | 2024 Oxford United 1 x 2 Leyton Orient; 2023 Leyton Orient 2 x 3 Oxford United; 2016 Oxford United 0 x 1 Leyton Orient |
-| 12:00 | League One | Wigan Athletic | Bradford City | EDEVE | VDVVE | 2026 Wigan Athletic 2 x 0 Bradford City; 2025 Bradford City 2 x 1 Wigan Athletic; 2018 Bradford City 0 x 1 Wigan Athletic |
-| 12:00 | League One | Reading | Milton Keynes Dons | DVVVD | VVDEV | 2026 Milton Keynes Dons 1 x 5 Reading; 2016 Milton Keynes Dons 1 x 0 Reading; 2015 Reading 0 x 0 Milton Keynes Dons |
-| 12:00 | League One | Wycombe Wanderers | Leicester City | VDDVE | EVDVD | - |
-| 12:00 | League One | Sheffield Wednesday | Huddersfield Town | VEEDD | EEVVV | 2026 Huddersfield Town 2 x 2 Sheffield Wednesday; 2024 Huddersfield Town 4 x 0 Sheffield Wednesday; 2023 Sheffield Wednesday 0 x 0 Huddersfield Town |
-| 12:00 | League Two | Accrington Stanley | Shrewsbury Town | EDVVD | EDVDD | 2026 Accrington Stanley 0 x 2 Shrewsbury Town; 2025 Shrewsbury Town 0 x 0 Accrington Stanley; 2023 Accrington Stanley 1 x 0 Shrewsbury Town |
-| 12:00 | League Two | Colchester United | Rotherham United | VDDVD | EDDDD | 2014 Colchester United 0 x 0 Rotherham United; 2013 Rotherham United 2 x 2 Colchester United; 2006 Colchester United 2 x 0 Rotherham United |
-| 12:00 | League Two | Grimsby Town | Tranmere Rovers | VEEDV | DVEVV | 2026 Tranmere Rovers 1 x 1 Grimsby Town; 2025 Grimsby Town 1 x 2 Tranmere Rovers; 2025 Grimsby Town 1 x 1 Tranmere Rovers |
-| 12:00 | League Two | Crewe Alexandra | Oldham Athletic | VEEDV | DVEVE | 2026 Crewe Alexandra 2 x 1 Oldham Athletic; 2025 Oldham Athletic 0 x 0 Crewe Alexandra; 2020 Crewe Alexandra 2 x 1 Oldham Athletic |
-| 12:00 | League Two | Newport County | Barnet | EVEEE | DVEVV | 2026 Barnet 1 x 2 Newport County; 2025 Newport County 0 x 0 Barnet; 2018 Barnet 2 x 0 Newport County |
-| 12:00 | League Two | Rochdale | Chesterfield | EVVDV | DVDVV | 2024 Chesterfield 2 x 2 Rochdale; 2023 Rochdale 1 x 2 Chesterfield; 2017 Chesterfield 1 x 3 Rochdale |
-| 12:00 | League Two | Port Vale | Fleetwood Town | VEVDV | EEVVV | 2025 Fleetwood Town 1 x 1 Port Vale; 2024 Port Vale 3 x 1 Fleetwood Town; 2024 Port Vale 2 x 2 Fleetwood Town |
-| 12:00 | League Two | York City | Salford City | EDVDV | EEEVD | - |
-| 12:00 | League Two | Walsall | Cheltenham Town | VVDVD | DEDVD | 2026 Walsall 0 x 4 Cheltenham Town; 2025 Cheltenham Town 1 x 0 Walsall; 2025 Cheltenham Town 2 x 2 Walsall |
-| 12:00 | League Two | Swindon Town | Crawley Town | DVEDD | DEDEV | 2026 Crawley Town 2 x 2 Swindon Town; 2025 Swindon Town 1 x 0 Crawley Town; 2024 Crawley Town 3 x 1 Swindon Town |
-| 14:30 | Championship | Burnley | Sheffield United | VDEDE | EVDVE | 2026 Sheffield United 3 x 0 Burnley; 2025 Burnley 2 x 1 Sheffield United; 2024 Sheffield United 0 x 2 Burnley |
-| 17:00 | Premier League | Leeds United | Everton | VDVEV | EDDDE | 2026 Everton 1 x 1 Leeds United; 2025 Leeds United 1 x 0 Everton; 2023 Everton 1 x 0 Leeds United |
+| 08:30 | Serie A | Cagliari | Genoa | DEDDD | DDEDV | 2026 Genoa 3 x 0 Cagliari; 2025 Cagliari 3 x 3 Genoa; 2025 Cagliari 1 x 1 Genoa |
+| 09:30 | Premier League | Brighton & Hove Albion | Manchester United | EVVVE | VVDDV | 2026 Brighton & Hove Albion 0 x 3 Manchester United; 2025 Manchester United 4 x 2 Brighton & Hove Albion; 2025 Manchester United 1 x 3 Brighton & Hove Albion |
+| 09:30 | Scottish Premiership | Dundee FC | Dundee United | DVDDV | DVVDV | 2026 Dundee United 0 x 2 Dundee FC; 2026 Dundee United 3 x 0 Dundee FC; 2026 Dundee FC 2 x 2 Dundee United |
+| 10:00 | LaLiga | Rayo Vallecano | Atlético Madrid | VDDVV | VEDDV | 2026 Rayo Vallecano 3 x 0 Atlético Madrid; 2025 Atlético Madrid 3 x 2 Rayo Vallecano; 2025 Atlético Madrid 3 x 0 Rayo Vallecano |
+| 10:00 | LaLiga 2 | Eibar | Real Sociedad B | VEDEV | EDVDD | 2026 Real Sociedad B 0 x 1 Eibar; 2025 Eibar 2 x 1 Real Sociedad B; 2021 Eibar 3 x 2 Real Sociedad B |
+| 11:00 | Serie A | Fiorentina | Lazio | DDVDD | VVEVV | 2026 Fiorentina 1 x 0 Lazio; 2026 Lazio 2 x 2 Fiorentina; 2025 Lazio 1 x 2 Fiorentina |
+| 11:00 | Serie A | Torino | Venezia | VEEDD | DEVED | 2025 Torino 1 x 1 Venezia; 2024 Venezia 0 x 1 Torino; 2022 Torino 1 x 2 Venezia |
+| 12:00 | League One | Cambridge United | Mansfield Town | VDVDV | DDEED | 2025 Cambridge United 3 x 2 Mansfield Town; 2024 Mansfield Town 2 x 1 Cambridge United; 2021 Mansfield Town 0 x 3 Cambridge United |
+| 12:00 | League One | Plymouth Argyle | Luton Town | DVEDE | VVEDV | 2026 Plymouth Argyle 1 x 0 Luton Town; 2025 Luton Town 2 x 3 Plymouth Argyle; 2025 Luton Town 1 x 1 Plymouth Argyle |
+| 12:00 | League One | Stockport County | Burton Albion | EVVEV | DEVDE | 2026 Burton Albion 3 x 0 Stockport County; 2025 Stockport County 2 x 1 Burton Albion; 2025 Stockport County 2 x 1 Burton Albion |
+| 12:00 | League Two | Gillingham | Exeter City | VEVDV | VDEVD | 2013 Exeter City 0 x 0 Gillingham; 2012 Gillingham 2 x 3 Exeter City; 2009 Exeter City 1 x 1 Gillingham |
+| 12:00 | League Two | Northampton Town | Bristol Rovers | VDEDD | DDDDE | 2025 Northampton Town 2 x 1 Bristol Rovers; 2024 Bristol Rovers 1 x 0 Northampton Town; 2024 Northampton Town 3 x 1 Bristol Rovers |
+| 12:00 | Premier League | Arsenal | Ipswich Town | VEVVE | DEDDD | 2025 Ipswich Town 0 x 4 Arsenal; 2024 Arsenal 1 x 0 Ipswich Town; 2002 Arsenal 2 x 0 Ipswich Town |
+| 12:00 | Premier League | Brentford | Crystal Palace | VEDVE | DEEVE | 2026 Brentford 2 x 2 Crystal Palace; 2025 Crystal Palace 2 x 0 Brentford; 2025 Crystal Palace 1 x 2 Brentford |
+| 12:00 | Premier League | Liverpool | Coventry City | VEVED | DDEDD | 2001 Coventry City 0 x 2 Liverpool; 2000 Liverpool 4 x 1 Coventry City; 2000 Coventry City 0 x 3 Liverpool |
+| 12:00 | Premier League | Nottingham Forest | Fulham | EDVEE | DDDDE | 2026 Nottingham Forest 0 x 0 Fulham; 2025 Fulham 1 x 0 Nottingham Forest; 2025 Fulham 2 x 1 Nottingham Forest |
+| 12:00 | Premier League | Sunderland | Hull City | DVEEV | DEDVV | 2025 Sunderland 0 x 1 Hull City; 2024 Hull City 0 x 1 Sunderland; 2024 Sunderland 0 x 1 Hull City |
+| 12:00 | Scottish Premiership | Heart of Midlothian | Kilmarnock | EVDVV | VDDVV | 2026 Kilmarnock 1 x 1 Heart of Midlothian; 2026 Kilmarnock 1 x 0 Heart of Midlothian; 2025 Heart of Midlothian 1 x 1 Kilmarnock |
+| 12:00 | Scottish Premiership | Motherwell | St. Johnstone | EEVDD | EDEDD | 2026 St. Johnstone 2 x 2 Motherwell; 2025 Motherwell 3 x 2 St. Johnstone; 2025 St. Johnstone 2 x 1 Motherwell |
+| 12:00 | Scottish Premiership | Falkirk FC | Hibernian | DDEED | VDEDV | 2026 Hibernian 1 x 2 Falkirk FC; 2026 Falkirk FC 1 x 3 Hibernian; 2026 Falkirk FC 4 x 1 Hibernian |
+| 12:15 | LaLiga | Levante UD | Valencia | DEDDE | DEVEV | 2026 Levante UD 0 x 2 Valencia; 2025 Valencia 1 x 0 Levante UD; 2022 Valencia 1 x 1 Levante UD |
+| 12:15 | LaLiga 2 | Girona FC | CE Sabadell | DEVDV | VEEEE | 2021 CE Sabadell 2 x 2 Girona FC; 2021 Girona FC 0 x 0 CE Sabadell; 2015 Girona FC 0 x 0 CE Sabadell |
+| 13:00 | Ligue 1 | Stade Brestois | Olympique de Marseille | DDVVV | VVVDV | 2026 Stade Brestois 2 x 0 Olympique de Marseille; 2025 Olympique de Marseille 3 x 0 Stade Brestois; 2025 Olympique de Marseille 4 x 1 Stade Brestois |
+| 14:00 | Serie A | Roma | Frosinone | DDDVV | DVEVD | 2024 Frosinone 0 x 3 Roma; 2023 Roma 2 x 0 Frosinone; 2019 Frosinone 2 x 3 Roma |
+| 14:30 | LaLiga | Real Sociedad | Osasuna | DVDDD | DDVEV | 2026 Real Sociedad 3 x 1 Osasuna; 2025 Osasuna 1 x 3 Real Sociedad; 2025 Osasuna 2 x 1 Real Sociedad |
+| 14:30 | LaLiga 2 | Real Valladolid | Burgos Club de Fútbol | VVDVE | VDVDV | 2026 Real Valladolid 0 x 1 Burgos Club de Fútbol; 2025 Burgos Club de Fútbol 0 x 1 Real Valladolid; 2024 Burgos Club de Fútbol 1 x 0 Real Valladolid |
+| 14:30 | Premier League | Bournemouth | Aston Villa | VDEDD | DVVVE | 2026 Bournemouth 1 x 1 Aston Villa; 2025 Aston Villa 4 x 0 Bournemouth; 2025 Bournemouth 0 x 1 Aston Villa |
+| 15:00 | Ligue 2 | Clermont Foot | Pau FC | EDDVE | EDDDV | 2026 Clermont Foot 0 x 1 Pau FC; 2025 Pau FC 3 x 1 Clermont Foot; 2025 Pau FC 2 x 2 Clermont Foot |
+| 15:00 | Ligue 2 | Dijon | Nantes | VEDVV | EEVVE | 2021 Dijon 0 x 4 Nantes; 2020 Nantes 1 x 1 Dijon; 2020 Dijon 3 x 3 Nantes |
+| 15:00 | Ligue 2 | Rodez AF | Red Star FC | DDVDV | VDVDD | 2026 Red Star FC 2 x 3 Rodez AF; 2026 Rodez AF 1 x 1 Red Star FC; 2025 Red Star FC 1 x 1 Rodez AF |
+| 15:00 | Ligue 2 | Montpellier | Guingamp | EEDDV | DVDDV | 2026 Montpellier 3 x 1 Guingamp; 2025 Guingamp 1 x 0 Montpellier; 2019 Montpellier 2 x 0 Guingamp |
+| 15:00 | Ligue 2 | USL Dunkerque | US Boulogne Côte-d'Opale | VVVVD | VVDVD | 2026 US Boulogne Côte-d'Opale 2 x 6 USL Dunkerque; 2025 USL Dunkerque 1 x 1 US Boulogne Côte-d'Opale |
+| 15:00 | Ligue 2 | Grenoble Foot 38 | Sochaux | DDDVD | EEDDD | 2023 Sochaux 1 x 0 Grenoble Foot 38; 2022 Grenoble Foot 38 1 x 0 Sochaux; 2022 Grenoble Foot 38 1 x 3 Sochaux |
+| 16:45 | Serie A | Monza | Milan | VVVDV | EEVVV | 2025 Milan 2 x 0 Monza; 2024 Monza 0 x 1 Milan; 2024 Monza 4 x 2 Milan |
+| 17:00 | LaLiga | Espanyol | Barcelona | VEEEV | VVVVV | 2026 Barcelona 4 x 1 Espanyol; 2026 Espanyol 0 x 2 Barcelona; 2025 Espanyol 0 x 2 Barcelona |
+| 17:00 | LaLiga 2 | Granada | Almería | DEDEV | DEDVV | 2026 Granada 2 x 4 Almería; 2026 Almería 3 x 2 Granada; 2025 Granada 3 x 1 Almería |
+| 17:00 | Ligue 1 | Lorient | Auxerre | VVDEV | EEDED | 2026 Lorient 2 x 2 Auxerre; 2025 Auxerre 1 x 0 Lorient; 2023 Lorient 0 x 1 Auxerre |
+| 17:00 | Ligue 1 | AS Monaco | Nice | DVVEE | DDVDV | 2026 Nice 0 x 0 AS Monaco; 2025 AS Monaco 2 x 2 Nice; 2025 AS Monaco 2 x 1 Nice |
+| 17:00 | Ligue 1 | Toulouse | Angers | EDVEV | VDDDD | 2026 Angers 1 x 0 Toulouse; 2025 Toulouse 0 x 1 Angers; 2025 Angers 0 x 4 Toulouse |
+| 17:00 | Ligue 1 | Troyes | Stade Rennais | VDDVD | VVDED | 2023 Stade Rennais 4 x 0 Troyes; 2022 Troyes 1 x 1 Stade Rennais; 2022 Stade Rennais 4 x 1 Troyes |
+| 17:30 | Liga Portugal Betclic | Sporting | Santa Clara | DVVVD | VEDEV | 2026 Sporting 4 x 2 Santa Clara; 2025 Santa Clara 1 x 2 Sporting; 2025 Santa Clara 0 x 1 Sporting |
 
 Forma: últimos 5 jogos, do mais recente ao mais antigo (V vitória, E empate, D derrota).
 
-## Resultados de ontem (0)
+## Resultados de ontem (30)
 
 | Competição | Mandante | Placar | Visitante |
 |---|---|---|---|
+| Championship | Millwall | 2 x 0 | Wolverhampton |
+| Championship | Birmingham City | 2 x 1 | Portsmouth |
+| Championship | Bristol City | 1 x 2 | West Ham United |
+| Championship | Derby County | 1 x 1 | Blackburn Rovers |
+| Championship | Middlesbrough | 7 x 1 | Preston North End |
+| Championship | Norwich City | 3 x 0 | Lincoln City |
+| Championship | Southampton | 2 x 1 | Cardiff City |
+| Championship | Swansea City | 3 x 1 | Charlton Athletic |
+| Championship | Watford | 0 x 1 | Queens Park Rangers |
+| Championship | West Bromwich Albion | 1 x 0 | Stoke City |
+| Championship | Wrexham | 1 x 2 | Bolton Wanderers |
+| League One | AFC Wimbledon | 0 x 3 | Peterborough United |
+| League One | Blackpool | 2 x 2 | Doncaster Rovers |
+| League One | Barnsley | 1 x 2 | Notts County |
+| League One | Bromley | 1 x 2 | Stevenage |
+| League One | Leyton Orient | 1 x 0 | Oxford United |
+| League One | Wigan Athletic | 1 x 1 | Bradford City |
+| League One | Reading | 0 x 1 | Milton Keynes Dons |
+| League One | Wycombe Wanderers | 0 x 2 | Leicester City |
+| League One | Sheffield Wednesday | 1 x 1 | Huddersfield Town |
+| League Two | Accrington Stanley | 1 x 0 | Shrewsbury Town |
+| League Two | Grimsby Town | 3 x 2 | Tranmere Rovers |
+| League Two | Crewe Alexandra | 1 x 2 | Oldham Athletic |
+| League Two | Newport County | 2 x 0 | Barnet |
+| League Two | Rochdale | 0 x 2 | Chesterfield |
+| League Two | Port Vale | 0 x 1 | Fleetwood Town |
+| League Two | York City | 1 x 2 | Salford City |
+| League Two | Walsall | 3 x 2 | Cheltenham Town |
+| Championship | Burnley | 4 x 2 | Sheffield United |
+| Premier League | Leeds United | 3 x 1 | Everton |
